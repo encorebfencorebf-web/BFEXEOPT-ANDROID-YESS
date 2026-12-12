@@ -1,0 +1,41 @@
+name: Download Mod
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Folder mod yang mau diunduh"
+        default: "mods/BFEXEOPTHORRORV4"
+        required: true
+      retention_days:
+        description: "Berapa hari file tersedia untuk diunduh (1-90)"
+        default: "7"
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cek folder
+        run: |
+          if [ ! -d "${{ inputs.folder }}" ]; then
+            echo "Folder tidak ditemukan: ${{ inputs.folder }}"
+            echo "Isi folder mods:"
+            ls -la mods 2>/dev/null || ls -la
+            exit 1
+          fi
+          du -sm "${{ inputs.folder }}"
+
+      - name: Upload sebagai artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BFEXEOPTHORRORV4
+          path: ${{ inputs.folder }}
+          retention-days: ${{ inputs.retention_days }}
+          # aset sudah terkompresi (png/ogg), jadi tidak perlu dikompres lagi: lebih cepat
+          compression-level: 0
+          if-no-files-found: error
