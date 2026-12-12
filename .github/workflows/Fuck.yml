@@ -71,6 +71,18 @@ jobs:
           mkdir -p "$T/app/src/main" "$T/app/assets"
           cp godot/game.pck "$T/app/assets/game.pck"
 
+          # Stub khusus tes: di build asli, kelas ini disediakan Lime (modul extension-api).
+          mkdir -p "$T/app/stubs/org/haxe/extension"
+          cat > "$T/app/stubs/org/haxe/extension/Extension.java" <<'EOF'
+          package org.haxe.extension;
+
+          import android.app.Activity;
+
+          public class Extension {
+              public static Activity mainActivity;
+          }
+          EOF
+
           cat > "$T/settings.gradle" <<'EOF'
           pluginManagement {
               repositories {
@@ -133,7 +145,7 @@ jobs:
 
               sourceSets {
                   main {
-                      java.srcDirs = [file("$rootDir/../java")]
+                      java.srcDirs = [file("$rootDir/../java"), 'stubs']
                       assets.srcDirs = ['assets']
                   }
               }
