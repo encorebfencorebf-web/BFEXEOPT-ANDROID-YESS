@@ -95,7 +95,7 @@ public class GodotLauncher {
 
 	/**
 	 * Catat ke logcat dan ke file yang bisa dibuka file manager biasa:
-	 *   /sdcard/BFEXEOPTFILE/minigame_log.txt   (utama)
+	 *   /sdcard/bfexeoptfilev4/minigame_log.txt   (utama)
 	 * Cadangan (hanya bisa dibuka lewat adb atau file manager khusus):
 	 *   /sdcard/Android/data/com.bfexeopt2.codenameenginelegacy/files/minigame_log.txt
 	 */
@@ -105,7 +105,7 @@ public class GodotLauncher {
 
 		// 1. Folder publik di /sdcard (butuh izin akses semua file, yang diminta game saat pertama dibuka)
 		try {
-			File dir = new File(Environment.getExternalStorageDirectory(), "BFEXEOPTFILE");
+			File dir = new File(Environment.getExternalStorageDirectory(), "bfexeoptfilev4");
 			if (!dir.exists()) dir.mkdirs();
 			FileWriter w = new FileWriter(new File(dir, "minigame_log.txt"), true);
 			w.write(line);
