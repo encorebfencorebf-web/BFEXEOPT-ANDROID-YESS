@@ -5,12 +5,17 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
 import android.os.Environment;
+import android.os.Handler;
+import android.os.Looper;
 import android.util.Log;
+import android.widget.Toast;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.FileWriter;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.util.Arrays;
 import org.haxe.extension.Extension;
 
 public class GodotLauncher {
@@ -30,7 +35,7 @@ public class GodotLauncher {
 			public void run() {
 				File pck = ensurePck(a);
 				if (pck == null) {
-					log(a, "launch dibatalkan: game.pck gagal disiapkan");
+					fail(a, "launch dibatalkan: game.pck gagal disiapkan");
 					return;
 				}
 				a.runOnUiThread(new Runnable() {
@@ -39,7 +44,7 @@ public class GodotLauncher {
 							log(a, "membuka MiniGameActivity");
 							a.startActivity(new Intent(a, MiniGameActivity.class));
 						} catch (Throwable t) {
-							log(a, "startActivity gagal: " + t);
+							fail(a, "startActivity gagal: " + t);
 						}
 					}
 				});
@@ -48,8 +53,8 @@ public class GodotLauncher {
 	}
 
 	/**
-	 * Godot butuh jalur file nyata untuk --main-pack, tidak bisa membaca langsung dari assets APK.
-	 * Salin assets/game.pck ke folder internal aplikasi (hanya kalau belum ada atau APK baru diperbarui).
+	 * Godot butuh jalur file nyata untuk --main-pack. Salin assets/game.pck ke folder internal
+	 * aplikasi (hanya kalau belum ada atau APK baru diperbarui).
 	 */
 	public static synchronized File ensurePck(Context c) {
 		try {
@@ -66,8 +71,21 @@ public class GodotLauncher {
 				return out;
 			}
 
+			InputStream in;
+			try {
+				in = c.getAssets().open(PCK_ASSET);
+			} catch (IOException e) {
+				String[] names = null;
+				try {
+					names = c.getAssets().list("");
+				} catch (Throwable ignored) {
+				}
+				fail(c, "assets/" + PCK_ASSET + " tidak ditemukan. Isi assets: "
+						+ (names == null ? "?" : Arrays.toString(names)));
+				return null;
+			}
+
 			File tmp = new File(c.getFilesDir(), PCK_ASSET + ".tmp");
-			InputStream in = c.getAssets().open(PCK_ASSET);
 			OutputStream os = new FileOutputStream(tmp);
 			byte[] buf = new byte[1 << 16];
 			int n;
@@ -82,14 +100,36 @@ public class GodotLauncher {
 
 			if (out.exists()) out.delete();
 			if (!tmp.renameTo(out)) {
-				log(c, "gagal mengganti nama " + tmp + " ke " + out);
+				fail(c, "gagal mengganti nama " + tmp + " ke " + out);
 				return null;
 			}
 			log(c, "game.pck disalin: " + out.length() + " byte ke " + out.getAbsolutePath());
 			return out;
 		} catch (Throwable t) {
-			log(c, "ensurePck gagal: " + t);
+			fail(c, "ensurePck gagal: " + t);
 			return null;
+		}
+	}
+
+	/** Catat error dan tampilkan juga di layar, supaya terlihat tanpa harus membuka file log. */
+	public static void fail(Context c, String msg) {
+		log(c, msg);
+		toast(c, "Mini game: " + msg);
+	}
+
+	private static void toast(final Context c, final String msg) {
+		try {
+			if (c == null) return;
+			final Context app = c.getApplicationContext();
+			new Handler(Looper.getMainLooper()).post(new Runnable() {
+				public void run() {
+					try {
+						Toast.makeText(app, msg, Toast.LENGTH_LONG).show();
+					} catch (Throwable ignored) {
+					}
+				}
+			});
+		} catch (Throwable ignored) {
 		}
 	}
 
@@ -103,7 +143,7 @@ public class GodotLauncher {
 		Log.e(TAG, msg);
 		String line = new java.util.Date() + "  " + msg + "\n";
 
-		// 1. Folder publik di /sdcard (butuh izin akses semua file, yang diminta game saat pertama dibuka)
+		// 1. Folder publik di /sdcard (butuh izin akses semua file)
 		try {
 			File dir = new File(Environment.getExternalStorageDirectory(), "bfexeoptfilev4");
 			if (!dir.exists()) dir.mkdirs();
