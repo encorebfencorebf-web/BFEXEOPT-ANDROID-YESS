@@ -2,10 +2,10 @@
 <project>
 	<!-- _________________________ Application Settings _________________________ -->
 	<app
-		title="BIKINI HORROR V4 - BFEXEOPT" main="funkin.backend.system.Main"
+		title="BIKINI HORROR V4(Bugfixed) - BFEXEOPT" main="funkin.backend.system.Main"
 		file="BFEXEOPTFILE" packageName="com.bfexeopt2.codenameenginelegacy"
 		package="com.bfexeopt2.codenameenginelegacy"
-		version="0.1.0" company="bfexeopt2" />
+		version="0.1.1" company="bfexeopt2" />
 
 	<!--
 		CHANGE THE SAVE PATH & NAME FOR YOUR MOD HERE!
