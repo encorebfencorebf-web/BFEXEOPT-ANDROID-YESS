@@ -2,15 +2,15 @@
 <project>
 	<!-- _________________________ Application Settings _________________________ -->
 	<app
-		title="BIKINI HORROR V4(Bugfixed) - BFEXEOPT" main="funkin.backend.system.Main"
-		file="BFEXEOPTFILE" packageName="com.bfexeopt2.codenameenginelegacy"
+		title="BIKINI HORROR V4 - BFEXEOPT" main="funkin.backend.system.Main"
+		file="bfexeoptfilev4" packageName="com.bfexeopt2.codenameenginelegacy"
 		package="com.bfexeopt2.codenameenginelegacy"
 		version="0.1.1" company="bfexeopt2" />
 
 	<!--
 		CHANGE THE SAVE PATH & NAME FOR YOUR MOD HERE!
 	-->
-	<app save-path="BFEXEOPTFILE" save-name="save-default" mod-saves="true" />
+	<app save-path="bfexeoptfilev4" save-name="save-default" mod-saves="true" />
 
 	<!--Switch Export with Unique ApplicationID and Icon-->
 	<set name="APP_ID" value="0x0100f6c013bbc000" />
