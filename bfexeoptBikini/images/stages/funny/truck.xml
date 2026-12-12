@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="truck.png">
+	
+	
+	<SubTexture name="idle0000" x="2" y="2" width="759" height="515" pivotX="1000.4" pivotY="1064.3" />
+	<SubTexture name="idle0001" x="2" y="2" width="759" height="515" />
+	<SubTexture name="idle0002" x="763" y="2" width="760" height="515" />
+	<SubTexture name="idle0003" x="763" y="2" width="760" height="515" />
+</TextureAtlas>

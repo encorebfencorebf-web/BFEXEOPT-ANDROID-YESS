@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fondo.png">
+	
+	
+	<SubTexture name="fondo0000" x="2" y="2" width="1051" height="461" />
+	<SubTexture name="fondo0001" x="2" y="2" width="1051" height="461" />
+	<SubTexture name="fondo0002" x="2" y="2" width="1051" height="461" />
+	<SubTexture name="fondo0003" x="2" y="2" width="1051" height="461" />
+	<SubTexture name="fondo0004" x="2" y="464" width="1045" height="461" frameX="-3.5991" frameY="0" frameWidth="1050.9434" frameHeight="461.0874" />
+	<SubTexture name="fondo0005" x="2" y="464" width="1045" height="461" frameX="-3.5991" frameY="0" frameWidth="1050.9434" frameHeight="461.0874" />
+	<SubTexture name="fondo0006" x="2" y="464" width="1045" height="461" frameX="-3.5991" frameY="0" frameWidth="1050.9434" frameHeight="461.0874" />
+	<SubTexture name="fondo0007" x="2" y="464" width="1045" height="461" frameX="-3.5991" frameY="0" frameWidth="1050.9434" frameHeight="461.0874" />
+</TextureAtlas>

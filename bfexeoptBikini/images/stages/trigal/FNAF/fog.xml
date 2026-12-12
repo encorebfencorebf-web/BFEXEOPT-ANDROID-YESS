@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fog.png">
+<SubTexture name="fog fog0000" x="0" y="0" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0001" x="0" y="0" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0002" x="0" y="0" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0003" x="0" y="0" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0004" x="0" y="0" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0005" x="0" y="0" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0006" x="400" y="0" width="400" height="145" frameX="0" frameY="-1.5974" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0007" x="400" y="0" width="400" height="145" frameX="0" frameY="-1.5974" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0008" x="400" y="0" width="400" height="145" frameX="0" frameY="-1.5974" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0009" x="400" y="0" width="400" height="145" frameX="0" frameY="-1.5974" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0010" x="400" y="0" width="400" height="145" frameX="0" frameY="-1.5974" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0011" x="400" y="0" width="400" height="145" frameX="0" frameY="-1.5974" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0012" x="0" y="146" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0013" x="0" y="146" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0014" x="0" y="146" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0015" x="0" y="146" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0016" x="0" y="146" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+<SubTexture name="fog fog0017" x="0" y="146" width="400" height="146" frameX="0" frameY="0" frameWidth="400" frameHeight="146" />
+</TextureAtlas>

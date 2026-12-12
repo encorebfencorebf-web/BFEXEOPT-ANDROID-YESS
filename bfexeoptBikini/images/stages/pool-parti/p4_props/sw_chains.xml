@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sw_chains.png">
+	
+	
+	<SubTexture name="chains0000" x="1" y="1" width="650" height="376" />
+	<SubTexture name="chains0001" x="1" y="1" width="650" height="376" />
+	<SubTexture name="chains0002" x="1" y="1" width="650" height="376" />
+	<SubTexture name="chains0003" x="1" y="1" width="650" height="376" />
+	<SubTexture name="chains0004" x="1" y="1" width="650" height="376" />
+	<SubTexture name="chains0005" x="1" y="1" width="650" height="376" />
+	<SubTexture name="chains0006" x="1" y="1" width="650" height="376" />
+	<SubTexture name="chains0007" x="658" y="1" width="650" height="375" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+	<SubTexture name="chains0008" x="658" y="1" width="650" height="375" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+	<SubTexture name="chains0009" x="658" y="1" width="650" height="375" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+	<SubTexture name="chains0010" x="658" y="1" width="650" height="375" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+	<SubTexture name="chains0011" x="658" y="1" width="650" height="375" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+	<SubTexture name="chains0012" x="658" y="1" width="650" height="375" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+	<SubTexture name="chains0013" x="1" y="383" width="650" height="376" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+	<SubTexture name="chains0014" x="1" y="383" width="650" height="376" frameX="-0.16" frameY="-0.16" frameWidth="650.699" frameHeight="376.2404" />
+</TextureAtlas>

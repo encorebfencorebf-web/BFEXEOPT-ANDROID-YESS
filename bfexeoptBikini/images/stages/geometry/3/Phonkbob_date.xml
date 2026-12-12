@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Phonkbob_date.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="blush0000" x="248" y="112" width="103" height="113" frameX="2" frameY="2" frameWidth="99" frameHeight="109"/>
+	<SubTexture name="cry0000" x="0" y="0" width="127" height="121" frameX="2" frameY="2" frameWidth="123" frameHeight="117"/>
+	<SubTexture name="eyes0000" x="0" y="121" width="116" height="124" frameX="2" frameY="2" frameWidth="112" frameHeight="120"/>
+	<SubTexture name="laugh0000" x="248" y="0" width="114" height="112" frameX="2" frameY="2" frameWidth="110" frameHeight="108"/>
+	<SubTexture name="idle0000" x="127" y="0" width="121" height="121" frameX="2" frameY="2" frameWidth="117" frameHeight="117"/>
+	<SubTexture name="pose0000" x="116" y="121" width="119" height="118" frameX="2" frameY="2" frameWidth="115" frameHeight="114"/>
+</TextureAtlas>

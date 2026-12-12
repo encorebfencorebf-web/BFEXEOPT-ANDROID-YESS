@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="mariomoto_end.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="mario_down0000" x="4" y="4" width="135" height="135" frameX="-1" frameY="-1" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_down0001" x="4" y="4" width="135" height="135" frameX="-1" frameY="-1" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_down0002" x="179" y="4" width="135" height="136" frameX="0" frameY="0" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_down0003" x="179" y="4" width="135" height="136" frameX="0" frameY="0" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_down0004" x="179" y="4" width="135" height="136" frameX="0" frameY="0" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_down0005" x="179" y="4" width="135" height="136" frameX="0" frameY="0" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_down0006" x="179" y="4" width="135" height="136" frameX="0" frameY="0" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_down0007" x="179" y="4" width="135" height="136" frameX="0" frameY="0" frameWidth="136" frameHeight="136"/>
+	<SubTexture name="mario_idle0000" x="354" y="4" width="100" height="100"/>
+	<SubTexture name="mario_idle0001" x="354" y="4" width="100" height="100"/>
+	<SubTexture name="mario_idle0002" x="354" y="4" width="100" height="100"/>
+	<SubTexture name="mario_idle0003" x="354" y="4" width="100" height="100"/>
+	<SubTexture name="mario_idle0004" x="494" y="4" width="100" height="100"/>
+	<SubTexture name="mario_idle0005" x="494" y="4" width="100" height="100"/>
+	<SubTexture name="mario_idle0006" x="494" y="4" width="100" height="100"/>
+	<SubTexture name="mario_idle0007" x="494" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0000" x="634" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0001" x="634" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0002" x="774" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0003" x="774" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0004" x="774" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0005" x="774" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0006" x="774" y="4" width="100" height="100"/>
+	<SubTexture name="mario_left0007" x="774" y="4" width="100" height="100"/>
+	<SubTexture name="mario_right0000" x="914" y="4" width="100" height="100"/>
+	<SubTexture name="mario_right0001" x="914" y="4" width="100" height="100"/>
+	<SubTexture name="mario_right0002" x="4" y="180" width="100" height="100"/>
+	<SubTexture name="mario_right0003" x="4" y="180" width="100" height="100"/>
+	<SubTexture name="mario_right0004" x="4" y="180" width="100" height="100"/>
+	<SubTexture name="mario_right0005" x="4" y="180" width="100" height="100"/>
+	<SubTexture name="mario_right0006" x="4" y="180" width="100" height="100"/>
+	<SubTexture name="mario_right0007" x="4" y="180" width="100" height="100"/>
+	<SubTexture name="mario_up0000" x="144" y="180" width="138" height="138"/>
+	<SubTexture name="mario_up0001" x="144" y="180" width="138" height="138"/>
+	<SubTexture name="mario_up0002" x="322" y="180" width="135" height="134" frameX="-1" frameY="-4" frameWidth="138" frameHeight="138"/>
+	<SubTexture name="mario_up0003" x="322" y="180" width="135" height="134" frameX="-1" frameY="-4" frameWidth="138" frameHeight="138"/>
+	<SubTexture name="mario_up0004" x="322" y="180" width="135" height="134" frameX="-1" frameY="-4" frameWidth="138" frameHeight="138"/>
+	<SubTexture name="mario_up0005" x="322" y="180" width="135" height="134" frameX="-1" frameY="-4" frameWidth="138" frameHeight="138"/>
+	<SubTexture name="mario_up0006" x="322" y="180" width="135" height="134" frameX="-1" frameY="-4" frameWidth="138" frameHeight="138"/>
+	<SubTexture name="mario_up0007" x="322" y="180" width="135" height="134" frameX="-1" frameY="-4" frameWidth="138" frameHeight="138"/>
+</TextureAtlas>

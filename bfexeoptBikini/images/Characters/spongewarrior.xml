@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="spongewarrior.png" width="7796" height="1599">
+	<SubTexture name="down0000" x="1861.361211" y="368.230144" width="233.969985" height="266.966854" frameX="0" frameY="0" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0001" x="1861.361211" y="368.230144" width="233.969985" height="266.966854" frameX="0" frameY="0" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0002" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0003" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0004" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0005" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0006" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0007" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0008" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0009" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="down0010" x="2096.531042" y="368.230144" width="226.370959" height="266.166354" frameX="-4.399436" frameY="-2.401501" frameWidth="234.369933" frameHeight="268.567855" />
+	<SubTexture name="idle0000" x="625.519754" y="395.447154" width="363.153412" height="243.352095" rotated="true" frameX="0" frameY="-4.402752" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0001" x="625.519754" y="395.447154" width="363.153412" height="243.352095" rotated="true" frameX="0" frameY="-4.402752" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0002" x="2638.861467" y="0.40025" width="240.369164" height="360.225141" frameX="-1.999743" frameY="-7.604753" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0003" x="2638.861467" y="0.40025" width="240.369164" height="360.225141" frameX="-1.999743" frameY="-7.604753" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0004" x="2880.430477" y="0.40025" width="237.169574" height="360.225141" frameX="-5.199333" frameY="-7.604753" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0005" x="2880.430477" y="0.40025" width="237.169574" height="360.225141" frameX="-5.199333" frameY="-7.604753" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0006" x="2880.430477" y="0.40025" width="237.169574" height="360.225141" frameX="-5.199333" frameY="-7.604753" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0007" x="1437.815546" y="0.40025" width="239.169318" height="367.829894" frameX="-6.799128" frameY="0" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0008" x="1437.815546" y="0.40025" width="239.169318" height="367.829894" frameX="-6.799128" frameY="0" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0009" x="1437.815546" y="0.40025" width="239.169318" height="367.829894" frameX="-6.799128" frameY="0" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0010" x="1437.815546" y="0.40025" width="239.169318" height="367.829894" frameX="-6.799128" frameY="0" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0011" x="1678.18471" y="0.40025" width="240.769112" height="366.629143" frameX="-5.199333" frameY="-1.20075" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0012" x="1678.18471" y="0.40025" width="240.769112" height="366.629143" frameX="-5.199333" frameY="-1.20075" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0013" x="1920.153669" y="0.40025" width="240.769112" height="366.629143" frameX="-5.199333" frameY="-1.20075" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="idle0014" x="1920.153669" y="0.40025" width="240.769112" height="366.629143" frameX="-5.199333" frameY="-1.20075" frameWidth="246.368394" frameHeight="367.829894" />
+	<SubTexture name="left0000" x="1204.245511" y="0.40025" width="232.37019" height="368.630394" frameX="-1.999743" frameY="0" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0001" x="1204.245511" y="0.40025" width="232.37019" height="368.630394" frameX="-1.999743" frameY="0" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0002" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0003" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0004" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0005" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0006" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0007" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0008" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0009" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0010" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0011" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0012" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0013" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="left0014" x="2162.122627" y="0.40025" width="239.969215" height="366.228893" frameX="0" frameY="-2.401501" frameWidth="240.369164" frameHeight="368.630394" />
+	<SubTexture name="miss down0000" x="1358.225757" y="370.231395" width="258.766803" height="269.368355" rotated="true" frameX="0" frameY="-14.008755" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0001" x="1358.225757" y="370.231395" width="258.766803" height="269.368355" rotated="true" frameX="0" frameY="-14.008755" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0002" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0003" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0004" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0005" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0006" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0007" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0008" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0009" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0010" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0011" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0012" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0013" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0014" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss down0015" x="1618.192406" y="369.430894" width="241.968958" height="269.768605" frameX="-18.39764" frameY="-0.40025" frameWidth="272.365059" frameHeight="272.970607" />
+	<SubTexture name="miss left0000" x="951.877886" y="0.40025" width="251.167778" height="380.637899" frameX="-1.199846" frameY="0" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0001" x="951.877886" y="0.40025" width="251.167778" height="380.637899" frameX="-1.199846" frameY="0" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0002" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0003" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0004" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0005" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0006" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0007" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0008" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0009" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0010" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0011" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0012" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss left0013" x="989.873012" y="382.238899" width="367.152899" height="250.556598" rotated="true" frameX="-8.398923" frameY="-13.208255" frameWidth="261.966393" frameHeight="383.0394" />
+	<SubTexture name="miss right0000" x="462.340688" y="0.40025" width="261.966393" height="389.443402" frameX="-1.199846" frameY="0" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0001" x="462.340688" y="0.40025" width="261.966393" height="389.443402" frameX="-1.199846" frameY="0" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0002" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0003" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0004" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0005" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0006" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0007" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0008" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0009" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0010" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0011" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0012" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0013" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss right0014" x="2324.101847" y="367.829894" width="360.353771" height="248.555347" rotated="true" frameX="-1.999743" frameY="-10.406504" frameWidth="266.365829" frameHeight="389.443402" />
+	<SubTexture name="miss up0000" x="0.399949" y="0.40025" width="233.969985" height="424.665416" frameX="-6.799128" frameY="-0.40025" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0001" x="0.399949" y="0.40025" width="233.969985" height="424.665416" frameX="-6.799128" frameY="-0.40025" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0002" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0003" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0004" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0005" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0006" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0007" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0008" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0009" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0010" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0011" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0012" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0013" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="miss up0014" x="235.569779" y="395.447154" width="388.750128" height="243.352095" rotated="true" frameX="-1.599795" frameY="-15.609756" frameWidth="247.968189" frameHeight="425.065666" />
+	<SubTexture name="right0000" x="2403.291688" y="0.40025" width="234.369933" height="364.227642" frameX="-14.798102" frameY="0" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0001" x="2403.291688" y="0.40025" width="234.369933" height="364.227642" frameX="-14.798102" frameY="0" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0002" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0003" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0004" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0005" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0006" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0007" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0008" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0009" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0010" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0011" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="right0012" x="2685.655464" y="361.826141" width="359.153925" height="241.350844" rotated="true" frameX="0" frameY="-4.803002" frameWidth="249.567984" frameHeight="364.227642" />
+	<SubTexture name="up0000" x="235.569779" y="0.40025" width="225.571062" height="393.846154" frameX="0" frameY="0" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0001" x="235.569779" y="0.40025" width="225.571062" height="393.846154" frameX="0" frameY="0" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0002" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0003" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0004" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0005" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0006" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0007" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0008" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0009" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0010" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0011" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0012" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0013" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+	<SubTexture name="up0014" x="725.506927" y="0.40025" width="225.171113" height="383.43965" frameX="-4.799384" frameY="-10.406504" frameWidth="230.370446" frameHeight="393.846154" />
+</TextureAtlas>

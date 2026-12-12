@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="povcolumnaizq.png">
+	
+	
+	<SubTexture name="columna izq0000" x="4" y="4" width="100" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0001" x="108" y="4" width="113" height="832" frameX="-1.9995" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0002" x="225" y="4" width="113" height="832" frameX="-1.9995" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0003" x="342" y="4" width="103" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0004" x="449" y="4" width="106" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0005" x="559" y="4" width="106" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0006" x="669" y="4" width="104" height="832" frameX="0" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0007" x="669" y="4" width="104" height="832" frameX="0" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0008" x="777" y="4" width="100" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0009" x="881" y="4" width="106" height="832" frameX="-2.3994" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0010" x="991" y="4" width="106" height="832" frameX="-2.3994" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0011" x="1101" y="4" width="100" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0012" x="1205" y="4" width="99" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0013" x="1308" y="4" width="100" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0014" x="1412" y="4" width="99" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0015" x="4" y="4" width="100" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0016" x="108" y="4" width="113" height="832" frameX="-1.9995" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0017" x="225" y="4" width="113" height="832" frameX="-1.9995" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0018" x="342" y="4" width="103" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+	<SubTexture name="columna izq0019" x="449" y="4" width="106" height="832" frameX="-5.1987" frameY="0" frameWidth="115.1719" frameHeight="832.1968" />
+</TextureAtlas>

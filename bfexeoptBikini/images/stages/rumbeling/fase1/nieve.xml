@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="nieve.png" width="4608" height="4389">
+  <SubTexture name="nieve_final instancia 10000" x="0" y="235" width="328" height="272" frameX="-15.674" frameY="-27.5106" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10001" x="0" y="235" width="328" height="272" frameX="-15.674" frameY="-27.5106" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10002" x="403" y="0" width="334" height="216" frameX="-15.834" frameY="-32.4689" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10003" x="403" y="0" width="334" height="216" frameX="-15.834" frameY="-32.4689" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10004" x="0" y="507" width="322" height="181" frameX="-0.9596" frameY="-24.3117" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10005" x="0" y="507" width="322" height="181" frameX="-0.9596" frameY="-24.3117" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10006" x="329" y="473" width="340" height="229" frameX="-20.1523" frameY="-0.9597" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10007" x="329" y="473" width="340" height="229" frameX="-20.1523" frameY="-0.9597" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10008" x="329" y="235" width="339" height="238" frameX="-37.5857" frameY="-6.0779" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10009" x="329" y="235" width="339" height="238" frameX="-37.5857" frameY="-6.0779" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10010" x="0" y="0" width="402" height="234" frameX="-23.0313" frameY="-5.2782" frameWidth="427.0378" frameHeight="301.0171" />
+  <SubTexture name="nieve_final instancia 10011" x="0" y="0" width="402" height="234" frameX="-23.0313" frameY="-5.2782" frameWidth="427.0378" frameHeight="301.0171" />
+</TextureAtlas>

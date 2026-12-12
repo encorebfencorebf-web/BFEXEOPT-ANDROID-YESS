@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pacma_run.png"><SubTexture name="idle0000" x="0" y="0" width="1253" height="97" frameX="-13.9196" frameY="0" frameWidth="1279.9591" frameHeight="96.5" />
+<SubTexture name="idle0001" x="0" y="97" width="1253" height="96" frameX="-0.32" frameY="0" frameWidth="1279.9591" frameHeight="96.5" />
+<SubTexture name="idle0002" x="1253" y="0" width="1253" height="97" frameX="-26.3992" frameY="0" frameWidth="1279.9591" frameHeight="96.5" />
+</TextureAtlas>

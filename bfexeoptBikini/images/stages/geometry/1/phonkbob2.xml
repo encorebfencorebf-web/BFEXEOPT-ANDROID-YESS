@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="phonkbob2.png">
+<SubTexture name="phonkbob2 dance0000" x="0" y="0" width="884" height="1073" frameX="-164" frameY="-32" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0001" x="0" y="0" width="884" height="1073" frameX="-164" frameY="-32" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0002" x="884" y="0" width="878" height="1046" frameX="-176" frameY="-59" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0003" x="884" y="0" width="878" height="1046" frameX="-176" frameY="-59" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0004" x="884" y="0" width="878" height="1046" frameX="-176" frameY="-59" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0005" x="884" y="0" width="878" height="1046" frameX="-176" frameY="-59" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0006" x="1762" y="0" width="915" height="1042" frameX="-164" frameY="-63" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0007" x="1762" y="0" width="915" height="1042" frameX="-164" frameY="-63" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0008" x="0" y="1073" width="903" height="999" frameX="-160" frameY="-106" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0009" x="0" y="1073" width="903" height="999" frameX="-160" frameY="-106" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0010" x="0" y="1073" width="903" height="999" frameX="-160" frameY="-106" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0011" x="0" y="1073" width="903" height="999" frameX="-160" frameY="-106" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0012" x="0" y="1073" width="903" height="999" frameX="-160" frameY="-106" frameWidth="1292" frameHeight="1166" />
+<SubTexture name="phonkbob2 dance0013" x="0" y="1073" width="903" height="999" frameX="-160" frameY="-106" frameWidth="1292" frameHeight="1166" />
+</TextureAtlas>

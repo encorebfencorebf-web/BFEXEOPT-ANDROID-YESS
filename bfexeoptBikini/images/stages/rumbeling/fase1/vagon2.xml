@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="vagon2.png" width="2738" height="1392">
+	<SubTexture name="vagon2_final instancia 10000" x="730" y="0" width="365" height="557" frameX="0" frameY="0" frameWidth="365.9332" frameHeight="557.8003" />
+	<SubTexture name="vagon2_final instancia 10001" x="0" y="0" width="365" height="556" frameX="0" frameY="0" frameWidth="365.9332" frameHeight="557.8003" />
+	<SubTexture name="vagon2_final instancia 10002" x="365" y="0" width="365" height="556" frameX="0" frameY="0" frameWidth="365.9332" frameHeight="557.8003" />
+</TextureAtlas>

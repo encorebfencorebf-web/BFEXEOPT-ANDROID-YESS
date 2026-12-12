@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="lad.png">
+<SubTexture name="idle0000" x="2612" y="1760" width="965" height="438" frameX="-445" frameY="-404" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="left0000" x="2612" y="0" width="1191" height="440" frameX="-219" frameY="-403" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="left0001" x="2612" y="440" width="1167" height="440" frameX="-243" frameY="-403" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="right0000" x="0" y="2211" width="1311" height="438" frameX="-445" frameY="-404" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="right0001" x="1311" y="2211" width="1237" height="438" frameX="-445" frameY="-404" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="up0000" x="0" y="1246" width="949" height="483" frameX="-446" frameY="-356" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="up0001" x="973" y="1729" width="973" height="462" frameX="-445" frameY="-379" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="down0000" x="0" y="0" width="858" height="634" frameX="-552" frameY="-403" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="down0001" x="0" y="634" width="896" height="612" frameX="-514" frameY="-403" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="lmiss0000" x="2612" y="880" width="1191" height="440" frameX="-219" frameY="-403" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="lmiss0001" x="2612" y="1320" width="1167" height="440" frameX="-243" frameY="-403" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="rmiss0000" x="0" y="2649" width="1311" height="438" frameX="-445" frameY="-404" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="rmiss0001" x="1311" y="2649" width="1307" height="438" frameX="-445" frameY="-404" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="umiss0000" x="949" y="1246" width="949" height="483" frameX="-446" frameY="-356" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="umiss0001" x="0" y="1729" width="973" height="482" frameX="-445" frameY="-359" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="dmiss0000" x="858" y="0" width="858" height="634" frameX="-552" frameY="-403" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="dmiss0001" x="1716" y="0" width="896" height="612" frameX="-514" frameY="-403" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

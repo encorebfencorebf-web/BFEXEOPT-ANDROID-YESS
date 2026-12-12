@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fondo.png">
+	
+	
+	<SubTexture name="fondo0000" x="1" y="1" width="718" height="313" frameX="-1.1203" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0001" x="1" y="1" width="718" height="313" frameX="-1.1203" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0002" x="1" y="1" width="718" height="313" frameX="-1.1203" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0003" x="1" y="1" width="718" height="313" frameX="-1.1203" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0004" x="1" y="1" width="718" height="313" frameX="-1.1203" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0005" x="1" y="1" width="718" height="313" frameX="-1.1203" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0006" x="1" y="315" width="719" height="314" frameX="-0.8002" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0007" x="1" y="315" width="719" height="314" frameX="-0.8002" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0008" x="1" y="315" width="719" height="314" frameX="-0.8002" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0009" x="1" y="315" width="719" height="314" frameX="-0.8002" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0010" x="1" y="315" width="719" height="314" frameX="-0.8002" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0011" x="1" y="315" width="719" height="314" frameX="-0.8002" frameY="0" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0012" x="1" y="630" width="720" height="311" frameX="0" frameY="-2.7206" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0013" x="1" y="630" width="720" height="311" frameX="0" frameY="-2.7206" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0014" x="1" y="630" width="720" height="311" frameX="0" frameY="-2.7206" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0015" x="1" y="630" width="720" height="311" frameX="0" frameY="-2.7206" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0016" x="1" y="630" width="720" height="311" frameX="0" frameY="-2.7206" frameWidth="720.1538" frameHeight="313.827" />
+	<SubTexture name="fondo0017" x="1" y="630" width="720" height="311" frameX="0" frameY="-2.7206" frameWidth="720.1538" frameHeight="313.827" />
+</TextureAtlas>

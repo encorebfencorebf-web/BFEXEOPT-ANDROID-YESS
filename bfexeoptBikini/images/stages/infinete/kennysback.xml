@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="kennysback.png">
+	
+	
+	<SubTexture name="loop0000" x="529" y="71" width="405" height="95" pivotX="1603.85" pivotY="596.3" />
+	<SubTexture name="loop0001" x="1" y="167" width="405" height="95" />
+	<SubTexture name="loop0002" x="406" y="167" width="405" height="95" />
+	<SubTexture name="loop0003" x="812" y="167" width="405" height="95" />
+	<SubTexture name="loop0004" x="1" y="263" width="405" height="96" />
+	<SubTexture name="loop0005" x="406" y="263" width="405" height="96" />
+	<SubTexture name="loop0006" x="812" y="263" width="405" height="96" />
+	<SubTexture name="loop0007" x="1" y="360" width="405" height="95" />
+	<SubTexture name="loop0008" x="406" y="360" width="405" height="95" />
+	<SubTexture name="loop0009" x="812" y="360" width="405" height="95" />
+	<SubTexture name="loop0010" x="1" y="456" width="405" height="95" />
+	<SubTexture name="loop0011" x="406" y="456" width="405" height="95" />
+	<SubTexture name="loop0012" x="812" y="456" width="405" height="95" />
+	<SubTexture name="loop0013" x="1" y="552" width="405" height="95" />
+	<SubTexture name="loop0014" x="406" y="552" width="405" height="95" />
+	<SubTexture name="loop0015" x="812" y="552" width="405" height="95" />
+	<SubTexture name="loop0016" x="1" y="648" width="405" height="96" />
+	<SubTexture name="loop0017" x="406" y="648" width="405" height="96" />
+	<SubTexture name="loop0018" x="812" y="648" width="405" height="96" />
+	<SubTexture name="loop0019" x="1" y="745" width="405" height="95" />
+	<SubTexture name="loop0020" x="406" y="745" width="405" height="95" />
+	<SubTexture name="loop0021" x="812" y="745" width="405" height="95" />
+	<SubTexture name="loop0022" x="1" y="841" width="405" height="95" />
+	<SubTexture name="loop0023" x="406" y="841" width="405" height="95" />
+	<SubTexture name="loop0024" x="812" y="841" width="405" height="95" />
+	<SubTexture name="loop0025" x="1" y="937" width="405" height="95" />
+	<SubTexture name="loop0026" x="406" y="937" width="405" height="95" />
+	<SubTexture name="gilipollas0000" x="1" y="1" width="175" height="69" pivotX="870.45" pivotY="397.95" />
+	<SubTexture name="gilipollas0001" x="1" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0002" x="177" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0003" x="177" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0004" x="177" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0005" x="353" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0006" x="353" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0007" x="353" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0008" x="529" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0009" x="529" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0010" x="705" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0011" x="705" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0012" x="705" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0013" x="881" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0014" x="881" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0015" x="881" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0016" x="1057" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0017" x="1057" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0018" x="1057" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0019" x="1057" y="1" width="175" height="69" />
+	<SubTexture name="gilipollas0020" x="1" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0021" x="1" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0022" x="1" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0023" x="1" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0024" x="177" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0025" x="177" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0026" x="177" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0027" x="353" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0028" x="353" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0029" x="353" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0030" x="353" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0031" x="353" y="71" width="175" height="69" />
+	<SubTexture name="gilipollas0032" x="353" y="71" width="175" height="69" />
+	<SubTexture name="suprised0000" x="812" y="937" width="186" height="68" pivotX="937.4" pivotY="388.45" />
+	<SubTexture name="suprised0001" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0002" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0003" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0004" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0005" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0006" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0007" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0008" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0009" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0010" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0011" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0012" x="812" y="937" width="186" height="68" />
+	<SubTexture name="suprised0013" x="812" y="937" width="186" height="68" />
+</TextureAtlas>

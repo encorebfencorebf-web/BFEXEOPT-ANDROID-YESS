@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="black.png" width="2056" height="1783">
+	<SubTexture name="run0000" x="0" y="0" width="305" height="210" frameX="-35.9825" frameY="-14.7958" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="run0001" x="306" y="0" width="293" height="219" frameX="-45.9776" frameY="-12.3965" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="run0002" x="599" y="0" width="223" height="274" rotated="true" frameX="-57.572" frameY="-9.9972" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="run0003" x="227" y="441" width="214" height="224" frameX="-93.1547" frameY="-24.3932" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="run0004" x="506" y="275" width="229" height="218" frameX="-74.3638" frameY="-15.1957" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="run0005" x="277" y="219" width="229" height="222" frameX="-71.965" frameY="-13.9961" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="run0006" x="0" y="436" width="227" height="223" frameX="-71.5652" frameY="-16.7953" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="run0007" x="0" y="211" width="277" height="225" frameX="-50.7753" frameY="-23.1935" frameWidth="371.4193" frameHeight="275.5227" />
+	<SubTexture name="walk0000" x="441" y="493" width="181" height="220" frameX="-37.1819" frameY="-28.7919" frameWidth="242.6819" frameHeight="275.5227" />
+	<SubTexture name="walk0001" x="622" y="493" width="179" height="218" frameX="-36.3823" frameY="-31.1913" frameWidth="242.6819" frameHeight="275.5227" />
+</TextureAtlas>

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="look_warrior.png">
+	
+	
+	<SubTexture name="warrrior0000" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0001" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0002" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0003" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0004" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0005" x="3" y="2" width="156" height="80" frameX="-614.6499" frameY="-349.1147" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0006" x="3" y="2" width="156" height="80" frameX="-614.6499" frameY="-349.1147" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0007" x="161" y="2" width="181" height="165" frameX="-581.458" frameY="-221.9458" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0008" x="161" y="2" width="181" height="165" frameX="-581.458" frameY="-221.9458" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0009" x="343" y="2" width="140" height="198" frameX="-525.8716" frameY="-82.3799" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0010" x="343" y="2" width="140" height="198" frameX="-525.8716" frameY="-82.3799" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0011" x="485" y="2" width="148" height="168" frameX="-429.4951" frameY="-38.3906" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0012" x="485" y="2" width="148" height="168" frameX="-429.4951" frameY="-38.3906" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0013" x="634" y="2" width="149" height="190" frameX="-335.5181" frameY="0" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0014" x="634" y="2" width="149" height="190" frameX="-335.5181" frameY="0" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0015" x="784" y="2" width="191" height="177" frameX="-259.5366" frameY="-11.5972" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0016" x="784" y="2" width="191" height="177" frameX="-259.5366" frameY="-11.5972" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0017" x="977" y="2" width="189" height="168" frameX="-195.9521" frameY="-54.7866" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0018" x="977" y="2" width="189" height="168" frameX="-195.9521" frameY="-54.7866" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0019" x="1167" y="2" width="155" height="171" frameX="-162.7603" frameY="-117.1714" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0020" x="1167" y="2" width="155" height="171" frameX="-162.7603" frameY="-117.1714" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0021" x="1324" y="2" width="171" height="209" frameX="-64.3843" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0022" x="1324" y="2" width="171" height="209" frameX="-64.3843" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0023" x="2" y="212" width="183" height="184" frameX="0" frameY="-243.9404" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0024" x="2" y="212" width="183" height="184" frameX="0" frameY="-243.9404" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0025" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0026" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0027" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0028" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0029" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0030" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0031" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0032" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0033" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0034" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0035" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0036" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0037" x="187" y="212" width="161" height="167" frameX="-19.5952" frameY="-223.9453" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0038" x="187" y="212" width="161" height="167" frameX="-19.5952" frameY="-223.9453" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0039" x="350" y="212" width="143" height="192" frameX="-99.5757" frameY="-190.7534" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0040" x="350" y="212" width="143" height="192" frameX="-99.5757" frameY="-190.7534" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0041" x="495" y="212" width="154" height="223" frameX="-226.3447" frameY="-52.7871" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0042" x="495" y="212" width="154" height="223" frameX="-226.3447" frameY="-52.7871" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0043" x="650" y="212" width="179" height="200" frameX="-255.5376" frameY="-17.5957" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0044" x="650" y="212" width="179" height="200" frameX="-255.5376" frameY="-17.5957" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0045" x="830" y="212" width="191" height="197" frameX="-281.1313" frameY="-27.1934" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0046" x="830" y="212" width="191" height="197" frameX="-281.1313" frameY="-27.1934" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0047" x="1023" y="212" width="218" height="171" frameX="-374.3086" frameY="-79.9805" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0048" x="1023" y="212" width="218" height="171" frameX="-374.3086" frameY="-79.9805" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0049" x="1242" y="212" width="163" height="184" frameX="-492.6797" frameY="-151.9629" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0050" x="1242" y="212" width="163" height="184" frameX="-492.6797" frameY="-151.9629" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0051" x="1407" y="212" width="156" height="206" frameX="-548.666" frameY="-197.5518" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0052" x="1407" y="212" width="156" height="206" frameX="-548.666" frameY="-197.5518" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0053" x="1565" y="212" width="60" height="64" frameX="-638.644" frameY="-341.9165" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0054" x="1565" y="212" width="60" height="64" frameX="-638.644" frameY="-341.9165" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0055" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0056" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0057" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+	<SubTexture name="warrrior0058" x="2" y="2" width="1" height="1" frameX="-366.7104" frameY="-150.3633" frameWidth="770.6118" frameHeight="429.895" />
+</TextureAtlas>

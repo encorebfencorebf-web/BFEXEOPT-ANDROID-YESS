@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.5 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="grillEnd.png" width="1755" height="1763" spritePadding="3" borderPadding="1">
+	<SubTexture name="claude" x="816" y="950" width="809" height="809" frameX="-85" frameY="-85" frameWidth="980" frameHeight="980"/>
+	<SubTexture name="gemini" x="1" y="950" width="812" height="812" frameX="-84" frameY="-84" frameWidth="980" frameHeight="980"/>
+	<SubTexture name="meta" x="947" y="1" width="807" height="807" frameX="-86" frameY="-86" frameWidth="980" frameHeight="980"/>
+	<SubTexture name="sora" x="1" y="1" width="943" height="946" frameX="-11" frameY="-11" frameWidth="980" frameHeight="979"/>
+</TextureAtlas>

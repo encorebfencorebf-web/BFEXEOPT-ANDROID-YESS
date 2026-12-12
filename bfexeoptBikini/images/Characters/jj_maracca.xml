@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="jj_maracca.png">
+	
+	
+	<SubTexture name="maracca0000" x="1.599609" y="1.599609" width="291.528809" height="297.127441" frameX="-20.794922" frameY="-18.79541" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0001" x="1.599609" y="1.599609" width="291.528809" height="297.127441" frameX="-20.794922" frameY="-18.79541" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0002" x="1.599609" y="1.599609" width="291.528809" height="297.127441" frameX="-20.794922" frameY="-18.79541" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0003" x="294.728027" y="1.599609" width="287.529785" height="311.124023" frameX="-21.594727" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0004" x="294.728027" y="1.599609" width="287.529785" height="311.124023" frameX="-21.594727" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0005" x="294.728027" y="1.599609" width="287.529785" height="311.124023" frameX="-21.594727" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0006" x="583.857422" y="1.599609" width="281.53125" height="259.936523" frameX="-31.592285" frameY="-18.79541" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0007" x="583.857422" y="1.599609" width="281.53125" height="259.936523" frameX="-31.592285" frameY="-18.79541" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0008" x="583.857422" y="1.599609" width="281.53125" height="259.936523" frameX="-31.592285" frameY="-18.79541" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0009" x="866.988281" y="1.599609" width="291.928711" height="317.522461" frameX="-11.99707" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0010" x="866.988281" y="1.599609" width="291.928711" height="317.522461" frameX="-11.99707" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0011" x="866.988281" y="1.599609" width="291.928711" height="317.522461" frameX="-11.99707" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0012" x="1160.516602" y="1.599609" width="308.724609" height="299.926758" frameX="0" frameY="-13.59668" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0013" x="1160.516602" y="1.599609" width="308.724609" height="299.926758" frameX="0" frameY="-13.59668" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0014" x="1160.516602" y="1.599609" width="308.724609" height="299.926758" frameX="0" frameY="-13.59668" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0015" x="1.599609" y="320.72168" width="290.729004" height="268.734375" frameX="-13.196777" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0016" x="1.599609" y="320.72168" width="290.729004" height="268.734375" frameX="-13.196777" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+	<SubTexture name="maracca0017" x="1.599609" y="320.72168" width="290.729004" height="268.734375" frameX="-13.196777" frameY="-0.399902" frameWidth="318.322266" frameHeight="319.12207" />
+</TextureAtlas>

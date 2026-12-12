@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pacma_fire.png">
+	
+	
+	<SubTexture name="fuego instancia 10000" x="2" y="2" width="182" height="169" frameX="-6.7983" frameY="-45.5889" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10001" x="185" y="2" width="195" height="173" frameX="-7.1982" frameY="-40.79" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10002" x="382" y="2" width="193" height="197" frameX="0" frameY="-14.7964" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10003" x="577" y="2" width="190" height="198" frameX="-32.792" frameY="-18.7954" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10004" x="2" y="202" width="191" height="223" frameX="-33.5918" frameY="0" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10005" x="195" y="202" width="176" height="145" frameX="-50.3877" frameY="-69.9829" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10006" x="373" y="202" width="170" height="145" frameX="-53.9868" frameY="-71.5825" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10007" x="545" y="202" width="173" height="180" frameX="-41.9897" frameY="-32.3921" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10008" x="2" y="426" width="171" height="184" frameX="-43.5894" frameY="-33.9917" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10009" x="175" y="426" width="174" height="172" frameX="-13.5967" frameY="-48.7881" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10010" x="351" y="426" width="153" height="165" frameX="-21.9946" frameY="-55.9863" frameWidth="226.7446" frameHeight="222.7456" />
+	<SubTexture name="fuego instancia 10011" x="505" y="426" width="162" height="179" frameX="-21.9946" frameY="-40.3901" frameWidth="226.7446" frameHeight="222.7456" />
+</TextureAtlas>

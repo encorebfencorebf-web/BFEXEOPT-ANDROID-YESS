@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="mintos.png">
+	
+	
+	<SubTexture name="mintos0000" x="0" y="0" width="912" height="510" pivotX="16.8" pivotY="26.95" frameX="0" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0001" x="0" y="0" width="912" height="510" frameX="0" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0002" x="0" y="0" width="912" height="510" frameX="0" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0003" x="0" y="0" width="912" height="510" frameX="0" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0004" x="0" y="0" width="912" height="510" frameX="0" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0005" x="0" y="0" width="912" height="510" frameX="0" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0006" x="0" y="510" width="899" height="525" frameX="-6.3984" frameY="0" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0007" x="0" y="510" width="899" height="525" frameX="-6.3984" frameY="0" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0008" x="0" y="510" width="899" height="525" frameX="-6.3984" frameY="0" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0009" x="0" y="510" width="899" height="525" frameX="-6.3984" frameY="0" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0010" x="0" y="510" width="899" height="525" frameX="-6.3984" frameY="0" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0011" x="0" y="510" width="899" height="525" frameX="-6.3984" frameY="0" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0012" x="0" y="1035" width="910" height="505" frameX="-6.3984" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0013" x="0" y="1035" width="910" height="505" frameX="-6.3984" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0014" x="0" y="1035" width="910" height="505" frameX="-6.3984" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0015" x="0" y="1035" width="910" height="505" frameX="-6.3984" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0016" x="0" y="1035" width="910" height="505" frameX="-6.3984" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+	<SubTexture name="mintos0017" x="0" y="1035" width="910" height="505" frameX="-6.3984" frameY="-10.3975" frameWidth="916.1763" frameHeight="525.4717" />
+</TextureAtlas>

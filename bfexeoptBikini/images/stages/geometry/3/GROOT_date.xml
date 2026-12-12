@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GROOT_date.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="angry0000" x="134" y="0" width="91" height="104" frameX="2" frameY="2" frameWidth="87" frameHeight="100"/>
+	<SubTexture name="eyes0000" x="0" y="0" width="134" height="107" frameX="2" frameY="2" frameWidth="130" frameHeight="103"/>
+	<SubTexture name="laugh0000" x="0" y="107" width="98" height="111" frameX="2" frameY="2" frameWidth="94" frameHeight="107"/>
+</TextureAtlas>

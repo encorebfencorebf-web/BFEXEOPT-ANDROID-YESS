@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="subaru.png">
+	
+	
+	<SubTexture name="down0000" x="1.999512" y="1.999512" width="155.162109" height="161.960449" pivotX="55.5" pivotY="398.55" />
+	<SubTexture name="down0001" x="1.999512" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0002" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0003" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0004" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0005" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0006" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0007" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0008" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down0009" x="159.161133" y="1.999512" width="155.162109" height="161.960449" />
+	<SubTexture name="down miss0000" x="316.322754" y="1.999512" width="151.962891" height="161.960449" pivotX="47.15" pivotY="398.55" />
+	<SubTexture name="down miss0001" x="316.322754" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0002" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0003" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0004" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0005" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0006" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0007" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0008" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="down miss0009" x="470.285156" y="1.999512" width="151.962891" height="161.960449" />
+	<SubTexture name="idle0000" x="624.247559" y="1.999512" width="144.764648" height="189.953613" pivotX="155.15" pivotY="475.1" />
+	<SubTexture name="idle0001" x="624.247559" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0002" x="624.247559" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0003" x="624.247559" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0004" x="624.247559" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0005" x="771.011719" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0006" x="771.011719" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0007" x="771.011719" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0008" x="771.011719" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="idle0009" x="771.011719" y="1.999512" width="144.764648" height="189.953613" />
+	<SubTexture name="left0000" x="917.775879" y="1.999512" width="161.560547" height="211.148438" pivotX="68.65" pivotY="525.85" />
+	<SubTexture name="left0001" x="917.775879" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0002" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0003" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0004" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0005" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0006" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0007" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0008" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0009" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0010" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left0011" x="1081.335938" y="1.999512" width="161.560547" height="211.148438" />
+	<SubTexture name="left miss0000" x="1244.895996" y="1.999512" width="158.76123" height="211.148438" pivotX="61.3" pivotY="525.85" />
+	<SubTexture name="left miss0001" x="1244.895996" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0002" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0003" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0004" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0005" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0006" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0007" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0008" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0009" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0010" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="left miss0011" x="1405.656738" y="1.999512" width="158.76123" height="211.148438" />
+	<SubTexture name="right0000" x="1.999512" y="215.147461" width="139.96582" height="193.152832" pivotX="96.8" pivotY="480.4" />
+	<SubTexture name="right0001" x="1.999512" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0002" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0003" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0004" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0005" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0006" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0007" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0008" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0009" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0010" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right0011" x="143.964844" y="215.147461" width="139.96582" height="193.152832" />
+	<SubTexture name="right miss0000" x="285.930176" y="215.147461" width="137.566406" height="193.152832" pivotX="90.05" pivotY="480.4" />
+	<SubTexture name="right miss0001" x="285.930176" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0002" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0003" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0004" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0005" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0006" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0007" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0008" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0009" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0010" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="right miss0011" x="425.496094" y="215.147461" width="137.566406" height="193.152832" />
+	<SubTexture name="up0000" x="565.062012" y="215.147461" width="141.165527" height="222.745605" pivotX="51.85" pivotY="496.2" />
+	<SubTexture name="up0001" x="565.062012" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0002" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0003" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0004" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0005" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0006" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0007" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0008" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up0009" x="708.227051" y="215.147461" width="141.165527" height="222.745605" />
+	<SubTexture name="up miss0000" x="851.39209" y="215.147461" width="139.166016" height="222.345703" pivotX="46.35" pivotY="492.7" />
+	<SubTexture name="up miss0001" x="851.39209" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0002" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0003" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0004" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0005" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0006" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0007" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0008" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+	<SubTexture name="up miss0009" x="992.557617" y="215.147461" width="139.166016" height="222.345703" />
+</TextureAtlas>

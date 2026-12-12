@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="flowerglitch.png">
+<SubTexture name="flowerglitch flor0000" x="260" y="123" width="259" height="123" frameX="-82.7031" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0001" x="0" y="124" width="260" height="123" frameX="-82.7031" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0002" x="0" y="247" width="261" height="123" frameX="-82.7031" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0003" x="0" y="0" width="260" height="124" frameX="-81.5834" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0004" x="260" y="0" width="260" height="123" frameX="-82.7031" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0005" x="0" y="247" width="261" height="123" frameX="-82.7031" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0006" x="0" y="0" width="260" height="124" frameX="-81.5834" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0007" x="0" y="370" width="261" height="123" frameX="-80.4636" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+<SubTexture name="flowerglitch flor0008" x="520" y="0" width="264" height="123" frameX="-82.7031" frameY="0" frameWidth="505.0169" frameHeight="308.4648" />
+</TextureAtlas>
