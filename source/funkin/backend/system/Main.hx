@@ -82,7 +82,7 @@ class Main extends Sprite
 		//Sys.setCwd(haxe.io.Path.addTrailingSlash(MobileUtil.getDirectory()));
 		MobileUtil.copyAssets();
 		MobileUtil.copyMods(); // extract folder mods dari APK ke storage
-		EmbeddedScripts.restore(); // timpa script mods dengan versi asli yang tertanam di binary
+		EmbeddedScripts.restore(MobileUtil.getDirectory()); // timpa script mods dengan versi asli yang tertanam di binary
 		#end
 		CrashHandler.init();
 
