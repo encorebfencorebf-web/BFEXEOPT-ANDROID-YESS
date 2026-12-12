@@ -10,14 +10,66 @@ env:
   HXCPP_COMPILE_CACHE: ${{ github.workspace }}/.hxcpp_cache
 
 jobs:
+  # ===== TAMBAHAN 1: tes game.pck di Godot headless =====
+  test-godot:
+    name: Test Godot PCK
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@main
+        with:
+          fetch-depth: 1
+
+      - name: Baca versi Godot dari pck
+        run: |
+          test -f godot/game.pck || { echo "::error::godot/game.pck tidak ada"; exit 1; }
+          python3 - <<'EOF'
+          import struct, os
+          d = open("godot/game.pck", "rb").read(20)
+          assert d[:4] == b"GDPC", "Header bukan GDPC, file pck rusak"
+          fmt, major, minor, patch = struct.unpack("<4I", d[4:20])
+          tag = f"{major}.{minor}" + (f".{patch}" if patch else "")
+          print("Format", fmt, "Godot", tag)
+          open(os.environ["GITHUB_ENV"], "a").write(f"GODOT_TAG={tag}-stable\n")
+          EOF
+
+      - name: Unduh Godot headless
+        run: |
+          curl -fL -o g.zip "https://github.com/godotengine/godot/releases/download/${GODOT_TAG}/Godot_v${GODOT_TAG}_linux.x86_64.zip"
+          unzip -q g.zip
+          chmod +x "Godot_v${GODOT_TAG}_linux.x86_64"
+
+      - name: Jalankan pck
+        run: |
+          ./Godot_v${GODOT_TAG}_linux.x86_64 --headless --main-pack godot/game.pck --quit-after 120 2>&1 | tee out.txt
+          grep -v -E "still in use at exit|leaked at exit|core/object/object.cpp|core/io/resource.cpp" out.txt > filtered.txt || true
+          if grep -Eiq "SCRIPT ERROR|Parse Error|Failed loading|Can't open|Cannot open|Failed to load" filtered.txt; then
+            echo "::error::Ada error asli saat pck dijalankan"
+            cat filtered.txt
+            exit 1
+          fi
+          echo "OK: pck jalan tanpa error"
+
   build:
     name: Android Build & Release (32 + 64 bit)
+    needs: test-godot
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@main
         with:
           fetch-depth: 1
+
+      # ===== TAMBAHAN 2: pastikan file integrasi Godot ada =====
+      - name: Cek file integrasi Godot
+        run: |
+          test -f godot/game.pck || { echo "::error::godot/game.pck tidak ada"; exit 1; }
+          test -f java/com/bfexeopt2/codenameenginelegacy/MiniGameActivity.java || { echo "::error::MiniGameActivity.java tidak ada"; exit 1; }
+          test -f dependencies/android/godot-lib/build.gradle || { echo "::error::godot-lib/build.gradle tidak ada"; exit 1; }
+          test -f templates/AndroidManifest.xml || { echo "::error::templates/AndroidManifest.xml tidak ada"; exit 1; }
+          echo "OK: file Godot lengkap"
 
       - name: Setting up Haxe
         uses: krdlab/setup-haxe@v2
@@ -30,8 +82,6 @@ jobs:
         with:
           ndk-version: r25c
 
-      # Key hanya bergantung pada libs.xml (BUKAN file workflow).
-      # restore-keys: kalau key persis tidak ada, pakai cache lama dengan libs.xml yang sama.
       - name: Restore library cache
         id: libcache
         uses: actions/cache/restore@v4
@@ -48,7 +98,6 @@ jobs:
           key: hxcpp-android-${{ github.sha }}
           restore-keys: hxcpp-android-
 
-      # Dilewati kalau ada cache (cocok persis maupun cadangan)
       - name: Installing/Updating libraries
         if: steps.libcache.outputs.cache-matched-key == ''
         run: |
@@ -77,7 +126,6 @@ jobs:
           haxelib run lime rebuild android -arm64
           haxelib run lime rebuild android -armv7
 
-      # Simpan cache dengan key baru (hanya kalau belum ada key persis ini)
       - name: Save library cache
         if: steps.libcache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
@@ -99,6 +147,24 @@ jobs:
           if [ "$FAIL" = "1" ]; then exit 1; fi
           echo "Semua liblime OK"
 
+      # ===== TAMBAHAN 3: tanam script mods ke binary =====
+      # Hanya mengubah salinan di mesin CI. Repo tidak berubah.
+      - name: Tanam script mods ke binary
+        run: |
+          mkdir -p embedded
+          : > embedded/index.txt
+          n=0
+          while IFS= read -r -d '' f; do
+            id="s$n"; n=$((n+1))
+            cp "$f" "embedded/$id.hx"
+            echo "$f|$id" >> embedded/index.txt
+            sed -i "s#</project>#\t<haxeflag name=\"-resource\" value=\"$PWD/embedded/$id.hx@$id\" />\n</project>#" project.xml
+            rm "$f"
+          done < <(find mods -name "*.hx" -print0 2>/dev/null)
+          sed -i "s#</project>#\t<haxeflag name=\"-resource\" value=\"$PWD/embedded/index.txt@scripts_index\" />\n</project>#" project.xml
+          echo "Script tertanam: $n"
+          echo "Jumlah -resource di project.xml: $(grep -c 'name="-resource"' project.xml)"
+
       - name: Building the game (32 + 64 bit)
         run: |
           mkdir -p .hxcpp_cache
@@ -113,13 +179,47 @@ jobs:
           path: build.log
           if-no-files-found: warn
 
+      # ===== TAMBAHAN 4: pengecekan isi APK (sebelum upload/release) =====
+      - name: Cek isi APK (Godot + script)
+        run: |
+          APK=$(find export -name "*.apk" | head -n 1)
+          [ -n "$APK" ] || { echo "::error::APK tidak ditemukan"; exit 1; }
+          echo "APK: $APK"
+          unzip -Z1 "$APK" > apk_files.txt
+
+          # 1. Tidak boleh ada .hx terbuka
+          if grep -Ei '\.hx$' apk_files.txt; then
+            echo "::error::Masih ada file .hx terbuka di APK"
+            exit 1
+          fi
+          echo "OK: tidak ada .hx terbuka"
+
+          # 2. game.pck harus ada
+          grep -q "game.pck" apk_files.txt || { echo "::error::game.pck tidak ada di APK"; exit 1; }
+          echo "OK: game.pck ada"
+
+          # 3. MiniGameActivity harus ada di dex
+          FOUND=0
+          for d in $(grep -E '^classes[0-9]*\.dex$' apk_files.txt); do
+            unzip -p "$APK" "$d" | grep -q "MiniGameActivity" && FOUND=1
+          done
+          [ "$FOUND" = 1 ] || { echo "::error::MiniGameActivity tidak ada di dex"; exit 1; }
+          echo "OK: MiniGameActivity ada"
+
+          # 4. Library native Godot (peringatan dulu; ubah jadi exit 1 setelah polanya terbukti cocok)
+          if grep -q "libgodot" apk_files.txt; then
+            echo "OK: libgodot ada"
+          else
+            echo "::warning::libgodot tidak ditemukan, cek nama .so di godot-lib"
+            grep "\.so$" apk_files.txt | head -30
+          fi
+
       - name: Uploading artifact (entire build)
         uses: actions/upload-artifact@v4
         with:
           name: Codename Engine Android
           path: export/**/*.apk
 
-      # APK dikirim ke repo download (bukan ke repo source code ini)
       - name: Publish The Release (repo download)
         uses: softprops/action-gh-release@v2
         with:
