@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
+import android.os.Environment;
 import android.util.Log;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -93,17 +94,32 @@ public class GodotLauncher {
 	}
 
 	/**
-	 * Catat ke logcat dan ke file:
-	 * /sdcard/Android/data/com.bfexeopt2.codenameenginelegacy/files/minigame_log.txt
+	 * Catat ke logcat dan ke file yang bisa dibuka file manager biasa:
+	 *   /sdcard/BFEXEOPTFILE/minigame_log.txt   (utama)
+	 * Cadangan (hanya bisa dibuka lewat adb atau file manager khusus):
+	 *   /sdcard/Android/data/com.bfexeopt2.codenameenginelegacy/files/minigame_log.txt
 	 */
 	public static void log(Context c, String msg) {
 		Log.e(TAG, msg);
+		String line = new java.util.Date() + "  " + msg + "\n";
+
+		// 1. Folder publik di /sdcard (butuh izin akses semua file, yang diminta game saat pertama dibuka)
+		try {
+			File dir = new File(Environment.getExternalStorageDirectory(), "BFEXEOPTFILE");
+			if (!dir.exists()) dir.mkdirs();
+			FileWriter w = new FileWriter(new File(dir, "minigame_log.txt"), true);
+			w.write(line);
+			w.close();
+		} catch (Throwable ignored) {
+		}
+
+		// 2. Cadangan di folder khusus aplikasi
 		try {
 			if (c == null) return;
 			File dir = c.getExternalFilesDir(null);
 			if (dir == null) return;
 			FileWriter w = new FileWriter(new File(dir, "minigame_log.txt"), true);
-			w.write(new java.util.Date() + "  " + msg + "\n");
+			w.write(line);
 			w.close();
 		} catch (Throwable ignored) {
 		}
