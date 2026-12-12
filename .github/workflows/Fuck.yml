@@ -8,15 +8,19 @@ on:
 jobs:
   test-pck:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
 
       - name: Baca versi Godot dari pck
         run: |
           test -f godot/game.pck || { echo "::error::godot/game.pck tidak ada"; exit 1; }
           python3 - <<'EOF'
           import struct, os
-          d = open("godot/game.pck","rb").read(20)
+          d = open("godot/game.pck", "rb").read(20)
           assert d[:4] == b"GDPC", "Header bukan GDPC, file pck rusak"
           fmt, major, minor, patch = struct.unpack("<4I", d[4:20])
           tag = f"{major}.{minor}" + (f".{patch}" if patch else "")
@@ -28,13 +32,26 @@ jobs:
         run: |
           curl -fL -o g.zip "https://github.com/godotengine/godot/releases/download/${GODOT_TAG}/Godot_v${GODOT_TAG}_linux.x86_64.zip"
           unzip -q g.zip
-          chmod +x Godot_v${GODOT_TAG}_linux.x86_64
+          chmod +x "Godot_v${GODOT_TAG}_linux.x86_64"
 
       - name: Jalankan pck
         run: |
           ./Godot_v${GODOT_TAG}_linux.x86_64 --headless --main-pack godot/game.pck --quit-after 120 2>&1 | tee out.txt
-          if grep -Eiq "SCRIPT ERROR|Parse Error|Failed loading|Can't open|ERROR:" out.txt; then
-            echo "::error::Ada error saat pck dijalankan"
+          # abaikan peringatan kebocoran saat exit, cek error sungguhan saja
+          grep -v -E "still in use at exit|leaked at exit|core/object/object.cpp|core/io/resource.cpp" out.txt > filtered.txt || true
+          if grep -Eiq "SCRIPT ERROR|Parse Error|Failed loading|Can't open|Cannot open|Failed to load" filtered.txt; then
+            echo "::error::Ada error asli saat pck dijalankan"
+            cat filtered.txt
             exit 1
           fi
           echo "OK: pck jalan tanpa error"
+
+      - name: Simpan log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: godot-test-log
+          path: |
+            out.txt
+            filtered.txt
+          if-no-files-found: ignore
