@@ -1,0 +1,21 @@
+apply plugin: 'com.android.library'
+
+android {
+	namespace 'com.bfexeopt2.godotlib'
+	compileSdkVersion Integer.parseInt(project.ANDROID_BUILD_SDK_VERSION)
+
+	defaultConfig {
+		minSdkVersion 24
+		targetSdkVersion Integer.parseInt(project.ANDROID_BUILD_TARGET_SDK_VERSION)
+	}
+}
+
+repositories {
+	mavenCentral()
+	google()
+}
+
+dependencies {
+	// Harus sama persis dengan versi Godot yang mengekspor .pck
+	api 'org.godotengine:godot:4.7.2.stable'
+}
