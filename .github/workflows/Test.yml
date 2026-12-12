@@ -257,12 +257,13 @@ jobs:
           ls -lh "$APK"
           unzip -Z1 "$APK" > apk_files.txt
 
-          # 1. Tidak boleh ada .hx terbuka
-          if grep -Ei '\.hx$' apk_files.txt; then
-            echo "::error::Masih ada file .hx terbuka di APK"
+          # 1. Tidak boleh ada .hx terbuka di folder mods
+          #    (hanya folder mods; script bawaan engine di assets/ memang berupa .hx dan harus tetap ada)
+          if grep -Ei '(^|/)mods/.*\.hx$' apk_files.txt; then
+            echo "::error::Masih ada file .hx terbuka di folder mods APK"
             exit 1
           fi
-          echo "OK: tidak ada .hx terbuka"
+          echo "OK: tidak ada .hx terbuka di mods"
 
           # 2. game.pck harus ada
           grep -q "game.pck" apk_files.txt || { echo "::error::game.pck tidak ada di APK"; exit 1; }
@@ -287,11 +288,15 @@ jobs:
             fi
           done
 
+      # APK ~800MB+ bisa melewati kuota penyimpanan artifact akun gratis (500MB).
+      # continue-on-error supaya kegagalan di sini TIDAK menghentikan publish release di bawah.
       - name: Uploading artifact (entire build)
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: Codename Engine Android
           path: export/**/*.apk
+          retention-days: 1
 
       - name: Publish The Release (repo download)
         uses: softprops/action-gh-release@v2
