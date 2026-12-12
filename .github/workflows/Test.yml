@@ -1,1 +1,132 @@
-duxk
+name: Android Build & Release
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+env:
+  HXCPP_COMPILE_CACHE: ${{ github.workspace }}/.hxcpp_cache
+
+jobs:
+  build:
+    name: Android Build & Release (32 + 64 bit)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@main
+        with:
+          fetch-depth: 1
+
+      - name: Setting up Haxe
+        uses: krdlab/setup-haxe@v2
+        with:
+          haxe-version: 4.3.7
+
+      - name: Setup Android NDK
+        id: setup-ndk
+        uses: nttld/setup-ndk@main
+        with:
+          ndk-version: r25c
+
+      # Key hanya bergantung pada libs.xml (BUKAN file workflow).
+      # restore-keys: kalau key persis tidak ada, pakai cache lama dengan libs.xml yang sama.
+      - name: Restore library cache
+        id: libcache
+        uses: actions/cache/restore@v4
+        with:
+          path: .haxelib
+          key: haxelib-android-${{ hashFiles('libs.xml') }}
+          restore-keys: |
+            haxelib-android-${{ hashFiles('libs.xml') }}-
+
+      - name: Restore C++ compile cache
+        uses: actions/cache@v4
+        with:
+          path: .hxcpp_cache
+          key: hxcpp-android-${{ github.sha }}
+          restore-keys: hxcpp-android-
+
+      # Dilewati kalau ada cache (cocok persis maupun cadangan)
+      - name: Installing/Updating libraries
+        if: steps.libcache.outputs.cache-matched-key == ''
+        run: |
+          haxe -cp commandline -D analyzer-optimize --run Main setup -s
+
+      - name: Configure Android
+        run: |
+          haxelib run lime setup -alias -y
+          haxelib run lime config ANDROID_SDK $ANDROID_HOME
+          haxelib run lime config ANDROID_NDK_ROOT $ANDROID_NDK_HOME
+          haxelib run lime config JAVA_HOME $JAVA_HOME_17_X64
+          haxelib run lime config ANDROID_SETUP true
+
+      - name: Fix Haxelib
+        run: |
+          haxelib set lime git
+          haxelib set hxcpp git
+          haxelib set flixel git
+          haxelib set flixel-addons git
+          haxelib set flxanimate git
+          haxelib set hxdiscord_rpc git
+
+      - name: Rebuild Lime for Android (arm64 + armv7)
+        if: steps.libcache.outputs.cache-matched-key == ''
+        run: |
+          haxelib run lime rebuild android -arm64
+          haxelib run lime rebuild android -armv7
+
+      # Simpan cache dengan key baru (hanya kalau belum ada key persis ini)
+      - name: Save library cache
+        if: steps.libcache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .haxelib
+          key: haxelib-android-${{ hashFiles('libs.xml') }}
+
+      - name: Verify liblime (fail fast)
+        run: |
+          LIME=$(haxelib libpath lime)
+          FAIL=0
+          for N in liblime-64.so liblime-v7.so; do
+            F="${LIME}ndll/Android/$N"
+            if readelf --dyn-syms "$F" | grep __emutls_get_address | grep -q " UND "; then
+              echo "$N masih rusak (UND __emutls_get_address)"
+              FAIL=1
+            fi
+          done
+          if [ "$FAIL" = "1" ]; then exit 1; fi
+          echo "Semua liblime OK"
+
+      - name: Building the game (32 + 64 bit)
+        run: |
+          mkdir -p .hxcpp_cache
+          set -o pipefail
+          haxelib run lime build android -final -arm64 -armv7 2>&1 | tee build.log
+
+      - name: Upload log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+          if-no-files-found: warn
+
+      - name: Uploading artifact (entire build)
+        uses: actions/upload-artifact@v4
+        with:
+          name: Codename Engine Android
+          path: export/**/*.apk
+
+      # APK dikirim ke repo download (bukan ke repo source code ini)
+      - name: Publish The Release (repo download)
+        uses: softprops/action-gh-release@v2
+        with:
+          repository: encorebfencorebf-web/Download-bikini-horrors-v4
+          token: ${{ secrets.RELEASE_TOKEN }}
+          name: "Bikini Horrors v4"
+          tag_name: "mobile-legacy"
+          prerelease: false
+          files: |
+            export/**/*.apk
