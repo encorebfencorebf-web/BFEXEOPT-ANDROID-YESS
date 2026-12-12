@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character y="147.32" x="137.12" sprite="dvd_bitcrush" scale="1.625397" camx="0" icon="icon-dvd" color="#FFCC00" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="41.99" y="159.56" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="101.58" y="7.6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="59.51" y="97.9" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="79.64" y="-54.79" fps="24" loop="false"/>
+	<anim name="caga" anim="caga" x="27.59" y="8.4" fps="24" loop="true"/>
+</character>

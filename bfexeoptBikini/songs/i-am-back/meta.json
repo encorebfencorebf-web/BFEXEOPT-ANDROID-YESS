@@ -1,0 +1,16 @@
+{
+	"customValues": {},
+	"color": "#9271FD",
+	"customGameOver": "credits",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"HARD"
+	],
+	"icon": "nothing",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "i-am-back",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 140
+}

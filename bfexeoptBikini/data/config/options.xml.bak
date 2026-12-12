@@ -1,0 +1,17 @@
+<menu name="BH OPTIONS" desc="Options for the mod BIKINI HORRORS">
+    <checkbox id="cg" name="ComunityGameMode" desc="ADULT MODE ONLY!! w goons" />
+    <checkbox id="mech" name="No Mechanics" desc="Deactivates gameplay mechanics." />
+    <checkbox id="priv" name="Privacy Mode" desc="Deactivates personal stuff in songs." />
+</menu>
+
+<menu name="official fnf mobile controls" desc="Mobile controls and note position">
+    <checkbox id="mfnf" name="Mobile controls (bugfix)" desc="Touch zones, notes in the center bottom." />
+    <checkbox id="mscroll" name="Middlescroll (new)" desc="Moves your notes to the center. Notes only." />
+    <checkbox id="upscroll" name="Upscroll" desc="Notes scroll from the bottom to the top." />
+    <checkbox id="downscroll" name="Downscroll" desc="Notes scroll from the top to the bottom." />
+</menu>
+
+<menu name="MODIFIERS" desc="YES ENTER">
+    <checkbox id="fc" name="No Hit Mode" desc="Kills you if you miss a note" />
+    <checkbox id="pm" name="Perfect mode" desc="Kills you if your accuracy is lower than 100%" />
+</menu>

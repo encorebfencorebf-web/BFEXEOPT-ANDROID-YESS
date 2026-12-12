@@ -1,0 +1,16 @@
+{
+	"color": "#FFFFFF",
+	"customValues": {},
+	"customGameOver": "credits",
+	"opponentModeAllowed": false,
+	"icon": "Nothing",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "SteamUnlocked",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 145
+}

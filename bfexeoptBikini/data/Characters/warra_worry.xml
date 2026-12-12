@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="190.21" x="145.75" scale="2.499501" sprite="eat/warra_worry" flipX="true" isPlayer="true" icon="icon-warra" color="#FF6600">
+	<anim name="idle" anim="idle" x="0" y="0" fps="12" loop="true"/>
+	<anim name="singUP" anim="up" x="-17.61" y="31.6" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="left" x="94.45" y="-2.4" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-52.43" y="2.8" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="down" x="17.61" y="-50.4" fps="12" loop="false"/>
+</character>

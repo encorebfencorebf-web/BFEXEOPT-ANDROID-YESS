@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-300" y="-70" sprite="odisea/laBomba" camy="170" icon="icon-spongeovanni" color="#FFDA55" holdTime="6.1">
+	<anim name="idle" anim="idle" x="-4" y="1"/>
+	<anim name="singUP" anim="up" y="-2"/>
+	<anim name="singLEFT" anim="left"/>
+	<anim name="singRIGHT" anim="right"/>
+	<anim name="singDOWN" anim="down"/>
+</character>

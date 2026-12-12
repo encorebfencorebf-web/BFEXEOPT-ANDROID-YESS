@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="fornite/mandy" flipX="true" camx="-260" isPlayer="true" icon="icon-mandy" color="#FFF77C" holdTime="6.1">
+	<anim name="idle" anim="idle" x="1085" y="169" loop="true"/>
+	<anim name="singUP" anim="up" x="1086" y="171"/>
+	<anim name="singLEFT" anim="left" x="1085" y="169"/>
+	<anim name="singRIGHT" anim="right" x="1087" y="169"/>
+	<anim name="singDOWN" anim="down" x="1084" y="166"/>
+</character>

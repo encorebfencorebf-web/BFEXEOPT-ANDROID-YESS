@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="728.23" y="926.72" sprite="sponjevobact2" scale="3.000733" camx="-460" camy="-670" icon="icon-temubob2" color="#5B0829" holdTime="6.1">
+	<anim name="idle" anim="idle" x="155.96" y="283.93" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="63.98" y="487.88" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="235.94" y="247.94" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="81.98" y="243.94" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="157.96" y="149.96" fps="24" loop="false"/>
+</character>

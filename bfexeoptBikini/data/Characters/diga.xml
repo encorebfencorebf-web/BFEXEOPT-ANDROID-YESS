@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character y="161.11" x="151.55" scale="2.500763" sprite="pool_parti/ehm_diga" camx="100" camy="100" icon="icon-pp-jj" color="#FB43AA" holdTime="6.1">
+	<anim name="diga" anim="diga1" x="0.4" y="0" fps="24" loop="false"/>
+	<anim name="diga2" anim="diga2" x="0.4" y="-4.8" fps="24" loop="false"/>
+</character>

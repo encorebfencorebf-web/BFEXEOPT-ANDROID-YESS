@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.5" x="288.7" y="518" sprite="sirope/bob1full" camx="60" camy="0" icon="crisbobicon1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="-8.4" y="16" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="11.2" y="-0.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-4" y="-3.2" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="6.4" y="-36.8" fps="24" loop="false"/>
+	<anim name="transform" anim="transformation" x="62" y="16" fps="24" loop="false"/>
+</character>

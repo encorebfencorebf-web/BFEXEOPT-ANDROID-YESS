@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character y="131.39" x="191.99" scale="2.499847" sprite="bite/Jose_Bite_Intro" flipX="true" isPlayer="true" icon="icon" color="#BEE12E" holdTime="6.1" holdNoteAnim="true">
+	<anim name="Intro" anim="Intro"/>
+</character>

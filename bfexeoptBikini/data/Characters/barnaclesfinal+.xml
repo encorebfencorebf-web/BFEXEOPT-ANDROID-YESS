@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" x="-1438.98" y="814.23" sprite="barnaclesfinal" camx="250" camy="-100" icon="icon-doesbarnaclethingssponge" color="#A3493F" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="0" y="19.2" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="0" y="2.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="0" y="6" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="0" y="0" fps="24" loop="false"/>
+	<anim name="idle-alt" anim="alt_idle" x="29.99" y="-14.4" fps="24" loop="true"/>
+	<anim name="singLEFT-alt" anim="alt_left" x="109.97" y="-43.99" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="alt_right" x="18" y="-10" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="alt_down" x="123.97" y="-109.97" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="alt_up" x="2" y="47.99" fps="24" loop="false"/>
+	<anim name="transition" anim="transition" x="0" y="0" fps="24" loop="false"/>
+</character>

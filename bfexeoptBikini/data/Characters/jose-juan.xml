@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character y="192.33" x="120.32" scale="2.500611" sprite="jose_juan" icon="icon-josejuan" color="#FB43AA" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="9.2" y="127.17" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="60.79" y="0.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="31.99" y="18" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="50.79" y="-17.2" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="ualt" x="11.6" y="113.57" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="dalt" x="18" y="55.99" fps="24" loop="true"/>
+</character>

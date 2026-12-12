@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500206" x="-700.93" y="-386" sprite="tot/tot_horror_final" camx="500" camy="-80" icon="icon-horror" color="#AC8F10" holdTime="6.1">
+	<anim name="idle" anim="idle" x="-0.8" loop="true"/>
+	<anim name="singUP" anim="up"/>
+	<anim name="singLEFT" anim="left"/>
+	<anim name="singRIGHT" anim="right"/>
+	<anim name="singDOWN" anim="down"/>
+</character>

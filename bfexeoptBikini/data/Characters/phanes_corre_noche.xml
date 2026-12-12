@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="1216.4" y="512.44" sprite="corre/phanes_noche" scale="3.499597" camx="0" camy="-200" icon="icon-cc-phanes-noche" color="#867EA7" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="-0.4" y="16.8" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="-0.4" y="-0.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-0.48" y="4.32" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-0.4" y="-0.8" fps="24" loop="false"/>
+	<anim name="caer" anim="caer" x="209.6" y="0" fps="24" loop="false"/>
+	<anim name="pum" anim="pum" x="-56" y="-510.12" fps="24" loop="true"/>
+</character>

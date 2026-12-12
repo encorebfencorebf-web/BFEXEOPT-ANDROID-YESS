@@ -1,0 +1,15 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "nothing",
+	"difficulties": [
+		"hard"
+	],
+	"color": "#FFFFFF",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Miles de Likes",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 210,
+	"customGameOver": "CALLATEMIERDA"
+}

@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" sprite="rdangry" flipX="true" isPlayer="true" icon="icon-rd" color="#46518D" imagePath="rdangry.png" x="-713.48" y="958.62" camx="-150" camy="-150">
+	<anim name="singDOWN" anim="down" x="-102.38" y="-27.59" fps="24" loop="false"/>
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="-10" y="16" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="missdown" x="-101.98" y="-43.99" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="missleft" x="-4" y="8" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="missup" x="-149.96" y="76.38" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="missright" x="-165.96" y="6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-165.96" y="6" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="-149.96" y="57.59" fps="24" loop="false"/>
+</character>

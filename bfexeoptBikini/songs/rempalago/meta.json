@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#FFFFFF",
+	"opponentModeAllowed": true,
+	"icon": "nothing",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "rempalago",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 185
+}

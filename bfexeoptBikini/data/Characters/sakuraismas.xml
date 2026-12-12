@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="177.63" y="100.13" sprite="sakuraismas" scale="1.750427" antialiasing="false" flipX="true" camx="-100" isPlayer="true" icon="icon-sakurai" color="#A23647" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="-18.8" y="57.59" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="67.98" y="-45.59" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="28.79" y="-61.98" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="42.39" y="-125.17" fps="24" loop="false"/>
+	<anim name="charge" anim="charge" x="57.59" y="-39.19" fps="10" loop="true"/>
+</character>

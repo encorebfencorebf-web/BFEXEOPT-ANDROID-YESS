@@ -1,0 +1,62 @@
+{
+	"image": "juan_jose",
+	"x": -70,
+	"y": -60,
+	"textColor": "0xFF0080FF",
+	"animType": "sign",
+	"scale": [0.7, 0.7],
+	"antialiasing": false,
+	"voiceBleep":"juanjose_",
+	"animations": [
+		{
+			"name": "idle",
+			"prefix": "idle",
+			"fps": 1,
+			"loop": true,
+			"offsets":[0,-40]
+		},
+		{
+			"name": "down",
+			"prefix": "down",
+			"fps": 1,
+			"loop": true
+		},
+		{
+			"name": "up",
+			"prefix": "up",
+			"fps": 1,
+			"loop": true
+		},
+		{
+			"name": "right",
+			"prefix": "right",
+			"fps": 1,
+			"loop": true
+		},
+		{
+			"name": "epa",
+			"prefix": "epa",
+			"fps": 1,
+			"loop": true
+		},
+		{
+			"name": "scare",
+			"prefix": "magic",
+			"fps": 1,
+			"loop": true,
+			"offsets":[0,30]
+		},
+		{
+			"name": "wave",
+			"prefix": "magic",
+			"fps": 1,
+			"loop": true
+		},
+		{
+			"name": "pensative",
+			"prefix": "pensative",
+			"fps": 1,
+			"loop": true
+		}
+	]
+}

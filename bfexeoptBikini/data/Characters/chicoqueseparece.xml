@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character y="385.26" x="385.26" scale="2.500611" sprite="cqspmap" icon="gf" color="#A5004D" isGF="true">
+	<anim name="danceLeft" anim="danceLeft" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="danceRight" x="2.4" y="-3.6" fps="24" loop="false"/>
+</character>

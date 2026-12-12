@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/karate/" name="karate" zoom="0.7">
+	<sprite scale="2.500364" x="168" scroll="0.2" sprite="sol" y="-113.5" type="none" name="sol"/>
+	<sprite scale="2.500364" x="194" scroll="0.2" sprite="indiefondo" y="131.5" type="none" name="ibg"/>
+	<sprite x="645" scroll="0.3" sprite="torre" y="-255" type="none" name="torre"/>
+	<sprite x="163" scroll="0.5" sprite="montes" y="-108" type="none" name="montes"/>
+	<sprite scale="2.499505" x="501" scroll="0.6" sprite="montes2" y="23.5" type="none" name="montes2"/>
+	<sprite scale="2.499505" x="303" scroll="0.5" sprite="indiepiedras" y="23.5" type="none" name="imontes"/>
+	<sprite scale="2.502603" x="657" scroll="0.8" sprite="suelo2" y="387.5" type="none" name="suelo2"/>
+	<sprite scale="2.502603" x="922" sprite="indietierradetras" y="365.5" type="none" name="isand"/>
+	<sprite scale="2.500784" x="813" sprite="suelo" y="654.5" type="none" name="suelo"/>
+	<sprite scale="2.500784" x="813" sprite="indietierra" y="654.5" type="none" alpha="0" name="ifloor"/>
+	<girlfriend/>
+	<dad/>
+	<boyfriend/>
+	<sprite x="100" scroll="0" sprite="round2" y="250" zoomfactor="0" alpha="0" scale="0.5" name="round2"/>
+	<sprite x="290" scroll="0" sprite="la jeepeta" y="41" type="none" zoomfactor="0" name="jeepeta"/>
+</stage>

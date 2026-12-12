@@ -1,0 +1,16 @@
+{
+	"customValues": {},
+	"color": "#FFFFFF",
+	"opponentModeAllowed": false,
+	"icon": "nothing",
+	"difficulties": [
+		"normal",
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Kekkan Draiton",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 190
+}

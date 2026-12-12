@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character y="239.74" x="257.09" sprite="funny/chat_bob" scale="1.500137" camx="60" camy="-70" icon="icon-chat" color="#a3e7a5">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="7.6" y="13.2"/>
+	<anim name="singLEFT" anim="left" x="18" y="10.8"/>
+	<anim name="singRIGHT" anim="right" x="-14.4" y="0.8"/>
+	<anim name="singDOWN" anim="down" x="-13.6" y="0.4"/>
+	<anim name="dead" anim="dead" x="69.2" y="-23.99" loop="true"/>
+	<anim name="intro" anim="entrando" x="139.21" y="-74.38" loop="true"/>
+</character>

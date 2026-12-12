@@ -1,0 +1,16 @@
+{
+	"customValues": {},
+	"color": "#FFFFFF",
+	"customGameOver": "credits",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"hard"
+	],
+	"icon": "nothing",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Wordle Lefa MIX",
+	"beatsPerMeasure": 4,
+	"needsVoices": false,
+	"bpm": 127
+}

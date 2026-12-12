@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="195.29" x="147.89" scale="2.499847" sprite="perlita" icon="icon-perlita" color="#FF0000" imagePath="perlita.png">
+	<anim name="singDOWN" anim="Perlita_down" x="54" y="-68" fps="24" loop="false"/>
+	<anim name="idle" anim="Perlita_idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="Perlita_left" x="254.02" y="-10" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Perlita_right" x="72" y="-18" fps="24" loop="false"/>
+	<anim name="singUP" anim="Perlita_up" x="84.01" y="212.01" fps="24" loop="false"/>
+</character>

@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="redkiller/lad" flipX="true" isPlayer="true" icon="icon-lad" camx="-220" color="#FF0000" holdTime="6.1">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up"/>
+	<anim name="singLEFT" anim="left"/>
+	<anim name="singRIGHT" anim="right"/>
+	<anim name="singDOWN" anim="down"/>
+	<anim name="singUPmiss" anim="umiss"/>
+	<anim name="singLEFTmiss" anim="lmiss"/>
+	<anim name="singRIGHTmiss" anim="rmiss"/>
+	<anim name="singDOWNmiss" anim="dmiss"/>
+</character>

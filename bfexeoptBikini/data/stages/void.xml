@@ -1,0 +1,25 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/void/" name="void" zoom="1"  startCamPosX="0" startCamPosY="0">
+
+    <sprite x="750" scroll="0" y="750" type="none" scale="0.625" name="guiri" sprite="GUIRI_GUIRI" alpha="0"/>
+    <sprite x="750" scroll="0" y="750" type="none" scale="0.625" name="kill" sprite="kill" alpha="0"/>
+
+    <sprite x="276" scroll="1" y="24" type="none" scale="3.75" name="stagea" sprite="stagea" alpha="0"/>
+
+    <sprite x="165.5" scroll="1" y="-480" type="none" scale="3.12426" name="floor" sprite="floor" alpha="0"/>
+    <sprite x="165.5" scroll="1" y="-480" type="none" scale="3.12426" name="plant" sprite="plant" alpha="0"/>
+    <sprite x="165.5" scroll="1" y="-480" type="none" scale="3.12426" name="tv" sprite="tv" alpha="0"/>
+    <sprite x="165.5" scroll="1" y="-480" type="none" scale="3.12426" name="gamecube" sprite="gamecube" alpha="0"/>
+
+    <sprite x="700" scroll="1" y="-1300" type="none" scale="1.2" name="smash" sprite="smash" alpha="0"/>
+	<sprite x="-168" scroll="0.2" y="600" type="none" scale="2.5" name="light" sprite="light" alpha="0.4"/>
+    <sprite x="-228" scroll="0.3" y="600" type="none" scale="2.5" name="string0" sprite="0" alpha="1"/>
+    <sprite x="-228" scroll="0.7" y="600" type="none" scale="2.5" name="string1" sprite="1" alpha="1"/>
+    <dad/>
+    <boyfriend/>
+    <sprite x="-228" scroll="2" y="600" type="none" scale="2.5" name="string2" sprite="2" alpha="0.8"/>
+    <sprite x="-228" scroll="3" y="600" type="none" scale="2.5" name="string3" sprite="3" alpha="0.5"/>
+
+    <sprite x="-148" scroll="0.9" y="340" type="none" scale="1" name="bright" sprite="bright" alpha="0"/>
+    <sprite x="-148" scroll="0.9" y="300" type="none" scale="1" name="jellyfish" sprite="jellyfish" alpha="0"/>
+</stage>

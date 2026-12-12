@@ -1,0 +1,26 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/tot/" name="tot" zoom="1.7">
+	<sprite scale="2.5" x="588" sprite="fondo" y="-390" name="fondo"/>
+	<sprite scale="2.5" x="588" sprite="luz" y="-390" alpha="0" name="luz"/>
+	<sprite scale="2.5" x="588" sprite="fondo_blue" y="-390" alpha="0" name="fondo_blue"/>
+	<sprite scale="2.5" x="-12" scroll="0.1" sprite="final/cielo" y="-390" alpha="0" name="cielo"/>
+	<sprite scale="2.5" x="-12" scroll="0.2" sprite="final/colina_2" y="-390" alpha="0" name="colina_2"/>
+	<sprite scale="2.5" x="-12" scroll="0.25" sprite="final/colina_1" y="-390" alpha="0" name="colina_1"/>
+	<sprite x="570" sprite="final/clockshine" y="1251" alpha="0" angle="-8.96" name="clockshine"/>
+	<sprite scale="2.5" x="588" sprite="final/fondo_final" y="-390" alpha="0" name="fondo_final"/>
+	<sprite x="215" scroll="0.9" sprite="title/act1" y="311" alpha="0" name="act1"/>
+	<sprite x="632" scroll="0.9" sprite="title/act2" y="-462" alpha="0" name="act2"/>
+	<sprite x="1238" scroll="0.9" sprite="title/act3" y="300" alpha="0" name="act3"/>
+	<sprite scale="2.5" x="1038" sprite="spongesoul" type="none" y="540" alpha="0" name="spongesoul"/>
+	<sprite scale="2.5" x="1038" sprite="IDLE" type="loop" y="540" alpha="0" name="IDLE"/>
+	<gf alpha="0" x="-310" scroll="1" y="512"/>
+	<bf x="-560" y="197"/>
+	<dad x="-226" y="465"/>
+	<sprite x="2398" sprite="muelto" y="1144" alpha="0" name="muelto"/>
+	<sprite x="50" updateHitbox="true" y="200" type="none" zoomfactor="0" name="reloj" sprite="reloj" scroll="0" alpha="0"/>
+	<sprite x="1200" updateHitbox="true" scroll="0" sprite="CORRE" y="435" zoomfactor="0" scale="0.2" name="CORRE"/>
+	<sprite x="100" updateHitbox="true" y="230" zoomfactor="0" scale="0.7" name="yo" sprite="elegido/yo" scroll="0" alpha="0"/>
+	<sprite x="100" updateHitbox="true" y="230" zoomfactor="0" scale="0.7" name="soy" sprite="elegido/soy" scroll="0" alpha="0"/>
+	<sprite x="100" updateHitbox="true" y="230" zoomfactor="0" scale="0.7" name="el" sprite="elegido/el" scroll="0" alpha="0"/>
+	<sprite x="100" updateHitbox="true" y="230" zoomfactor="0" scale="0.7" name="elegido" sprite="elegido/elegido" scroll="0" alpha="0"/>
+</stage>

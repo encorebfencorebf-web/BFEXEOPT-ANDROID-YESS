@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="75.83" camx="-100" y="381.33" sprite="sw_corrupted" scale="1.125275" flipX="true" isPlayer="true" icon="icon-spongewarrior-evil" color="#000000" gameOverChar="spongewarrior_death" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="9.2" y="32.39" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="32.39" y="-1.6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-52.39" y="-6.8" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="0" y="-93.58" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="miss up" x="16.8" y="33.99" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="miss left" x="51.19" y="10.4" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="miss right" x="-43.99" y="4.4" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="miss down" x="19.6" y="-91.58" fps="24" loop="false"/>
+</character>

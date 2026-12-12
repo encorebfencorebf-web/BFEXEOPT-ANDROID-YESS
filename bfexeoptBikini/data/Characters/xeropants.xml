@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character y="278.35" x="396.6" scale="2.499672" sprite="xeropants" camx="-100" camy="-50" icon="icon-xero" color="#51BF57" holdTime="6.1">
+	<anim name="idle" anim="xero_idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="xero_up" x="42.4" y="47.61" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="xeno_left" x="92.8" y="9.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="xero_right" x="18.72" y="10.32" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="xero_down" x="56.06" y="-7.6" fps="24" loop="false"/>
+	<anim name="transform" anim="idle" x="263.2" y="40.01" fps="24" loop="false"/>
+</character>
