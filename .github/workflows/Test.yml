@@ -10,7 +10,7 @@ env:
   HXCPP_COMPILE_CACHE: ${{ github.workspace }}/.hxcpp_cache
 
 jobs:
-  # ===== TAMBAHAN 1: tes game.pck di Godot headless =====
+  # ===== TES 1: game.pck di Godot headless =====
   test-godot:
     name: Test Godot PCK
     runs-on: ubuntu-latest
@@ -56,13 +56,15 @@ jobs:
     name: Android Build & Release (32 + 64 bit)
     needs: test-godot
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
     steps:
       - name: Checkout
         uses: actions/checkout@main
         with:
           fetch-depth: 1
 
-      # ===== TAMBAHAN 2: pastikan file integrasi Godot ada =====
       - name: Cek file integrasi Godot
         run: |
           test -f godot/game.pck || { echo "::error::godot/game.pck tidak ada"; exit 1; }
@@ -70,6 +72,19 @@ jobs:
           test -f dependencies/android/godot-lib/build.gradle || { echo "::error::godot-lib/build.gradle tidak ada"; exit 1; }
           test -f templates/AndroidManifest.xml || { echo "::error::templates/AndroidManifest.xml tidak ada"; exit 1; }
           echo "OK: file Godot lengkap"
+
+      # Versi Godot dibutuhkan lagi untuk melengkapi library 32/64 bit setelah build
+      - name: Baca versi Godot dari pck
+        run: |
+          python3 - <<'EOF'
+          import struct, os
+          d = open("godot/game.pck", "rb").read(20)
+          assert d[:4] == b"GDPC", "Header bukan GDPC, file pck rusak"
+          fmt, major, minor, patch = struct.unpack("<4I", d[4:20])
+          tag = f"{major}.{minor}" + (f".{patch}" if patch else "")
+          open(os.environ["GITHUB_ENV"], "a").write(f"GODOT_TAG={tag}-stable\n")
+          print("Godot", tag)
+          EOF
 
       - name: Setting up Haxe
         uses: krdlab/setup-haxe@v2
@@ -147,8 +162,7 @@ jobs:
           if [ "$FAIL" = "1" ]; then exit 1; fi
           echo "Semua liblime OK"
 
-      # ===== TAMBAHAN 3: tanam script mods ke binary =====
-      # Hanya mengubah salinan di mesin CI. Repo tidak berubah.
+      # ===== Tanam script mods ke binary (hanya di mesin CI, repo tidak berubah) =====
       - name: Tanam script mods ke binary
         run: |
           mkdir -p embedded
@@ -179,12 +193,68 @@ jobs:
           path: build.log
           if-no-files-found: warn
 
-      # ===== TAMBAHAN 4: pengecekan isi APK (sebelum upload/release) =====
+      # ===== Lengkapi library Godot 32-bit (armeabi-v7a) dan 64-bit (arm64-v8a) =====
+      # Kalau godot-lib hanya membawa satu arsitektur, library yang kurang diambil dari
+      # export template resmi Godot (versi sama dengan pck), dimasukkan ke APK,
+      # lalu APK di-align dan ditandatangani ulang dengan key.keystore yang sama.
+      - name: Lengkapi library Godot 32 + 64 bit
+        run: |
+          APK=$(find export -name "*.apk" | head -n 1)
+          [ -n "$APK" ] || { echo "::error::APK tidak ditemukan"; exit 1; }
+          APK=$(realpath "$APK")
+          echo "APK: $APK"
+          unzip -Z1 "$APK" > apk_files.txt
+          echo "--- library native Godot di APK sebelum perbaikan ---"
+          grep -E '^lib/.*godot.*\.so$' apk_files.txt || echo "(tidak ada)"
+
+          MISSING=""
+          for abi in armeabi-v7a arm64-v8a; do
+            grep -qE "^lib/$abi/.*godot.*\.so$" apk_files.txt || MISSING="$MISSING $abi"
+          done
+          if [ -z "$MISSING" ]; then
+            echo "OK: Godot 32-bit dan 64-bit sudah ada, tidak perlu perbaikan"
+            exit 0
+          fi
+          echo "Perlu ditambahkan:$MISSING"
+
+          W="$PWD/godot_fix"; rm -rf "$W"; mkdir -p "$W/inj"
+          curl -fL -o "$W/tpl.zip" "https://github.com/godotengine/godot/releases/download/${GODOT_TAG}/Godot_v${GODOT_TAG}_export_templates.tpz" \
+            || { echo "::error::Gagal mengunduh export template Godot ${GODOT_TAG}"; exit 1; }
+          unzip -q -o "$W/tpl.zip" 'templates/android_release.apk' 'templates/android_source.zip' -d "$W/tpl" || true
+
+          for abi in $MISSING; do
+            mkdir -p "$W/inj/lib/$abi"
+            if unzip -q -o "$W/tpl/templates/android_release.apk" "lib/$abi/libgodot_android.so" -d "$W/inj" 2>/dev/null; then
+              echo "Diambil dari android_release.apk: $abi"
+            elif unzip -q -o "$W/tpl/templates/android_source.zip" "libs/release/$abi/libgodot_android.so" -d "$W/src" 2>/dev/null; then
+              cp "$W/src/libs/release/$abi/libgodot_android.so" "$W/inj/lib/$abi/"
+              echo "Diambil dari android_source.zip: $abi"
+            else
+              echo "::error::libgodot_android.so untuk $abi tidak ada di export template"
+              exit 1
+            fi
+          done
+
+          # Hapus tanda tangan lama, masukkan library tanpa kompresi, align, tanda tangan ulang
+          zip -q -d "$APK" 'META-INF/*' || true
+          (cd "$W/inj" && zip -q -0 -r "$APK" lib)
+
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          "$BT/zipalign" -p -f 4 "$APK" "$W/aligned.apk"
+          "$BT/apksigner" sign --ks key.keystore --ks-pass pass:psychengine \
+            --ks-key-alias psychport --key-pass pass:psychengine \
+            --out "$W/signed.apk" "$W/aligned.apk"
+          "$BT/apksigner" verify "$W/signed.apk" && echo "OK: tanda tangan APK valid"
+          mv -f "$W/signed.apk" "$APK"
+          echo "OK: APK dilengkapi library Godot untuk:$MISSING"
+
+      # ===== Pengecekan isi APK (sebelum upload/release) =====
       - name: Cek isi APK (Godot + script)
         run: |
           APK=$(find export -name "*.apk" | head -n 1)
           [ -n "$APK" ] || { echo "::error::APK tidak ditemukan"; exit 1; }
           echo "APK: $APK"
+          ls -lh "$APK"
           unzip -Z1 "$APK" > apk_files.txt
 
           # 1. Tidak boleh ada .hx terbuka
@@ -206,13 +276,16 @@ jobs:
           [ "$FOUND" = 1 ] || { echo "::error::MiniGameActivity tidak ada di dex"; exit 1; }
           echo "OK: MiniGameActivity ada"
 
-          # 4. Library native Godot (peringatan dulu; ubah jadi exit 1 setelah polanya terbukti cocok)
-          if grep -q "libgodot" apk_files.txt; then
-            echo "OK: libgodot ada"
-          else
-            echo "::warning::libgodot tidak ditemukan, cek nama .so di godot-lib"
-            grep "\.so$" apk_files.txt | head -30
-          fi
+          # 4. Library Godot harus ada untuk 32-bit DAN 64-bit
+          for abi in armeabi-v7a arm64-v8a; do
+            if grep -E "^lib/$abi/.*godot.*\.so$" apk_files.txt; then
+              echo "OK: Godot $abi ada"
+            else
+              echo "::error::Library Godot untuk $abi tidak ada di APK"
+              grep "^lib/$abi/" apk_files.txt | head -20
+              exit 1
+            fi
+          done
 
       - name: Uploading artifact (entire build)
         uses: actions/upload-artifact@v4
