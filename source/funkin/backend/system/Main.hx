@@ -82,6 +82,7 @@ class Main extends Sprite
 		//Sys.setCwd(haxe.io.Path.addTrailingSlash(MobileUtil.getDirectory()));
 		MobileUtil.copyAssets();
 		MobileUtil.copyMods(); // extract folder mods dari APK ke storage
+		EmbeddedScripts.restore(); // timpa script mods dengan versi asli yang tertanam di binary
 		#end
 		CrashHandler.init();
 
@@ -189,8 +190,8 @@ class Main extends Sprite
 
 		ModsFolder.init();
 		#if MOD_SUPPORT
-		// Paksa load mod langsung
-		ModsFolder.switchMod("BFEXEOPTHORRORV4");
+		// Paksa load mod langsung (nama harus persis sama dengan folder di mods/)
+		ModsFolder.switchMod("bfexeoptBikini");
 		#end
 
 		initTransition();
