@@ -296,7 +296,7 @@ jobs:
       - name: Publish The Release (repo download)
         uses: softprops/action-gh-release@v2
         with:
-          repository: encorebfencorebf-web/Download-bikini-horrors-v4
+          repository: encorebfencorebf-web/Bikini-horrors-v4-BUGFIX
           token: ${{ secrets.RELEASE_TOKEN }}
           name: "Bikini Horrors v4"
           tag_name: "mobile-legacy"
