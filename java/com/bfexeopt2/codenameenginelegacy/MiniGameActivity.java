@@ -18,7 +18,7 @@ public class MiniGameActivity extends GodotActivity {
 			args.add(pck.getAbsolutePath());
 			GodotLauncher.log(this, "main-pack: " + pck.getAbsolutePath() + " (" + pck.length() + " byte)");
 		} else {
-			GodotLauncher.log(this, "game.pck tidak tersedia, Godot tidak akan menemukan project");
+			GodotLauncher.fail(this, "game.pck tidak tersedia, Godot tidak akan menemukan project");
 		}
 		return args;
 	}
