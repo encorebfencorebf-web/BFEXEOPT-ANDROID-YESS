@@ -57,6 +57,39 @@ jobs:
             exit 1
           fi
 
+      - name: Periksa pengaturan export game.pck untuk Android
+        run: |
+          python3 - <<'EOF'
+          import re, sys, collections
+          d = open("godot/game.pck", "rb").read()
+          bad = False
+
+          # 1. Format tekstur: Android butuh ETC2/ASTC. S3TC/BPTC hanya untuk PC.
+          tex = collections.Counter(m.decode() for m in re.findall(rb"\.(s3tc|bptc|etc2|astc)\.ctex", d))
+          desktop = tex["s3tc"] + tex["bptc"]
+          mobile = tex["etc2"] + tex["astc"]
+          print("Tekstur terkompres VRAM di pck:", dict(tex) if tex else "(tidak ada)")
+          if desktop and not mobile:
+              print("::error::game.pck berisi tekstur format PC (S3TC/BPTC) tanpa ETC2/ASTC. Di Android teksturnya hitam atau gagal dimuat. Aktifkan Project Settings > Rendering > Textures > VRAM Compression > Import ETC2 ASTC, lalu export ulang pck dengan preset Android.")
+              bad = True
+          elif mobile:
+              print("OK: ada tekstur format Android (ETC2/ASTC)")
+          else:
+              print("OK: tidak ada tekstur VRAM terkompres, aman")
+
+          # 2. Renderer: Compatibility paling aman untuk HP biasa dan 32-bit.
+          keys = sorted({m.decode() for m in re.findall(rb"rendering/renderer/rendering_method[A-Za-z0-9_.]*", d)})
+          gl = d.count(b"gl_compatibility")
+          print("Kunci renderer di project:", keys if keys else "(default: Forward+ di PC, Mobile di Android)")
+          print("Nilai gl_compatibility ditemukan:", gl, "kali")
+          if gl == 0:
+              print("::warning::Renderer tidak terdeteksi sebagai Compatibility. Di Android, Forward+ dan Mobile butuh Vulkan dan sering gagal di HP lama atau 32-bit. Pilih Compatibility di pojok kanan atas editor Godot, lalu export ulang.")
+          elif not any(k.endswith(".mobile") for k in keys):
+              print("::warning::Pengaturan renderer khusus mobile (rendering_method.mobile) tidak terdeteksi. Di Android bisa tetap memakai renderer Mobile (Vulkan).")
+
+          sys.exit(1 if bad else 0)
+          EOF
+
       - name: Setup Java 17
         uses: actions/setup-java@v4
         with:
@@ -137,7 +170,7 @@ jobs:
               compileSdk Integer.parseInt(project.ANDROID_BUILD_SDK_VERSION)
 
               defaultConfig {
-                  applicationId 'com.bfexeopt2.codenameenginelegacy'
+                  applicationId 'com.bfexeopt2.godottest'
                   minSdk 24
                   targetSdk Integer.parseInt(project.ANDROID_BUILD_TARGET_SDK_VERSION)
                   versionCode 1
@@ -168,10 +201,20 @@ jobs:
           cat > "$T/app/src/main/AndroidManifest.xml" <<'EOF'
           <?xml version="1.0" encoding="utf-8"?>
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-              <application android:label="javatest">
+              <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+              <application android:label="Godot Test">
                   <activity
                       android:name="com.bfexeopt2.codenameenginelegacy.MiniGameActivity"
-                      android:exported="false" />
+                      android:exported="true"
+                      android:process=":godot"
+                      android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+                      android:screenOrientation="sensorLandscape"
+                      android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|density|keyboard|navigation|screenLayout|uiMode">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                      </intent-filter>
+                  </activity>
               </application>
           </manifest>
           EOF
@@ -181,6 +224,15 @@ jobs:
       - name: Build APK mini (compile Java + paket library Godot)
         run: |
           gradle -p _javatest :app:assembleDebug --stacktrace --console=plain 2>&1 | tee gradle.log
+
+      # APK ini bisa dipasang di HP untuk menguji mini game Godot SAJA, tanpa build penuh 800 MB.
+      # Nama paket berbeda (com.bfexeopt2.godottest), jadi tidak menimpa game utama.
+      - name: Unggah APK tes Godot (pasang di HP)
+        uses: actions/upload-artifact@v4
+        with:
+          name: godot-test-apk
+          path: _javatest/app/build/outputs/apk/debug/*.apk
+          retention-days: 1
 
       - name: Diagnosa dependensi (hanya jika build gagal)
         if: failure()
