@@ -31,7 +31,7 @@ class MobileUtil
 
 	/** Nama folder (samakan dengan file="..." di project.xml). */
 	public static function getFileName():String
-		return "BFEXEOPTFILE";
+		return "bfexeoptfilev4";
 
 	public static function getAssetDirectory():String
 		return #if android haxe.io.Path.addTrailingSlash("/sdcard/Android/data/" + getPackageName() + "/files") #elseif ios lime.system.System.documentsDirectory #else Sys.getCwd() #end;
@@ -79,6 +79,11 @@ class MobileUtil
 			File.saveContent(getStorageTypePath(), Options.storageType);
 
 		var curStorageType:String = File.getContent(getStorageTypePath());
+
+		// Paksa penyimpanan EXTERNAL supaya folder mod muncul di /sdcard/bfexeoptfilev4/
+		// (menu Mobile Options disembunyikan, jadi pemain tidak bisa mengubah tipe ini).
+		// Hapus baris di bawah ini kalau ingin kembali memakai pilihan tipe penyimpanan.
+		curStorageType = 'EXTERNAL';
 
 		/* Put this there because I don't want to override original paths, also brokes the normal storage system */
 		for (line in getCustomStorageDirectories(true))
