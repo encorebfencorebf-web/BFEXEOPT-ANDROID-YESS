@@ -1,76 +1,40 @@
-name: Test Godot Android Build
+name: Test Godot PCK
 
-# Workflow TERPISAH untuk menguji integrasi Godot.
-# Jalan manual (tab Actions > Run workflow) atau saat push ke branch godot-test.
 on:
   workflow_dispatch:
   push:
     branches: [ godot-test ]
 
 jobs:
-  build-android:
+  test-pck:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          submodules: recursive
+      - uses: actions/checkout@v4
 
-      - name: Cek file Godot
+      - name: Baca versi Godot dari pck
         run: |
           test -f godot/game.pck || { echo "::error::godot/game.pck tidak ada"; exit 1; }
-          test -f java/com/bfexeopt2/codenameenginelegacy/MiniGameActivity.java || { echo "::error::MiniGameActivity.java tidak ada"; exit 1; }
-          test -f dependencies/android/godot-lib/build.gradle || { echo "::error::godot-lib/build.gradle tidak ada"; exit 1; }
-          test -f templates/AndroidManifest.xml || { echo "::error::templates/AndroidManifest.xml tidak ada"; exit 1; }
+          python3 - <<'EOF'
+          import struct, os
+          d = open("godot/game.pck","rb").read(20)
+          assert d[:4] == b"GDPC", "Header bukan GDPC, file pck rusak"
+          fmt, major, minor, patch = struct.unpack("<4I", d[4:20])
+          tag = f"{major}.{minor}" + (f".{patch}" if patch else "")
+          print("Format", fmt, "Godot", tag)
+          open(os.environ["GITHUB_ENV"], "a").write(f"GODOT_TAG={tag}-stable\n")
+          EOF
 
-      - name: Setup Haxe
-        uses: krdlab/setup-haxe@v1
-        with:
-          haxe-version: 4.3.7
-
-      - name: Setup Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-
-      - name: Setup Android NDK
-        id: ndk
-        uses: nttld/setup-ndk@v1
-        with:
-          ndk-version: r27c
-
-      - name: Install library Haxe
+      - name: Unduh Godot headless
         run: |
-          haxelib setup ~/haxelib
-          if [ -f hmm.json ]; then
-            haxelib --global install hmm
-            haxelib --global run hmm setup
-            hmm install
-          else
-            echo "::warning::hmm.json tidak ditemukan, sesuaikan langkah ini dengan build game kamu"
+          curl -fL -o g.zip "https://github.com/godotengine/godot/releases/download/${GODOT_TAG}/Godot_v${GODOT_TAG}_linux.x86_64.zip"
+          unzip -q g.zip
+          chmod +x Godot_v${GODOT_TAG}_linux.x86_64
+
+      - name: Jalankan pck
+        run: |
+          ./Godot_v${GODOT_TAG}_linux.x86_64 --headless --main-pack godot/game.pck --quit-after 120 2>&1 | tee out.txt
+          if grep -Eiq "SCRIPT ERROR|Parse Error|Failed loading|Can't open|ERROR:" out.txt; then
+            echo "::error::Ada error saat pck dijalankan"
+            exit 1
           fi
-
-      - name: Setup Lime untuk Android
-        run: |
-          haxelib run lime setup -alias -y
-          haxelib run lime config ANDROID_SDK "$ANDROID_HOME"
-          haxelib run lime config ANDROID_NDK_ROOT "${{ steps.ndk.outputs.ndk-path }}"
-          haxelib run lime config JAVA_HOME "$JAVA_HOME"
-          haxelib run lime config ANDROID_SETUP true
-
-      - name: Build APK (debug)
-        run: haxelib run lime build android -debug
-
-      - name: Cek isi APK
-        run: |
-          APK=$(find export -name "*.apk" | head -n 1)
-          echo "APK: $APK"
-          unzip -l "$APK" | grep "assets/game.pck" && echo "OK: game.pck ada di APK" || echo "::warning::game.pck TIDAK ada di assets APK"
-          unzip -p "$APK" 'classes*.dex' | grep -c "MiniGameActivity" > /dev/null && echo "OK: MiniGameActivity ada di dex" || echo "::warning::MiniGameActivity TIDAK ditemukan di dex"
-
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: android-godot-test
-          path: export/**/*.apk
+          echo "OK: pck jalan tanpa error"
