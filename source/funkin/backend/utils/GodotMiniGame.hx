@@ -6,18 +6,19 @@ import lime.system.JNI;
 
 /**
  * Membuka mini game Godot (Android saja).
- * Dari HScript:  import funkin.backend.utils.GodotMiniGame;
- *                GodotMiniGame.launch();
+ * Mengembalikan true kalau Godot benar-benar dibuka, false kalau tidak (platform lain).
  */
 class GodotMiniGame {
-	public static function launch():Void {
+	public static function launch():Bool {
 		#if android
 		var fn:Dynamic = JNI.createStaticMethod(
 			"com/bfexeopt2/codenameenginelegacy/GodotLauncher",
 			"launch", "()V");
 		fn();
+		return true;
 		#else
 		trace("GodotMiniGame hanya tersedia di Android");
+		return false;
 		#end
 	}
 }
