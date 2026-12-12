@@ -231,4 +231,32 @@
 	<haxedef name="HXCPP_CATCH_SEGV" />
 
 	<haxedef name="hscriptPos" /> <!-- for logging -->
+
+	<!-- ______________________ GODOT MINI GAME (ANDROID ONLY) ______________________ -->
+
+	<section if="android">
+		<!-- Godot 4.x membutuhkan minimum SDK 24 -->
+		<config:android minimum-sdk-version="24" />
+
+		<!--
+			Folder "java" di root project berisi:
+			java/com/bfexeopt2/codenameenginelegacy/GodotLauncher.java
+			java/com/bfexeopt2/codenameenginelegacy/MiniGameActivity.java
+		-->
+		<java path="java" />
+
+		<!--
+			Tiga baris di bawah ini sudah aktif. Pastikan folder/file-nya ada di repo.
+		-->
+
+		<!-- 1. Library Godot dibungkus sebagai Gradle library project.
+		     Folder ini berisi build.gradle yang memanggil library Godot dari Maven. -->
+		<dependency name="godot-lib" path="dependencies/android/godot-lib" />
+
+		<!-- 2. File .pck dimasukkan ke assets APK (bukan folder mods) -->
+		<assets path="godot/game.pck" rename="game.pck" embed="false" />
+
+		<!-- 3. AndroidManifest sendiri yang mendaftarkan MiniGameActivity -->
+		<template path="templates/AndroidManifest.xml" rename="app/src/main/AndroidManifest.xml" />
+	</section>
 </project>
