@@ -7,6 +7,19 @@ import funkin.options.categories.*;
 import funkin.options.TreeMenu;
 
 class OptionsMenu extends TreeMenu {
+	// "Gameplay >" dan "Mobile Options >" disembunyikan dari menu.
+	// Untuk menampilkannya lagi, tambahkan kembali entri di bawah ini:
+	//
+	// {
+	// 	name: 'Gameplay >',
+	// 	desc: 'Change Gameplay options such as Downscroll, Scroll Speed, Naughtyness...',
+	// 	state: GameplayOptions
+	// },
+	// {
+	// 	name: 'Mobile Options >',
+	// 	desc: 'Change Options related to Mobile Controls.',
+	// 	state: MobileOptions
+	// },
 	public static var mainOptions:Array<OptionCategory> = [
 		{
 			name: 'Controls',
@@ -15,19 +28,9 @@ class OptionsMenu extends TreeMenu {
 			substate: funkin.options.keybinds.KeybindsOptions
 		},
 		{
-			name: 'Gameplay >',
-			desc: 'Change Gameplay options such as Downscroll, Scroll Speed, Naughtyness...',
-			state: GameplayOptions
-		},
-		{
 			name: 'Appearance >',
 			desc: 'Change Appearance options such as Flashing menus...',
 			state: AppearanceOptions
-		},
-		{
-			name: 'Mobile Options >',
-			desc: 'Change Options related to Mobile Controls.',
-			state: MobileOptions
 		},
 		{
 			name: 'Miscellaneous >',
