@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="slenderbab.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="slenderbab0000" x="0" y="0" width="349" height="709" pivotX="0" pivotY="0" frameX="0" frameY="0" frameWidth="349" frameHeight="717"/>
+	<SubTexture name="slenderbab0001" x="349" y="0" width="314" height="714" frameX="-27" frameY="-3" frameWidth="349" frameHeight="717"/>
+</TextureAtlas>
