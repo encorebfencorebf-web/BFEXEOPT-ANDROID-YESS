@@ -18,4 +18,7 @@ repositories {
 dependencies {
 	// Harus sama persis dengan versi Godot yang mengekspor .pck
 	api 'org.godotengine:godot:4.7.2.stable'
+
+	// GodotActivity mewarisi FragmentActivity. Tanpa ini MiniGameActivity gagal compile.
+	api 'androidx.fragment:fragment:1.8.6'
 }
