@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fondo_evil.png">
+	
+	
+	<SubTexture name="glitchbasementgameplay0000" x="4" y="4" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0001" x="264" y="4" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0002" x="524" y="4" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0003" x="784" y="4" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0004" x="1044" y="4" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0005" x="1304" y="4" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0006" x="4" y="152" width="256" height="143" />
+	<SubTexture name="glitchbasementgameplay0007" x="264" y="152" width="256" height="143" />
+	<SubTexture name="glitchbasementgameplay0008" x="524" y="152" width="256" height="143" />
+	<SubTexture name="glitchbasementgameplay0009" x="784" y="152" width="256" height="143" />
+	<SubTexture name="glitchbasementgameplay0010" x="1044" y="152" width="256" height="143" />
+	<SubTexture name="glitchbasementgameplay0011" x="1304" y="152" width="256" height="143" />
+	<SubTexture name="glitchbasementgameplay0012" x="4" y="299" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0013" x="264" y="299" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0014" x="524" y="299" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0015" x="784" y="299" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0016" x="1044" y="299" width="256" height="144" />
+	<SubTexture name="glitchbasementgameplay0017" x="1304" y="299" width="256" height="144" />
+</TextureAtlas>

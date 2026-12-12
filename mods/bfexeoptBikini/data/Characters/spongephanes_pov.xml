@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.50001" sprite="corre/spongephanes_pov" x = "497.46" y = "498.57" icon="icon-spongephanes" color="#778097" holdTime="6.1" camx="-650" camy="-300">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="-1.6" y="66.02" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="79.98" y="2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-69.26" y="0.72" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="2.86" y="-48.01" fps="24" loop="false"/>
+	<anim name="Reach" anim="anim" x="199.95" y="106.82" fps="24" loop="false"/>
+</character>

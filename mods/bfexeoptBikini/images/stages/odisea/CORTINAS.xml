@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="CORTINAS.png">
+<SubTexture name="cerrar0000" x="1317" y="1018" width="658" height="180" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0001" x="1317" y="1018" width="658" height="180" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0002" x="658" y="1018" width="659" height="287" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0003" x="658" y="1018" width="659" height="287" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0004" x="658" y="680" width="659" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0005" x="658" y="0" width="659" height="339" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0006" x="658" y="0" width="659" height="339" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0007" x="0" y="342" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0008" x="0" y="342" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0009" x="0" y="342" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0010" x="0" y="0" width="658" height="342" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0011" x="0" y="0" width="658" height="342" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="cerrar0012" x="0" y="0" width="658" height="342" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0000" x="0" y="0" width="658" height="342" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0001" x="658" y="342" width="659" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0002" x="658" y="342" width="659" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0003" x="658" y="342" width="659" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0004" x="658" y="342" width="659" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0005" x="0" y="680" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0006" x="0" y="680" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0007" x="0" y="680" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0008" x="1317" y="0" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0009" x="1317" y="0" width="658" height="338" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0010" x="1317" y="338" width="658" height="337" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0011" x="1317" y="338" width="658" height="337" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0012" x="1317" y="675" width="658" height="335" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0013" x="0" y="1018" width="658" height="333" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0014" x="0" y="1018" width="658" height="333" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+<SubTexture name="abrir0015" x="0" y="1018" width="658" height="333" frameX="0" frameY="0" frameWidth="658.3333" frameHeight="341.3895" />
+</TextureAtlas>

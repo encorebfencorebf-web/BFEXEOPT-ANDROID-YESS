@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="chispotas.png">
+	
+	
+	<SubTexture name="suelo rapido instancia 10000" x="1" y="1" width="786" height="106" frameX="-59.3727" frameY="0" frameWidth="903.2329" frameHeight="127.1301" />
+	<SubTexture name="suelo rapido instancia 10001" x="1" y="108" width="822" height="112" frameX="-41.4488" frameY="0" frameWidth="903.2329" frameHeight="127.1301" />
+	<SubTexture name="suelo rapido instancia 10002" x="1" y="221" width="860" height="119" frameX="-22.0847" frameY="0" frameWidth="903.2329" frameHeight="127.1301" />
+	<SubTexture name="suelo rapido instancia 10003" x="1" y="341" width="903" height="127" />
+</TextureAtlas>

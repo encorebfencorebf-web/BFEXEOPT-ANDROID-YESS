@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="0.png">
+	
+	
+	<SubTexture name="Símbolo 30000" x="0" y="0" width="742" height="280" pivotX="307.5" pivotY="361.25" frameX="-10.3975" frameY="-20.7949" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30001" x="0" y="0" width="742" height="280" frameX="-10.3975" frameY="-20.7949" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30002" x="0" y="0" width="742" height="280" frameX="-10.3975" frameY="-20.7949" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30003" x="742" y="0" width="735" height="290" frameX="-11.9971" frameY="-12.397" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30004" x="742" y="0" width="735" height="290" frameX="-11.9971" frameY="-12.397" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30005" x="742" y="0" width="735" height="290" frameX="-11.9971" frameY="-12.397" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30006" x="0" y="290" width="757" height="310" />
+	<SubTexture name="Símbolo 30007" x="0" y="290" width="757" height="310" />
+	<SubTexture name="Símbolo 30008" x="0" y="290" width="757" height="310" />
+	<SubTexture name="Símbolo 30009" x="757" y="290" width="729" height="297" frameX="-7.998" frameY="-10.3975" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30010" x="757" y="290" width="729" height="297" frameX="-7.998" frameY="-10.3975" frameWidth="757.0151" frameHeight="310.7241" />
+	<SubTexture name="Símbolo 30011" x="757" y="290" width="729" height="297" frameX="-7.998" frameY="-10.3975" frameWidth="757.0151" frameHeight="310.7241" />
+</TextureAtlas>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="M_Rajoy.png">
+	
+	
+	<SubTexture name="rajoy0000" x="2" y="2" width="260" height="160" frameX="-3.1992" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0001" x="2" y="2" width="260" height="160" frameX="-3.1992" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0002" x="2" y="2" width="260" height="160" frameX="-3.1992" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0003" x="263" y="2" width="261" height="157" frameX="-2.7993" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0004" x="263" y="2" width="261" height="157" frameX="-2.7993" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0005" x="263" y="2" width="261" height="157" frameX="-2.7993" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0006" x="525" y="2" width="263" height="154" frameX="-1.9995" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0007" x="525" y="2" width="263" height="154" frameX="-1.9995" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0008" x="525" y="2" width="263" height="154" frameX="-1.9995" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0009" x="2" y="164" width="265" height="158" frameX="-0.3999" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0010" x="2" y="164" width="265" height="158" frameX="-0.3999" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0011" x="2" y="164" width="265" height="158" frameX="-0.3999" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0012" x="269" y="164" width="267" height="157" frameX="0" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0013" x="269" y="164" width="267" height="157" frameX="0" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0014" x="269" y="164" width="267" height="157" frameX="0" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0015" x="537" y="164" width="267" height="153" frameX="-0.3999" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0016" x="537" y="164" width="267" height="153" frameX="-0.3999" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0017" x="537" y="164" width="267" height="153" frameX="-0.3999" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0018" x="2" y="324" width="264" height="155" frameX="-0.7998" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0019" x="2" y="324" width="264" height="155" frameX="-0.7998" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0020" x="2" y="324" width="264" height="155" frameX="-0.7998" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0021" x="267" y="324" width="262" height="158" frameX="-1.9995" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0022" x="267" y="324" width="262" height="158" frameX="-1.9995" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+	<SubTexture name="rajoy0023" x="267" y="324" width="262" height="158" frameX="-1.9995" frameY="0" frameWidth="267.1348" frameHeight="160.3608" />
+</TextureAtlas>

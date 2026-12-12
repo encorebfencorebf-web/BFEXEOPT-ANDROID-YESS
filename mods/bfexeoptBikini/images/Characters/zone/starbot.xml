@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="starbot.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="starbot_down0000" x="4" y="4" width="179" height="202" frameX="0" frameY="0" frameWidth="183" frameHeight="206"/>
+	<SubTexture name="starbot_down0001" x="4" y="4" width="179" height="202" frameX="0" frameY="0" frameWidth="183" frameHeight="206"/>
+	<SubTexture name="starbot_down0002" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_down0003" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_down0004" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_down0005" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_down0006" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_down0007" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_down0008" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_down0009" x="223" y="4" width="183" height="206"/>
+	<SubTexture name="starbot_idle0000" x="446" y="4" width="136" height="190" frameX="0" frameY="-3" frameWidth="136" frameHeight="193"/>
+	<SubTexture name="starbot_idle0001" x="446" y="4" width="136" height="190" frameX="0" frameY="-3" frameWidth="136" frameHeight="193"/>
+	<SubTexture name="starbot_idle0002" x="622" y="4" width="136" height="193"/>
+	<SubTexture name="starbot_idle0003" x="622" y="4" width="136" height="193"/>
+	<SubTexture name="starbot_idle0004" x="798" y="4" width="136" height="189" frameX="0" frameY="-4" frameWidth="136" frameHeight="193"/>
+	<SubTexture name="starbot_idle0005" x="798" y="4" width="136" height="189" frameX="0" frameY="-4" frameWidth="136" frameHeight="193"/>
+	<SubTexture name="starbot_left0000" x="4" y="250" width="119" height="193" frameX="0" frameY="0" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0001" x="4" y="250" width="119" height="193" frameX="0" frameY="0" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0002" x="163" y="250" width="122" height="192" frameX="-5" frameY="-2" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0003" x="163" y="250" width="122" height="192" frameX="-5" frameY="-2" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0004" x="163" y="250" width="122" height="192" frameX="-5" frameY="-2" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0005" x="163" y="250" width="122" height="192" frameX="-5" frameY="-2" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0006" x="163" y="250" width="122" height="192" frameX="-5" frameY="-2" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0007" x="163" y="250" width="122" height="192" frameX="-5" frameY="-2" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_left0008" x="163" y="250" width="122" height="192" frameX="-5" frameY="-2" frameWidth="127" frameHeight="194"/>
+	<SubTexture name="starbot_right0000" x="325" y="250" width="167" height="190" frameX="0" frameY="-9" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0001" x="325" y="250" width="167" height="190" frameX="0" frameY="-9" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0002" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0003" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0004" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0005" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0006" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0007" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0008" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0009" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_right0010" x="532" y="250" width="160" height="197" frameX="-11" frameY="0" frameWidth="171" frameHeight="199"/>
+	<SubTexture name="starbot_up0000" x="732" y="250" width="122" height="198" frameX="-1" frameY="-2" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0001" x="732" y="250" width="122" height="198" frameX="-1" frameY="-2" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0002" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0003" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0004" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0005" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0006" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0007" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0008" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0009" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+	<SubTexture name="starbot_up0010" x="4" y="488" width="127" height="198" frameX="0" frameY="0" frameWidth="127" frameHeight="200"/>
+</TextureAtlas>

@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "nothing",
+	"difficulties": [
+		"hard"
+	],
+	"color": "#000000",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "who",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 162
+}

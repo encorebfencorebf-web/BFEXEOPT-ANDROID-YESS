@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sunset.png">
+<SubTexture name="sunset sunset0000" x="0" y="0" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0001" x="0" y="0" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0002" x="0" y="0" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0003" x="0" y="0" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0004" x="0" y="0" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0005" x="0" y="0" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0006" x="0" y="513" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0007" x="0" y="513" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0008" x="0" y="513" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0009" x="0" y="513" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+<SubTexture name="sunset sunset0010" x="0" y="513" width="1126" height="513" frameX="0" frameY="0" frameWidth="1126" frameHeight="513" />
+</TextureAtlas>

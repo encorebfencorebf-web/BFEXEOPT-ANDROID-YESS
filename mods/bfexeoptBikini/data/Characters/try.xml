@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500452" x="-77.16" y="-94.7" sprite="trytrong/michael-tryson" icon="nothing" color="#AD0D00" holdTime="6.1">
+	<anim name="idle" anim="try_idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="try_up" x="-9.2" y="160.8" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="try_left" x="210.32" y="23.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="try_right" x="-8.48" y="5.92" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="try_down" x="65.24" y="-121.6" fps="24" loop="false"/>
+	<anim name="moonwalk" anim="try_moonwalk" x="-8" y="26" fps="24" loop="true"/>
+	<anim name="try_dance" anim="try_dance" x="-19.99" y="-6" fps="24" loop="true"/>
+</character>

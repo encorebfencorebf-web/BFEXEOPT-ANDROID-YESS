@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="miguel.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="4" y="4" width="469" height="324" frameX="-40" frameY="-19" frameWidth="556" frameHeight="385"/>
+	<SubTexture name="idle0001" x="513" y="4" width="488" height="341" frameX="-32" frameY="-2" frameWidth="556" frameHeight="385"/>
+	<SubTexture name="idle0002" x="4" y="385" width="556" height="385"/>
+</TextureAtlas>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="putoacido.png">
+	
+	
+	<SubTexture name="onelastlava0000" x="0" y="0" width="733" height="208" frameX="-3.2007" frameY="-0.1599" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0001" x="0" y="0" width="733" height="208" frameX="-3.2007" frameY="-0.1599" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0002" x="0" y="0" width="733" height="208" frameX="-3.2007" frameY="-0.1599" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0003" x="0" y="0" width="733" height="208" frameX="-3.2007" frameY="-0.1599" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0004" x="0" y="0" width="733" height="208" frameX="-3.2007" frameY="-0.1599" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0005" x="0" y="0" width="733" height="208" frameX="-3.2007" frameY="-0.1599" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0006" x="0" y="0" width="733" height="208" frameX="-3.2007" frameY="-0.1599" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0007" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0008" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0009" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0010" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0011" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0012" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0013" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0014" x="0" y="427" width="732" height="215" frameX="-0.6401" frameY="0" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0015" x="0" y="427" width="732" height="215" frameX="-0.6401" frameY="0" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0016" x="0" y="427" width="732" height="215" frameX="-0.6401" frameY="0" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0017" x="0" y="427" width="732" height="215" frameX="-0.6401" frameY="0" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0018" x="0" y="427" width="732" height="215" frameX="-0.6401" frameY="0" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0019" x="0" y="427" width="732" height="215" frameX="-0.6401" frameY="0" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0020" x="0" y="427" width="732" height="215" frameX="-0.6401" frameY="0" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0021" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0022" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0023" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0024" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0025" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0026" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+	<SubTexture name="onelastlava0027" x="0" y="210" width="734" height="214" frameX="0" frameY="-2.7185" frameWidth="735.037" frameHeight="216.8408" />
+</TextureAtlas>

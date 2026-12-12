@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="josuke.png" width="1216" height="2963">
+	<SubTexture name="idle0000" x="239" y="127" width="229" height="133" rotated="true" frameX="-26.778" frameY="-22.3962" frameWidth="190.2434" frameHeight="278.353" />
+	<SubTexture name="idle0001" x="0" y="829" width="217" height="146" rotated="true" frameX="-24.3799" frameY="-34.7941" frameWidth="190.2434" frameHeight="278.353" />
+	<SubTexture name="idle0002" x="0" y="239" width="223" height="134" rotated="true" frameX="-30.7747" frameY="-29.9949" frameWidth="190.2434" frameHeight="278.353" />
+	<SubTexture name="look0000" x="0" y="978" width="227" height="205" rotated="true" frameX="-15.5872" frameY="-23.596" frameWidth="251.7928" frameHeight="274.3537" />
+	<SubTexture name="look0001" x="227" y="978" width="230" height="207" rotated="true" frameX="-13.9885" frameY="-19.9966" frameWidth="251.7928" frameHeight="274.3537" />
+	<SubTexture name="run0000" x="0" y="373" width="213" height="142" rotated="true" frameX="-35.9704" frameY="-72.7877" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0001" x="223" y="260" width="229" height="139" rotated="true" frameX="-37.5691" frameY="-61.9895" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0002" x="243" y="0" width="240" height="127" rotated="true" frameX="-47.1612" frameY="-57.9902" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0003" x="0" y="0" width="242" height="110" rotated="true" frameX="-63.5477" frameY="-55.5906" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0004" x="0" y="111" width="239" height="128" rotated="true" frameX="-45.5625" frameY="-57.9902" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0005" x="0" y="538" width="222" height="145" rotated="true" frameX="-33.972" frameY="-61.9895" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0006" x="0" y="373" width="213" height="142" rotated="true" frameX="-35.9704" frameY="-72.7877" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0007" x="213" y="399" width="229" height="139" rotated="true" frameX="-37.5691" frameY="-61.9895" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0008" x="0" y="683" width="244" height="145" rotated="true" frameX="-36.7697" frameY="-54.7908" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0009" x="218" y="829" width="245" height="148" rotated="true" frameX="-35.1711" frameY="-51.9912" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0010" x="244" y="683" width="242" height="145" rotated="true" frameX="-36.7697" frameY="-54.7908" frameWidth="218.2204" frameHeight="322.3456" />
+	<SubTexture name="run0011" x="222" y="538" width="222" height="145" rotated="true" frameX="-33.972" frameY="-61.9895" frameWidth="218.2204" frameHeight="322.3456" />
+</TextureAtlas>

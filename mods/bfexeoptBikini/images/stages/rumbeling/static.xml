@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="static.png" width="3846" height="722">
+  <SubTexture name="static idle0000" x="0" y="0" width="512" height="289" frameX="0" frameY="0" frameWidth="511.8669" frameHeight="288.1994" />
+  <SubTexture name="static idle0001" x="513" y="0" width="512" height="289" frameX="0" frameY="0" frameWidth="511.8669" frameHeight="288.1994" />
+  <SubTexture name="static idle0002" x="1026" y="0" width="512" height="289" frameX="0" frameY="0" frameWidth="511.8669" frameHeight="288.1994" />
+</TextureAtlas>

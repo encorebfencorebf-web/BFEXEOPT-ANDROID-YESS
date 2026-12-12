@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="guaterdemontransform.png" width="5535" height="2069">
+	<SubTexture name="transform0000" x="1371.2" y="684.330594" width="147.6" height="99.648139" rotated="true" frameX="-34.4" frameY="-360.974384" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0001" x="1667.6" y="684.330594" width="142" height="101.649106" rotated="true" frameX="-35.6" frameY="-366.57709" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0002" x="1667.6" y="684.330594" width="142" height="101.649106" rotated="true" frameX="-35.6" frameY="-366.57709" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0003" x="604.8" y="684.330594" width="141.2" height="102.849686" rotated="true" frameX="-35.6" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0004" x="462.4" y="668.322861" width="141.2" height="103.249879" rotated="true" frameX="-35.6" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0005" x="1125.2" y="693.935234" width="141.2" height="113.254712" rotated="true" frameX="-33.2" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0006" x="982.8" y="693.935234" width="141.2" height="124.860319" rotated="true" frameX="-27.6" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0007" x="884.4" y="497.440309" width="134" height="141.268246" frameX="-22.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0008" x="884.4" y="354.971484" width="140.8" height="141.268246" frameX="-19.2" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0009" x="1520" y="684.330594" width="146.4" height="141.268246" frameX="-16.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0010" x="1884.4" y="677.127115" width="142.4" height="150.472692" rotated="true" frameX="-14.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0011" x="317.6" y="525.453842" width="143.6" height="153.674239" rotated="true" frameX="-13.2" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0012" x="160" y="525.453842" width="156.4" height="144.469792" frameX="-11.6" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0013" x="0.4" y="525.453842" width="158.4" height="144.469792" frameX="-10.4" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0014" x="821.6" y="639.909135" width="160" height="144.869986" frameX="-9.6" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0015" x="676" y="522.252296" width="144.4" height="160.877719" rotated="true" frameX="-9.2" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0016" x="513.6" y="522.252296" width="161.2" height="144.869986" frameX="-9.2" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0017" x="2030.4" y="653.515708" width="161.6" height="145.270179" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0018" x="2068.8" y="0.400193" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0019" x="2068.8" y="163.679072" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0020" x="2068.8" y="163.679072" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0021" x="2068.8" y="326.957951" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0022" x="2068.8" y="490.236829" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0023" x="1884.4" y="513.848236" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0024" x="1884.4" y="513.848236" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0025" x="1371.2" y="180.487192" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0026" x="1371.2" y="180.487192" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0027" x="1371.2" y="180.487192" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0028" x="1371.2" y="180.487192" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0029" x="1371.2" y="343.766071" width="144.8" height="162.078299" rotated="true" frameX="-8.8" frameY="-367.377477" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0030" x="513.6" y="354.971484" width="369.6" height="166.080232" rotated="true" frameX="-6.4" frameY="-142.468826" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0031" x="1026.8" y="180.487192" width="172.8" height="512.247463" frameX="-3.2" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0032" x="1720" y="0.400193" width="173.2" height="512.247463" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0033" x="1200.8" y="180.487192" width="169.2" height="512.247463" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0034" x="0.4" y="0.400193" width="512" height="178.886419" rotated="true" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0035" x="1720" y="0.400193" width="173.2" height="512.247463" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0036" x="1200.8" y="180.487192" width="169.2" height="512.247463" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0037" x="0.4" y="0.400193" width="512" height="178.886419" rotated="true" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0038" x="1720" y="0.400193" width="173.2" height="512.247463" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0039" x="1200.8" y="180.487192" width="169.2" height="512.247463" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0040" x="0.4" y="0.400193" width="512" height="178.886419" rotated="true" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0041" x="1720" y="0.400193" width="173.2" height="512.247463" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0042" x="1200.8" y="180.487192" width="169.2" height="512.247463" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0043" x="513.6" y="0.400193" width="512" height="178.886419" rotated="true" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0044" x="1894.4" y="0.400193" width="173.2" height="512.247463" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0045" x="1371.2" y="513.848236" width="512" height="169.281779" rotated="true" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0046" x="1026.8" y="0.400193" width="512" height="178.886419" rotated="true" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0047" x="0.4" y="180.487192" width="512" height="173.283712" rotated="true" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0048" x="0.4" y="354.971484" width="512" height="169.281779" rotated="true" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0049" x="1540" y="0.400193" width="178.8" height="512.247463" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0050" x="513.6" y="180.487192" width="512" height="173.283712" rotated="true" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0051" x="0.4" y="354.971484" width="512" height="169.281779" rotated="true" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0052" x="1540" y="0.400193" width="178.8" height="512.247463" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0053" x="513.6" y="180.487192" width="512" height="173.283712" rotated="true" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0054" x="0.4" y="354.971484" width="512" height="169.281779" rotated="true" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0055" x="1540" y="0.400193" width="178.8" height="512.247463" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0056" x="513.6" y="180.487192" width="512" height="173.283712" rotated="true" frameX="-2.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0057" x="0.4" y="354.971484" width="512" height="169.281779" rotated="true" frameX="-4.8" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+	<SubTexture name="transform0058" x="1540" y="0.400193" width="178.8" height="512.247463" frameX="0" frameY="0" frameWidth="180.4" frameHeight="513.848236" />
+</TextureAtlas>

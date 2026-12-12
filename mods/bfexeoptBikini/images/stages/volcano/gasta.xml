@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gasta.png">
+	
+	
+	<SubTexture name="gasta_die0000" x="2" y="2" width="46" height="50" frameX="0" frameY="-2.4023" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_die0001" x="2" y="2" width="46" height="50" frameX="0" frameY="-2.4023" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_die0002" x="2" y="2" width="46" height="50" frameX="0" frameY="-2.4023" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_die0003" x="2" y="2" width="46" height="50" frameX="0" frameY="-2.4023" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_die0004" x="64" y="2" width="42" height="52" frameX="-0.7998" frameY="0" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_die0005" x="64" y="2" width="42" height="52" frameX="-0.7998" frameY="0" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_die0006" x="64" y="2" width="42" height="52" frameX="-0.7998" frameY="0" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_die0007" x="64" y="2" width="42" height="52" frameX="-0.7998" frameY="0" frameWidth="45.9888" frameHeight="52.4512" />
+	<SubTexture name="gasta_idle0000" x="122" y="2" width="195" height="145" />
+	<SubTexture name="gasta_idle0001" x="122" y="2" width="195" height="145" />
+	<SubTexture name="gasta_idle0002" x="122" y="2" width="195" height="145" />
+	<SubTexture name="gasta_idle0003" x="122" y="2" width="195" height="145" />
+	<SubTexture name="gasta_idle0004" x="122" y="2" width="195" height="145" />
+	<SubTexture name="gasta_idle0005" x="333" y="2" width="194" height="145" />
+	<SubTexture name="gasta_idle0006" x="333" y="2" width="194" height="145" />
+	<SubTexture name="gasta_idle0007" x="333" y="2" width="194" height="145" />
+	<SubTexture name="gasta_idle0008" x="333" y="2" width="194" height="145" />
+	<SubTexture name="gasta_idle0009" x="333" y="2" width="194" height="145" />
+	<SubTexture name="gasta_que0000" x="543" y="2" width="194" height="145" />
+	<SubTexture name="gasta_que0001" x="543" y="2" width="194" height="145" />
+	<SubTexture name="gasta_que0002" x="543" y="2" width="194" height="145" />
+	<SubTexture name="gasta_que0003" x="543" y="2" width="194" height="145" />
+	<SubTexture name="gasta_que0004" x="543" y="2" width="194" height="145" />
+	<SubTexture name="gasta_que0005" x="2" y="163" width="194" height="145" />
+	<SubTexture name="gasta_que0006" x="2" y="163" width="194" height="145" />
+	<SubTexture name="gasta_que0007" x="2" y="163" width="194" height="145" />
+	<SubTexture name="gasta_que0008" x="2" y="163" width="194" height="145" />
+	<SubTexture name="gasta_que0009" x="2" y="163" width="194" height="145" />
+</TextureAtlas>

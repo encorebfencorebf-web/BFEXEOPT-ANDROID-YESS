@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bluey.png">
+	
+	
+	<SubTexture name="bluey0000" x="2" y="2" width="142" height="440" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0001" x="2" y="2" width="142" height="440" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0002" x="2" y="2" width="142" height="440" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0003" x="2" y="2" width="142" height="440" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0004" x="146" y="2" width="142" height="443" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0005" x="146" y="2" width="142" height="443" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0006" x="146" y="2" width="142" height="443" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0007" x="146" y="2" width="142" height="443" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0008" x="289" y="2" width="142" height="438" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0009" x="289" y="2" width="142" height="438" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0010" x="289" y="2" width="142" height="438" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0011" x="289" y="2" width="142" height="438" frameX="0" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0012" x="433" y="2" width="142" height="439" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0013" x="433" y="2" width="142" height="439" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0014" x="433" y="2" width="142" height="439" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+	<SubTexture name="bluey0015" x="433" y="2" width="142" height="439" frameX="-0.3999" frameY="0" frameWidth="142.3652" frameHeight="443.8916" />
+</TextureAtlas>

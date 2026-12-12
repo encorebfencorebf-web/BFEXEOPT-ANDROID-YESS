@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.5 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="phonk1.png" width="3089" height="1110" spritePadding="3" borderPadding="1">
+	<SubTexture name="phonk1 dance0000" x="1" y="1" width="730" height="1108" frameX="-299" frameY="-65" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0001" x="1" y="1" width="730" height="1108" frameX="-299" frameY="-65" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0002" x="1669" y="1" width="708" height="1037" frameX="-303" frameY="-100" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0003" x="1669" y="1" width="708" height="1037" frameX="-303" frameY="-100" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0004" x="1669" y="1" width="708" height="1037" frameX="-303" frameY="-100" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0005" x="1669" y="1" width="708" height="1037" frameX="-303" frameY="-100" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0006" x="734" y="1" width="932" height="1096" frameX="0" frameY="-85" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0007" x="734" y="1" width="932" height="1096" frameX="0" frameY="-85" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0008" x="2380" y="1" width="708" height="1037" frameX="-212" frameY="-102" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0009" x="2380" y="1" width="708" height="1037" frameX="-212" frameY="-102" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0010" x="2380" y="1" width="708" height="1037" frameX="-212" frameY="-102" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0011" x="2380" y="1" width="708" height="1037" frameX="-212" frameY="-102" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0012" x="2380" y="1" width="708" height="1037" frameX="-212" frameY="-102" frameWidth="1287" frameHeight="1181"/>
+	<SubTexture name="phonk1 dance0013" x="2380" y="1" width="708" height="1037" frameX="-212" frameY="-102" frameWidth="1287" frameHeight="1181"/>
+</TextureAtlas>

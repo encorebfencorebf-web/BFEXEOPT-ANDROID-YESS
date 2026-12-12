@@ -1,0 +1,54 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.6" folder="stages/bob_cave/">
+	<sprite x="-17" y="49.5" sprite="cave" scale="4.375028" name="cave"/>
+	<sprite x="74" y="26.5" sprite="emerald" scale="4.375028" scrollx="1.05" name="emerald"/>
+	<sprite x="-19" y="48.5" sprite="no_se_xd" scale="4.375028" scrollx="1.1" name="floor"/>
+	<sprite x="1493.5" y="257.5" sprite="patrisio" scale="1.750427" name="patrisio"/>
+	
+
+	<sprite x="385.5" y="-2524.5" sprite="space/0" scale="7.5" name="spaceBg1" scrollx="0" scrolly ="0.9" zoomfactor ="1" alpha="0"/>
+	<sprite x="385.5" y="-2524.5" sprite="space/0" scale="7.5" name="spaceBg2" scrollx="0" scrolly ="0.9" zoomfactor ="1" alpha="0"/>
+	<sprite x="-405.5" y="-4426" sprite="space/1" scale="3.124606" name="stars1" scroll="0.9" alpha="0"/>
+	<sprite x="-405.5" y="-4426" sprite="space/2" scale="3.124606" name="stars2" scroll="0.9" alpha="0"/>
+	<sprite x="-405.5" y="-4426" sprite="space/3" scale="3.124606" name="stars3" scroll="0.9" alpha="0"/>
+	<sprite x="1194.5" y="-4426" sprite="space/1" scale="3.124606" name="stars7" scroll="0.9" alpha="0"/>
+	<sprite x="1194.5" y="-4426" sprite="space/2" scale="3.124606" name="stars8" scroll="0.9" alpha="0"/>
+	<sprite x="1194.5" y="-4426" sprite="space/3" scale="3.124606" name="stars9" scroll="0.9" alpha="0"/>
+	<sprite x="294.5" y="-4426" sprite="space/4" scale="3.749527" name="galaxy1" scroll="0.9" alpha="0"/>
+	<sprite x="294.5" y="-4426" sprite="space/5" scale="3.749527" name="galaxy2" scroll="0.9" alpha="0"/>
+
+	
+
+	<sprite x="-405.5" y="-4426" sprite="space/1" scale="3.124606" name="stars4" scroll="0.9" alpha="0"/>
+	<sprite x="-405.5" y="-4426" sprite="space/2" scale="3.124606" name="stars5" scroll="0.9" alpha="0"/>
+	<sprite x="-405.5" y="-4426" sprite="space/3" scale="3.124606" name="stars6" scroll="0.9" alpha="0"/>
+	<sprite x="1194.5" y="-4426" sprite="space/1" scale="3.124606" name="stars10" scroll="0.9" alpha="0"/>
+	<sprite x="1194.5" y="-4426" sprite="space/2" scale="3.124606" name="stars11" scroll="0.9" alpha="0"/>
+	<sprite x="1194.5" y="-4426" sprite="space/3" scale="3.124606" name="stars12" scroll="0.9" alpha="0"/>
+	<sprite x="294.5" y="-4426" sprite="space/4" scale="3.749527" name="galaxy3" scroll="0.9" alpha="0"/>
+	<sprite x="294.5" y="-4426" sprite="space/5" scale="3.749527" name="galaxy4" scroll="0.9" alpha="0"/>
+
+	<sprite x="-0" y="-5320" sprite="space/7" scale="1.25" name="luno" scroll="0.9" alpha="0"/>
+
+	<gf x="-477" alpha="0" y="-48"/>
+	<dad x="-50" y="-188"/>
+	<bf x="988" y="315"/>
+	<combo/>
+
+	<sprite scrolly="1.4" x="-197" y="-18.5" sprite="foreground" zoomfactor="0.9" scale="4.375028" scrollx="1.4" name="foreground"/>
+
+	<box name="white" color="#ffffff" width="1280" height="720" scroll="0" zoomfactor="0" alpha="0"/>
+	<sprite y="580" x="527.5" antialiasing="true" sprite="renders/intro" scale="2.500679" name="introPanel" scroll="1"/>
+	<sprite y="766" x="1049.5" antialiasing="true" sprite="renders/keep-up" scale="2.499888" name="keepupPanel" scroll="1" alpha="0"/>
+	<sprite y="1144" x="1921" antialiasing="true" sprite="renders/laugh" scale="6.24817" name="laughPanel" scroll="1" alpha="0"/>
+	<sprite y="377.5" x="680" antialiasing="true" sprite="renders/bob-transform" scale="2.499559" name="bobTransform" scroll="1" alpha="0"/>
+	<sprite y="651.5" x="1200" antialiasing="true" sprite="renders/bf-transform" scale="1.250288" name="bfTransform" scroll="1" alpha="0"/>
+	<sprite y="566" x="960.5" antialiasing="true" sprite="renders/tartar-sauce" scale="1.250527" name="tartarSauce" scroll="1" alpha="0"/>
+
+
+
+	<sprite x="594.5" y="-2426" sprite="space/6" scale="3.749527" name="shine1" scroll="0.9" alpha="0"/>
+	<sprite x="594.5" y="-2426" sprite="space/6" scale="3.749527" name="shine2" scroll="0.9" alpha="0"/>
+
+	<sprite antialiasing="true" sprite="trans" scale="1.5" name="transition" scroll="0" zoomfactor="0" alpha="0"/>
+</stage>

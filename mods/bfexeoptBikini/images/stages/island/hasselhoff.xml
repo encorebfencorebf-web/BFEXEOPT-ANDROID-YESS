@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="hasselhoff.png">
+	
+	
+	<SubTexture name="tarde0000" x="2" y="2" width="519" height="144" frameX="0" frameY="-0.3999" frameWidth="519.873" frameHeight="144.7646" />
+	<SubTexture name="tarde0001" x="2" y="2" width="519" height="144" frameX="0" frameY="-0.3999" frameWidth="519.873" frameHeight="144.7646" />
+	<SubTexture name="tarde0002" x="2" y="148" width="519" height="144" frameX="0" frameY="-0.3999" frameWidth="519.873" frameHeight="144.7646" />
+	<SubTexture name="tarde0003" x="2" y="148" width="519" height="144" frameX="0" frameY="-0.3999" frameWidth="519.873" frameHeight="144.7646" />
+	<SubTexture name="tarde0004" x="2" y="294" width="519" height="144" />
+	<SubTexture name="tarde0005" x="2" y="294" width="519" height="144" />
+</TextureAtlas>

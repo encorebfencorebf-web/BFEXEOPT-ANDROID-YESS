@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="stars.png">
+	
+	
+	<SubTexture name="estrellas instancia 10000" x="2" y="2" width="1006" height="277" frameX="-2.3994" frameY="-3.1992" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10001" x="2" y="2" width="1006" height="277" frameX="-2.3994" frameY="-3.1992" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10002" x="2" y="2" width="1006" height="277" frameX="-2.3994" frameY="-3.1992" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10003" x="2" y="2" width="1006" height="277" frameX="-2.3994" frameY="-3.1992" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10004" x="2" y="2" width="1006" height="277" frameX="-2.3994" frameY="-3.1992" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10005" x="2" y="281" width="1007" height="276" frameX="-1.9995" frameY="-4.3989" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10006" x="2" y="281" width="1007" height="276" frameX="-1.9995" frameY="-4.3989" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10007" x="2" y="281" width="1007" height="276" frameX="-1.9995" frameY="-4.3989" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10008" x="2" y="281" width="1007" height="276" frameX="-1.9995" frameY="-4.3989" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10009" x="2" y="281" width="1007" height="276" frameX="-1.9995" frameY="-4.3989" frameWidth="1008.9536" frameHeight="280.7314" />
+	<SubTexture name="estrellas instancia 10010" x="2" y="559" width="1009" height="280" />
+	<SubTexture name="estrellas instancia 10011" x="2" y="559" width="1009" height="280" />
+	<SubTexture name="estrellas instancia 10012" x="2" y="559" width="1009" height="280" />
+	<SubTexture name="estrellas instancia 10013" x="2" y="559" width="1009" height="280" />
+	<SubTexture name="estrellas instancia 10014" x="2" y="559" width="1009" height="280" />
+</TextureAtlas>

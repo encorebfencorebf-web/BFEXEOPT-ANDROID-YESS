@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="spongewarrior death.png">
+	
+	
+	<SubTexture name="retry0000" x="2.000122" y="1.999512" width="418.425537" height="269.53418" pivotX="429.4" pivotY="340.65" />
+	<SubTexture name="retry0001" x="422.425781" y="1.999512" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0002" x="842.85144" y="1.999512" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0003" x="1263.2771" y="1.999512" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0004" x="1683.702759" y="1.999512" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0005" x="2104.128418" y="1.999512" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0006" x="2524.554077" y="1.999512" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0007" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0008" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0009" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0010" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0011" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0012" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0013" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0014" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0015" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0016" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0017" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0018" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0019" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0020" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0021" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0022" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0023" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0024" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0025" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0026" x="422.425781" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0027" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0028" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0029" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0030" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="retry0031" x="2.000122" y="273.533203" width="418.425537" height="269.53418" />
+	<SubTexture name="death0000" x="842.85144" y="273.533203" width="330.020142" height="248.339355" pivotX="427.25" pivotY="340.65" />
+	<SubTexture name="death0001" x="842.85144" y="273.533203" width="330.020142" height="248.339355" />
+	<SubTexture name="death0002" x="1174.871704" y="273.533203" width="330.020142" height="248.339355" />
+	<SubTexture name="death0003" x="1506.891968" y="273.533203" width="330.020142" height="248.339355" />
+	<SubTexture name="death0004" x="1838.912231" y="273.533203" width="330.020142" height="248.339355" />
+	<SubTexture name="death0005" x="2170.932495" y="273.533203" width="330.020142" height="248.339355" />
+	<SubTexture name="death0006" x="2502.952759" y="273.533203" width="330.020142" height="248.339355" />
+	<SubTexture name="death0007" x="2834.973022" y="273.533203" width="330.020142" height="248.339355" />
+	<SubTexture name="death0008" x="2.000122" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0009" x="334.020386" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0010" x="666.040649" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0011" x="998.060913" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0012" x="998.060913" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0013" x="1330.081177" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0014" x="1330.081177" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0015" x="1662.10144" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0016" x="1662.10144" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0017" x="1994.121704" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0018" x="1994.121704" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0019" x="2326.141968" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0020" x="2326.141968" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0021" x="2658.162231" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0022" x="2658.162231" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0023" x="2658.162231" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0024" x="2658.162231" y="545.066895" width="330.020142" height="248.339355" />
+	<SubTexture name="death0025" x="2.000122" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0026" x="2.000122" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0027" x="334.020386" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0028" x="334.020386" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0029" x="666.040649" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0030" x="666.040649" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0031" x="998.060913" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0032" x="998.060913" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0033" x="1330.081177" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0034" x="1662.10144" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0035" x="1994.121704" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0036" x="2326.141968" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0037" x="2658.162231" y="795.405762" width="330.020142" height="248.339355" />
+	<SubTexture name="death0038" x="2.000122" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0039" x="334.020386" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0040" x="666.040649" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0041" x="998.060913" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0042" x="998.060913" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0043" x="998.060913" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0044" x="998.060913" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0045" x="998.060913" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0046" x="998.060913" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="death0047" x="1330.081177" y="1045.744629" width="330.020142" height="248.339355" />
+	<SubTexture name="deathloop0000" x="1662.10144" y="1045.744629" width="310.81897" height="247.139648" pivotX="379.85" pivotY="340.65" />
+</TextureAtlas>

@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="-1562.13" y="519.28" sprite="barnacles_crashout" scale="1.849887" camx="250" camy="-100" icon="icon-bnwdbts" color="#FFFFFF" holdTime="6.1">
+	<anim name="barnacles" anim="barnacles" x="1.2" y="0" fps="24" loop="false"/>
+</character>

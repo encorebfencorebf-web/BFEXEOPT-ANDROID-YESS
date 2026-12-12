@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="komni_pixel.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="down0000" x="43" y="210" width="43" height="56" frameX="-13" frameY="-31" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="down0001" x="0" y="210" width="43" height="57" frameX="-13" frameY="-30" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="down0002" x="265" y="121" width="43" height="58" frameX="-13" frameY="-29" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="down0003" x="265" y="63" width="43" height="58" frameX="-13" frameY="-29" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="idle0000" x="177" y="138" width="44" height="62" frameX="-13" frameY="-25" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="idle0001" x="133" y="138" width="44" height="62" frameX="-13" frameY="-25" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="idle0002" x="265" y="0" width="43" height="63" frameX="-13" frameY="-24" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="idle0003" x="90" y="138" width="43" height="64" frameX="-13" frameY="-23" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="idle0004" x="221" y="143" width="44" height="65" frameX="-13" frameY="-22" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="left0000" x="109" y="69" width="52" height="69" frameX="-4" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="left0001" x="56" y="69" width="53" height="69" frameX="-3" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="left0002" x="170" y="69" width="51" height="69" frameX="-5" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="left0003" x="170" y="0" width="51" height="69" frameX="-5" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="right0000" x="58" y="0" width="56" height="69" frameX="-13" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="right0001" x="114" y="0" width="56" height="69" frameX="-13" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="right0002" x="0" y="0" width="58" height="69" frameX="-13" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="right0003" x="0" y="69" width="56" height="69" frameX="-13" frameY="-18" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="up0000" x="0" y="138" width="45" height="72" frameX="-11" frameY="-15" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="up0001" x="221" y="0" width="44" height="72" frameX="-12" frameY="-15" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="up0002" x="221" y="72" width="44" height="71" frameX="-12" frameY="-16" frameWidth="80" frameHeight="96"/>
+	<SubTexture name="up0003" x="45" y="138" width="45" height="71" frameX="-11" frameY="-16" frameWidth="80" frameHeight="96"/>
+</TextureAtlas>

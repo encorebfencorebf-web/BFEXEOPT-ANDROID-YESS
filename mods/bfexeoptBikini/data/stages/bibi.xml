@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/bibi/" name="bite" zoom="0.7">
+	
+	<sprite x="576" type="none" sprite="mivida" name="mivida" y="324" scale="4.5"/>
+	<boyfriend x="1500" y="800"  camxoffset="1" camyoffset="1"/>	
+	<dad x="50" y="200"/>
+	
+</stage>

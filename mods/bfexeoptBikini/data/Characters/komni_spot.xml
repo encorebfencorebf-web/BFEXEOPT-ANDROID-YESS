@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="223.54" x="237.94" scale="2.500611" sprite="geometry/Komnipov" flipX="true" camx="-200" isPlayer="true" icon="icon-komni" color="#00FFD8" holdTime="6.1">
+	<anim name="idle" anim="idle" x="-0.4"/>
+	<anim name="singUP" anim="up" x="8" y="16"/>
+	<anim name="singLEFT" anim="left" x="39.19" y="2.8"/>
+	<anim name="singRIGHT" anim="right" x="21.59" y="-3.6"/>
+	<anim name="singDOWN" anim="down" x="-2.4" y="-31.19"/>
+</character>

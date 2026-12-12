@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.5 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="amongbob.png" width="1076" height="956" spritePadding="3" borderPadding="1">
+	<SubTexture name="amongbob10000" x="623" y="1" width="432" height="244" rotated="true" frameX="-66" frameY="-38" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10001" x="623" y="1" width="432" height="244" rotated="true" frameX="-66" frameY="-38" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10002" x="623" y="248" width="437" height="241" rotated="true" frameX="-68" frameY="-33" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10003" x="1" y="1" width="361" height="408" frameX="-31" frameY="-36" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10004" x="1" y="1" width="361" height="408" frameX="-31" frameY="-36" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10005" x="1" y="1" width="361" height="408" frameX="-28" frameY="-41" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10006" x="623" y="1" width="432" height="244" rotated="true" frameX="-71" frameY="-33" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10007" x="623" y="1" width="432" height="244" rotated="true" frameX="-71" frameY="-33" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10008" x="623" y="248" width="437" height="241" rotated="true" frameX="-80" frameY="-45" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10009" x="323" y="412" width="282" height="410" frameX="-47" frameY="-29" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10010" x="323" y="412" width="282" height="410" frameX="-47" frameY="-29" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob10011" x="323" y="412" width="282" height="410" frameX="-72" frameY="-29" frameWidth="427" frameHeight="588"/>
+	<SubTexture name="amongbob20000" x="1" y="843" width="576" height="112" rotated="true" frameX="-168" frameY="-56" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20001" x="1" y="843" width="576" height="112" rotated="true" frameX="-168" frameY="-56" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20002" x="608" y="492" width="467" height="114" rotated="true" frameX="-161" frameY="-79" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20003" x="608" y="492" width="467" height="114" rotated="true" frameX="-161" frameY="-79" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20004" x="608" y="609" width="461" height="114" rotated="true" frameX="-161" frameY="-84" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20005" x="608" y="609" width="461" height="114" rotated="true" frameX="-161" frameY="-84" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20006" x="608" y="726" width="449" height="114" rotated="true" frameX="-161" frameY="-111" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20007" x="608" y="726" width="449" height="114" rotated="true" frameX="-161" frameY="-111" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20008" x="580" y="843" width="438" height="103" rotated="true" frameX="-173" frameY="-204" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20009" x="580" y="843" width="438" height="103" rotated="true" frameX="-173" frameY="-204" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20010" x="365" y="1" width="255" height="396" frameX="-127" frameY="-419" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20011" x="1" y="412" width="319" height="351" frameX="-80" frameY="-757" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20012" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20013" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20014" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20015" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20016" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20017" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20018" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+	<SubTexture name="amongbob20019" x="1072" y="609" width="1" height="1" frameX="459" frameY="187" frameWidth="466" frameHeight="1148"/>
+</TextureAtlas>

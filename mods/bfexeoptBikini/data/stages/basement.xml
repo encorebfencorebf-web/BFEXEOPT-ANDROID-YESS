@@ -1,0 +1,65 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.1">
+	<sprite x="-1542.83" antialiasing="false" sprite="stages/basement/pixel/basement_pixel" y="1425.38" alpha="0.01" scale="4.999205" type="loop" name="pixelBasement"/>
+	<sprite x="-1478" sprite="stages/basement/pixel/fondo_evil" y="1481.5" scale="10.002442" alpha="0.001" type="loop" name="pixelEvil"/>
+	<sprite x="1421" sprite="stages/basement/transitionBG" y="423" scale="17.190388" alpha="0.001" type="loop" name="transitionBG"/>
+	<sprite x="921" sprite="stages/basement/pov/POV_BG" y="-1390" scale="9.376574" type="loop" alpha="0.001" name="povBg"/>
+	<sprite y="578.5" x="947" scale="2.499154" name="bg_basement" sprite="stages/basement/basement1_1"/>
+	<sprite y="578.5" x="947" scale="2.499154" alpha="0" type="none" name="bg_glitch" sprite="stages/basement/basementglitch_1"/>
+	<sprite y="1588.5" x="2261" scale="6.251636" alpha="0.001" name="downpourFloor" sprite="stages/basement/downpour/downpourfloor"/>
+	<sprite x="2163.5" sprite="stages/basement/downpour/reflection" y="1528.46" scale="5.000588" alpha="1" type="loop" name="reflection"/>
+	<sprite x="2149.5" sprite="stages/basement/downpour/ripple" y="1521.3" scale="4.999536" alpha="1" type="loop" name="ripple"/>
+	<sprite y="1588.5" x="2261" scale="6.251636" alpha="0.01" sprite="stages/basement/downpour/downpourwalls" name="downpourWalls"/>
+	<sprite y="810.27" x="1325.99" scale="6.252413" alpha="0" type="loop" name="flowersglitch" sprite="stages/basement/flowerglitch"/>
+	<sprite y="1588.47" x="2260.84" scale="6.250158" type="loop" sprite="stages/basement/downpour/flowers_downpour" alpha="0.01" name="flowersDownpour"/>
+	<sprite x="1944.75" sprite="stages/basement/downpour/rain_impact" y="1507.17" scale="4.999821" alpha="1" type="loop" name="rainImpact"/>
+	<sprite x="32" sprite="stages/basement/MOSKA" y="509" scale="0.4" type="loop" name="fly" scrollx="1.05"/>
+	
+	<gf x="500" camxoffset="800" y="300" camyoffset="500" alpha="0"/>
+	<dad x="866" camxoffset="-200" y="30" camyoffset="200"/>
+	<char camxoffset="-280" x="855" camyoffset="200" y="30" name="cristobal2"/>
+	<char camxoffset="-280" x="855" camyoffset="200" y="30" name="cristobal2glitch"/>
+	<char x="102" scale="0.8" y="-603" name="cristobaltrans"/>
+	<char x="102" y="-200" name="cris_grande"/>
+	<bf x="2363" camxoffset="-200" y="1040" camyoffset="-100" scale="1.5"/>
+	<char x="4135" y="2718" flip="true" scale="2.5" name="isaac3"/>
+	<char x="4135" y="2718" flip="true" scale="2.5" name="aura_monster"/>
+	<combo/>
+
+	<sprite y="78.5" x="847" sprite="stages/basement/basement1_2" scalex="3.749406" type="none" alpha="0.4" name="light" scrollx="1.25"/>
+	<sprite y="78.5" x="847" sprite="stages/basement/basementglitch_2" scalex="3.749406" type="none" alpha="0" name="lightGlitch" scrollx="1.25"/>
+	<sprite y="578.5" scale="2.499154" x="1147" name="front" sprite="stages/basement/basement1_3" scrollx="1.5"/>
+	<sprite y="578.5" scale="2.499154" x="1147" sprite="stages/basement/basementglitch_3" alpha="0.001" scrollx="1.5" name="front_glitch"/>
+	<sprite x="2488.69" sprite="stages/basement/downpour/rain1" y="1738.22" scale="12.501517" alpha="1" type="loop" name="rain1"/>
+	<sprite x="2473.72" sprite="stages/basement/downpour/rain2" y="1725.16" scale="12.5" alpha="1" type="loop" name="rain2"/>
+	<sprite y="1588.5" scale="6.251636" x="2403" sprite="stages/basement/downpour/downpourskyglow" alpha="0.001" name="downpourLight" scrollx="1.25"/>
+	<sprite y="1588.5" scale="6.251636" x="2661" sprite="stages/basement/downpour/downpourcolumn" alpha="0.001" name="downpourColumn" scrollx="1.5"/>
+	<sprite scale="2.500611" x="221.41" y="-1875.6" sprite="stages/basement/pov/povcolumnaizq" alpha="0.005" name="columnaIzq1"/>
+	<sprite scale="2.500611" x="221.41" y="-1875.6" sprite="stages/basement/pov/povcolumnaizq" alpha="0.005" name="columnaIzq2"/>
+	<sprite scale="2.500611" x="1839.21" y="-1875.9" sprite="stages/basement/pov/povcolumnader" alpha="0.001" name="columnaDer1"/>
+	<sprite scale="2.500611" x="1839.21" y="-1875.9" sprite="stages/basement/pov/povcolumnader" alpha="0.001" name="columnaDer2"/>
+
+	<char camxoffset="-150" x="121" camyoffset="-60" y="-2450" name="cris_pov"/>
+	<char x="815" flip="true" name="isaac_pov" y="-1490"/>
+	<char scale="0.2" x="-1230" name="isaac_pixel" y="1078"/>
+
+	<sprite x="-1295" antialiasing="false" sprite="stages/basement/pixel/flechasaviso" y="1262" scale="4" type="loop" name="arrowsWarning"/>
+	<sprite x="-1932" y="3431" sprite="stages/basement/sad/voidbg" alpha="0" scale="7.498875" name="voidBg"/>
+	<sprite scale="6.248664" x="-1135.5" y="4213" sprite="stages/basement/sad/personajesfondovoid" type="loop" alpha="0.001" name="tijuana"/>
+	<sprite scale="2.500657" x="-1573.5" y="4925.5" sprite="stages/basement/sad/shadowvoid" alpha="0" name="isaacShadow"/>
+
+	<char x="-1093" name="isaac_sad2" y="4360"/>
+	<char x="-1408" camxoffset="740" y="4295" camyoffset="-200" name="isaac_sad1" flipX="true"/>
+	<sprite x="-54.5" y="4926.5" sprite="stages/basement/sad/shadowvoid" alpha="0" scale="2.000526" name="meatboyShadow"/>
+	<char x="33" name="meatboy" y="4471"/>
+	<sprite x="-3067.5" y="4903.5" sprite="stages/basement/sad/shadowvoid" alpha="0" scale="2.000526" name="castleShadow"/>
+	<char x="-2969" y="4325" name="castle"/>
+	<char x="-4000" y="4431" name="galaga"/>
+
+	<sprite scale="6.248664" x="-1344.09" y="4650.47" sprite="stages/basement/sad/voidplumas" type="none" name="feathers">
+		<anim loop="false" name="feathers" fps="24" anim="plumas"/>	
+	</sprite>
+
+	<char x="7400" name="cris_steam" y="-444"/>
+	<char x="8700" flip="true" y="309" name="isaac_steam"/>
+</stage>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="rain_impact.png">
+<SubTexture name="rain_impact impact0000" x="0" y="315" width="566" height="309" frameX="-321.5123" frameY="-447.7541" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0001" x="0" y="315" width="566" height="309" frameX="-321.5123" frameY="-447.7541" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0002" x="779" y="0" width="687" height="291" frameX="-206.3437" frameY="-465.7603" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0003" x="779" y="0" width="687" height="291" frameX="-206.3437" frameY="-465.7603" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0004" x="0" y="624" width="757" height="275" frameX="-147.1598" frameY="-478.5647" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0005" x="0" y="0" width="779" height="315" frameX="-134.7632" frameY="-438.551" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0006" x="0" y="0" width="779" height="315" frameX="-134.7632" frameY="-438.551" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0007" x="0" y="899" width="761" height="263" frameX="-121.1669" frameY="-493.3698" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0008" x="779" y="291" width="611" height="226" frameX="-109.5701" frameY="-529.7824" frameWidth="1076.5063" frameHeight="756.6605" />
+<SubTexture name="rain_impact impact0009" x="779" y="291" width="611" height="226" frameX="-109.5701" frameY="-529.7824" frameWidth="1076.5063" frameHeight="756.6605" />
+</TextureAtlas>

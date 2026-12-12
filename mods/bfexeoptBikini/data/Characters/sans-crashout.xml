@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="755.08" y="310.58" sprite="sanschrashout" scale="1.874886" camx="-3000" camy="250" isPlayer="true" icon="icon-sans" color="#FEFDFF" holdTime="6.1">
+	<anim name="sans" anim="sans" x="0" y="0" fps="24" loop="false"/>
+</character>

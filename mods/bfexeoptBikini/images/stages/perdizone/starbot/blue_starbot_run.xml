@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="starbot_run_night.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="run0000" x="4" y="4" width="325" height="133" frameX="0" frameY="-37" frameWidth="325" frameHeight="170"/>
+	<SubTexture name="run0001" x="4" y="4" width="325" height="133" frameX="0" frameY="-37" frameWidth="325" frameHeight="170"/>
+	<SubTexture name="run0002" x="369" y="4" width="306" height="149" frameX="-16" frameY="-18" frameWidth="325" frameHeight="170"/>
+	<SubTexture name="run0003" x="369" y="4" width="306" height="149" frameX="-16" frameY="-18" frameWidth="325" frameHeight="170"/>
+	<SubTexture name="run0004" x="4" y="193" width="316" height="165" frameX="-1" frameY="0" frameWidth="325" frameHeight="170"/>
+	<SubTexture name="run0005" x="4" y="193" width="316" height="165" frameX="-1" frameY="0" frameWidth="325" frameHeight="170"/>
+</TextureAtlas>

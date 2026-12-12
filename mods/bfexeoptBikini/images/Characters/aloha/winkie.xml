@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="winkie.png" width="147" height="156">
+	<SubTexture name="brilli0000" x="1" y="47" width="54" height="47" frameX="-1" frameY="-2" frameWidth="55" frameHeight="55"/>
+	<SubTexture name="brilli0001" x="1" y="47" width="54" height="47" frameX="-1" frameY="-2" frameWidth="55" frameHeight="55"/>
+	<SubTexture name="brilli0002" x="1" y="47" width="54" height="47" frameX="-1" frameY="-2" frameWidth="55" frameHeight="55"/>
+	<SubTexture name="brilli0003" x="71" y="45" width="54" height="55" frameX="-0" frameY="-0" frameWidth="55" frameHeight="55"/>
+	<SubTexture name="brilli0004" x="71" y="45" width="54" height="55" frameX="-0" frameY="-0" frameWidth="55" frameHeight="55"/>
+	<SubTexture name="brilli0005" x="71" y="45" width="54" height="55" frameX="-0" frameY="-0" frameWidth="55" frameHeight="55"/>
+	<SubTexture name="ceniza0000" x="57" y="103" width="45" height="52" frameX="-23" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0001" x="57" y="103" width="45" height="52" frameX="-23" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0002" x="57" y="103" width="45" height="52" frameX="-23" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0003" x="57" y="103" width="45" height="52" frameX="-23" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0004" x="57" y="103" width="45" height="52" frameX="-23" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0005" x="1" y="97" width="53" height="49" frameX="-13" frameY="-9" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0006" x="1" y="1" width="67" height="43" frameX="-0" frameY="-61" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0007" x="131" y="1" width="15" height="148" frameX="-34" frameY="-78" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0008" x="71" y="1" width="57" height="18" frameX="-10" frameY="-318" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0009" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0010" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0011" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0012" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0013" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0014" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0015" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0016" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0017" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0018" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0019" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0020" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0021" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0022" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0023" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0024" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0025" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0026" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0027" x="71" y="22" width="55" height="20" frameX="-10" frameY="-317" frameWidth="68" frameHeight="337"/>
+	<SubTexture name="ceniza0028" x="58" y="47" width="1" height="1" frameX="-0" frameY="-0" frameWidth="68" frameHeight="337"/>
+</TextureAtlas>

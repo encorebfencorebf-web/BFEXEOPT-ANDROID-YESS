@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="tree_meeting.png" width="1998" height="1900">
+	<SubTexture name="idle0000" x="655" y="0" width="144" height="191" frameX="-64.3839" frameY="-30" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="point0000" x="0" y="596" width="194" height="164" rotated="true" frameX="-59.985" frameY="-28.4" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="point0001" x="133" y="378" width="164" height="194" frameX="-59.985" frameY="-28.4" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="point0002" x="194" y="572" width="193" height="164" rotated="true" frameX="-59.985" frameY="-28.4" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="point0003" x="388" y="556" width="163" height="193" frameX="-59.985" frameY="-28.4" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="point0004" x="612" y="380" width="164" height="193" frameX="-59.985" frameY="-28.4" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="poke0000" x="0" y="0" width="133" height="198" frameX="-61.1847" frameY="-23.2" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="poke0001" x="0" y="199" width="133" height="198" frameX="-61.1847" frameY="-23.2" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="reset_idle0000" x="612" y="192" width="167" height="187" frameX="-60.3849" frameY="-33.2" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="reset_idle0001" x="552" y="573" width="191" height="160" rotated="true" frameX="-64.3839" frameY="-30" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="sad0000" x="133" y="0" width="175" height="180" frameX="-53.9865" frameY="-41.2" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="sad0001" x="309" y="0" width="172" height="182" frameX="-56.3859" frameY="-38.8" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="spoint0000" x="309" y="0" width="172" height="182" frameX="-56.3859" frameY="-38.8" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="spoint0001" x="482" y="0" width="173" height="182" frameX="-56.3859" frameY="-38.8" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="spoint0002" x="266" y="182" width="173" height="182" frameX="-56.3859" frameY="-38.8" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="spoint0003" x="439" y="192" width="173" height="181" frameX="-56.3859" frameY="-38.8" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="spoint0004" x="439" y="374" width="173" height="181" frameX="-56.3859" frameY="-38.8" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="apoke0000" x="0" y="397" width="133" height="198" frameX="-61.1847" frameY="-23.2" frameWidth="249.1376" frameHeight="247.6" />
+	<SubTexture name="apoke0001" x="133" y="180" width="133" height="198" frameX="-61.1847" frameY="-23.2" frameWidth="249.1376" frameHeight="247.6" />
+</TextureAtlas>

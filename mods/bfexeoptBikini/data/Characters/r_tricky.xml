@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character y="261.61" x="283.5" scale="2.500088" holdTime="6.1" icon="icon-tricky" sprite="rumbeling/fase1/tikrisprai" camx="-430" camy="90" color="#AC8F10">
+	<anim loop="true" x="0" fps="24" y="0" anim="idle" name="idle"/>
+
+	<anim loop="false" x="2.4" fps="24" y="10" anim="up" name="singUP"/>
+
+	<anim loop="false" x="5.2" fps="24" y="0.4" anim="left" name="singLEFT"/>
+
+	<anim loop="false" x="-20.48" fps="24" y="0.32" anim="right" name="singRIGHT"/>
+
+	<anim loop="false" x="-0.74" fps="24" y="0.4" anim="down" name="singDOWN"/>
+
+	<anim loop="false" x="152.4" fps="24" y="70.4" anim="tatatarara" name="circus"/>
+</character>

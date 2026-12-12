@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.5 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="josejuan.png" width="2423" height="623" spritePadding="3" borderPadding="1">
+	<SubTexture name="bailejuan0000" x="505" y="1" width="543" height="613" frameX="-631" frameY="-257" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="bailejuan0001" x="505" y="1" width="543" height="613" frameX="-631" frameY="-257" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="bailejuan0002" x="1" y="1" width="501" height="505" frameX="-707" frameY="-377" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="bailejuan0003" x="1" y="1" width="501" height="505" frameX="-707" frameY="-377" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="bailejuan0004" x="1051" y="1" width="543" height="613" frameX="-764" frameY="-257" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="bailejuan0005" x="1051" y="1" width="543" height="613" frameX="-764" frameY="-257" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="bailejuan0006" x="1" y="1" width="501" height="505" frameX="-707" frameY="-377" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="bailejuan0007" x="1" y="1" width="501" height="505" frameX="-707" frameY="-377" frameWidth="1929" frameHeight="1150"/>
+	<SubTexture name="seriojuan0000" x="1597" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0001" x="1597" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0002" x="1597" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0003" x="1597" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0004" x="1597" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0005" x="1597" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0006" x="1597" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0007" x="2011" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0008" x="2011" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0009" x="2011" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0010" x="2011" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0011" x="2011" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0012" x="2011" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="seriojuan0013" x="2011" y="1" width="411" height="621" frameX="-754" frameY="-270" frameWidth="1920" frameHeight="1080"/>
+</TextureAtlas>

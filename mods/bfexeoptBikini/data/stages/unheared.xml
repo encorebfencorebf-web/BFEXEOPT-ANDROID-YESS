@@ -1,0 +1,40 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/unheared/" zoom="0.4" name="unheared">
+	<sprite scrolly="0" x="0" sprite="game" y="0" zoomfactor="0" scrollx="0" name="game"/>
+	<sprite scrolly="0" x="0" sprite="breaker" y="0" zoomfactor="0" scrollx="0" name="breaker"/>
+
+	<sprite scale="2.501478" x="139" scrolly="0.3" sprite="spongeterion/cielo" y="-14.5" name="cielo" scrollx="0.3"/>
+	<sprite scale="2.501612" x="354.5" scrolly="0.7" sprite="spongeterion/monte" y="325" name="monte" scrollx="0.7"/>
+	<sprite scale="2.50023" x="515" name="suelo" sprite="spongeterion/suelo" y="878.5"/>
+
+	<sprite scale="2.5" x="666" sprite="vacio" y="-42" type="loop" name="vacio"/>
+	<sprite x="90" sprite="bf_fall" y="-518" type="loop" name="bf_fall"/>
+	<sprite scale="2.500611" x="808" sprite="x-bob/papeles" y="-15" type="loop" name="papeles"/>
+	<sprite scale="2.500611" x="824.02" sprite="x-bob/stars" y="-7.37" type="loop" name="stars"/>
+	<sprite scale="6.258664" x="1044.5" name="baldosas" sprite="x-bob/baldosas" y="816"/>
+
+	<sprite scale="6.25105" x="800.38" sprite="chispotas" y="670.94" type="loop" name="chispotas"/>
+	<sprite scrolly="0" x="0" sprite="backstory/fb1" y="0" zoomfactor="0" scrollx="0" name="fb1"/>
+	<sprite scrolly="0" x="0" sprite="backstory/fb2" y="0" zoomfactor="0" scrollx="0" name="fb2"/>
+	<sprite scrolly="0" x="0" sprite="backstory/fb3" y="0" zoomfactor="0" scrollx="0" name="fb3"/>
+	<sprite scrolly="0" x="0" sprite="backstory/fb4" y="0" zoomfactor="0" scrollx="0" name="fb4"/>
+	<sprite scrolly="0" x="0" sprite="backstory/fb5" y="0" zoomfactor="0" scrollx="0" name="fb5"/>
+	<sprite scrolly="0" x="0" sprite="backstory/fb6" y="0" zoomfactor="0" scrollx="0" name="fb6"/>
+	<sprite scrolly="0" x="0" sprite="backstory/fb7" y="0" zoomfactor="0" scrollx="0" name="fb7"/>
+
+	<sprite scale="2.5" x="331" scrolly="0.3" sprite="sternon/papers" y="175" name="papers1" scrollx="0.4"/>
+	<sprite scale="2.5" x="331" scrolly="0.3" sprite="sternon/papers" y="175" name="papers2" scrollx="0.4"/>
+	<sprite scale="2.5" x="331" scrolly="0.3" sprite="sternon/otro" y="175" name="otro1" scrollx="0.5"/>
+	<sprite scale="2.5" x="331" scrolly="0.3" sprite="sternon/otro" y="175" name="otro2" scrollx="0.5"/>
+	<sprite scale="2.5" x="579" scrolly="0.3" sprite="sternon/falling" y="120" name="falling1" scrollx="0.6"/>
+	<sprite scale="2.5" x="579" scrolly="0.3" sprite="sternon/falling" y="120" name="falling2" scrollx="0.6"/>
+
+	<sprite x="785" name="retrospective" sprite="retrospective" y="-135"/>
+
+	<gf x="815" y="181"/>
+	<dad x="188" y="-2"/>
+	<bf x="-247" y="-185"/>
+	<sprite scale="2.5" scrolly="1.2" x="849" y="409" sprite="sternon/foreground" scrollx="1.2" name="foreground1"/>
+	<sprite scale="2.5" scrolly="1.2" x="849" y="409" sprite="sternon/foreground" scrollx="1.2" name="foreground2"/>
+	<combo/>
+</stage>

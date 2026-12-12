@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="michael.png">
+	
+	
+	<SubTexture name="down instancia 10000" x="2.000122" y="2.000122" width="498.030396" height="563.234375" pivotX="694.75" pivotY="1472.5" />
+	<SubTexture name="down instancia 10001" x="2.000122" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10002" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10003" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10004" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10005" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10006" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10007" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10008" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10009" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10010" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="down instancia 10011" x="502.03064" y="2.000122" width="498.030396" height="563.234375" />
+	<SubTexture name="idle instancia 10000" x="1002.061157" y="2.000122" width="556.833984" height="504.430786" pivotX="970.75" pivotY="458.4" />
+	<SubTexture name="idle instancia 10001" x="1002.061157" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10002" x="1002.061157" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10003" x="1002.061157" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10004" x="1560.895264" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10005" x="1560.895264" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10006" x="1560.895264" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10007" x="1560.895264" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10008" x="2119.72937" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10009" x="2678.563477" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10010" x="2678.563477" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10011" x="2678.563477" y="2.000122" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10012" x="2.000122" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10013" x="560.834229" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10014" x="560.834229" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10015" x="560.834229" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10016" x="1119.668335" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10017" x="1119.668335" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10018" x="1678.502441" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10019" x="1678.502441" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10020" x="2237.336548" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10021" x="2237.336548" y="567.234619" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10022" x="2.000122" y="1073.665527" width="556.833984" height="504.430786" />
+	<SubTexture name="idle instancia 10023" x="2.000122" y="1073.665527" width="556.833984" height="504.430786" />
+	<SubTexture name="left instancia 10000" x="560.834229" y="1073.665527" width="605.236938" height="466.428467" pivotX="728.5" pivotY="1182.8" />
+	<SubTexture name="left instancia 10001" x="560.834229" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10002" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10003" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10004" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10005" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10006" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10007" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10008" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10009" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10010" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="left instancia 10011" x="1168.071289" y="1073.665527" width="605.236938" height="466.428467" />
+	<SubTexture name="right instancia 10000" x="1775.30835" y="1073.665527" width="578.435303" height="551.633667" pivotX="596.5" pivotY="1230.7" />
+	<SubTexture name="right instancia 10001" x="1775.30835" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="right instancia 10002" x="2355.743774" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="right instancia 10003" x="2355.743774" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="right instancia 10004" x="2355.743774" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="right instancia 10005" x="2355.743774" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="right instancia 10006" x="2355.743774" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="right instancia 10007" x="2355.743774" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="right instancia 10008" x="2355.743774" y="1073.665527" width="578.435303" height="551.633667" />
+	<SubTexture name="shoot instancia 10000" x="2.000122" y="1627.299316" width="573.234985" height="493.230103" pivotX="970.75" pivotY="430.25" />
+	<SubTexture name="shoot instancia 10001" x="2.000122" y="1627.299316" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10002" x="577.235229" y="1627.299316" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10003" x="1152.470337" y="1627.299316" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10004" x="1727.705444" y="1627.299316" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10005" x="2302.940552" y="1627.299316" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10006" x="2302.940552" y="1627.299316" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10007" x="2302.940552" y="1627.299316" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10008" x="2.000122" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10009" x="2.000122" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10010" x="577.235229" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10011" x="577.235229" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10012" x="1152.470337" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10013" x="1152.470337" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10014" x="1152.470337" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10015" x="1727.705444" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10016" x="2302.940552" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10017" x="2302.940552" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10018" x="2302.940552" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10019" x="2302.940552" y="2122.529541" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10020" x="2.000122" y="2617.759766" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10021" x="2.000122" y="2617.759766" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10022" x="2.000122" y="2617.759766" width="573.234985" height="493.230103" />
+	<SubTexture name="shoot instancia 10023" x="2.000122" y="2617.759766" width="573.234985" height="493.230103" />
+	<SubTexture name="up instancia 10000" x="577.235229" y="2617.759766" width="434.026489" height="470.028687" pivotX="664.85" pivotY="1164.9" />
+	<SubTexture name="up instancia 10001" x="577.235229" y="2617.759766" width="434.026489" height="470.028687" />
+	<SubTexture name="up instancia 10002" x="1013.261841" y="2617.759766" width="434.026489" height="470.028687" />
+	<SubTexture name="up instancia 10003" x="1013.261841" y="2617.759766" width="434.026489" height="470.028687" />
+	<SubTexture name="up instancia 10004" x="1013.261841" y="2617.759766" width="434.026489" height="470.028687" />
+	<SubTexture name="up instancia 10005" x="1449.288452" y="2617.759766" width="434.026489" height="470.028687" />
+	<SubTexture name="up instancia 10006" x="1449.288452" y="2617.759766" width="434.026489" height="470.028687" />
+</TextureAtlas>

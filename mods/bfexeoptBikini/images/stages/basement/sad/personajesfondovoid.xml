@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="personajesfondovoid.png">
+	
+	
+	<SubTexture name="personajesfondo0000" x="2" y="2" width="864" height="212" />
+	<SubTexture name="personajesfondo0001" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0002" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0003" x="2" y="428" width="864" height="212" />
+	<SubTexture name="personajesfondo0004" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0005" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0006" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0007" x="2" y="642" width="864" height="212" />
+	<SubTexture name="personajesfondo0008" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0009" x="2" y="856" width="864" height="211" />
+	<SubTexture name="personajesfondo0010" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0011" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0012" x="2" y="1069" width="864" height="212" />
+	<SubTexture name="personajesfondo0013" x="2" y="215" width="864" height="212" />
+	<SubTexture name="personajesfondo0014" x="2" y="215" width="864" height="212" />
+</TextureAtlas>

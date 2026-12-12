@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bubbletwister phase 1.png">
+	
+	
+	<SubTexture name="bob_down0000" x="1.199707" y="1.201172" width="249.13916" height="144.941406" frameX="0" frameY="-8.007812" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_down0001" x="1.199707" y="1.201172" width="249.13916" height="144.941406" frameX="0" frameY="-8.007812" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_down0002" x="251.538574" y="1.201172" width="233.542969" height="152.949219" frameX="-7.198242" frameY="0" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_down0003" x="251.538574" y="1.201172" width="233.542969" height="152.949219" frameX="-7.198242" frameY="0" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_down0004" x="251.538574" y="1.201172" width="233.542969" height="152.949219" frameX="-7.198242" frameY="0" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_down0005" x="251.538574" y="1.201172" width="233.542969" height="152.949219" frameX="-7.198242" frameY="0" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_down0006" x="251.538574" y="1.201172" width="233.542969" height="152.949219" frameX="-7.198242" frameY="0" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_down0007" x="251.538574" y="1.201172" width="233.542969" height="152.949219" frameX="-7.198242" frameY="0" frameWidth="249.13916" frameHeight="152.949219" />
+	<SubTexture name="bob_idle0000" x="486.28125" y="1.201172" width="190.353516" height="176.171875" frameX="0" frameY="-3.203125" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0001" x="486.28125" y="1.201172" width="190.353516" height="176.171875" frameX="0" frameY="-3.203125" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0002" x="677.834473" y="1.201172" width="183.155273" height="177.373047" frameX="-5.19873" frameY="-2.001953" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0003" x="677.834473" y="1.201172" width="183.155273" height="177.373047" frameX="-5.19873" frameY="-2.001953" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0004" x="862.189453" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0005" x="862.189453" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0006" x="1038.546387" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0007" x="1038.546387" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0008" x="1214.90332" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0009" x="1214.90332" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0010" x="1391.260254" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0011" x="1391.260254" y="1.201172" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0012" x="1.199707" y="181.777344" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_idle0013" x="1.199707" y="181.777344" width="175.157227" height="179.375" frameX="-11.597168" frameY="0" frameWidth="190.353516" frameHeight="179.375" />
+	<SubTexture name="bob_left0000" x="177.556641" y="181.777344" width="174.757324" height="179.375" frameX="0" frameY="0" frameWidth="188.354004" frameHeight="179.375" />
+	<SubTexture name="bob_left0001" x="177.556641" y="181.777344" width="174.757324" height="179.375" frameX="0" frameY="0" frameWidth="188.354004" frameHeight="179.375" />
+	<SubTexture name="bob_left0002" x="353.513672" y="181.777344" width="177.956543" height="179.375" frameX="-10.397461" frameY="0" frameWidth="188.354004" frameHeight="179.375" />
+	<SubTexture name="bob_left0003" x="353.513672" y="181.777344" width="177.956543" height="179.375" frameX="-10.397461" frameY="0" frameWidth="188.354004" frameHeight="179.375" />
+	<SubTexture name="bob_left0004" x="353.513672" y="181.777344" width="177.956543" height="179.375" frameX="-10.397461" frameY="0" frameWidth="188.354004" frameHeight="179.375" />
+	<SubTexture name="bob_left0005" x="353.513672" y="181.777344" width="177.956543" height="179.375" frameX="-10.397461" frameY="0" frameWidth="188.354004" frameHeight="179.375" />
+	<SubTexture name="bob_right0000" x="532.669922" y="181.777344" width="225.944824" height="184.580078" />
+	<SubTexture name="bob_right0001" x="532.669922" y="181.777344" width="225.944824" height="184.580078" />
+	<SubTexture name="bob_right0002" x="759.814453" y="181.777344" width="204.75" height="184.580078" frameX="-12.396973" frameY="0" frameWidth="225.944824" frameHeight="184.580078" />
+	<SubTexture name="bob_right0003" x="759.814453" y="181.777344" width="204.75" height="184.580078" frameX="-12.396973" frameY="0" frameWidth="225.944824" frameHeight="184.580078" />
+	<SubTexture name="bob_right0004" x="759.814453" y="181.777344" width="204.75" height="184.580078" frameX="-12.396973" frameY="0" frameWidth="225.944824" frameHeight="184.580078" />
+	<SubTexture name="bob_sad0000" x="965.76416" y="181.777344" width="199.951172" height="200.195312" />
+	<SubTexture name="bob_sad0001" x="965.76416" y="181.777344" width="199.951172" height="200.195312" />
+	<SubTexture name="bob_up0000" x="1166.915039" y="181.777344" width="152.762695" height="222.216797" frameX="-5.598633" frameY="0" frameWidth="170.758301" frameHeight="222.216797" />
+	<SubTexture name="bob_up0001" x="1166.915039" y="181.777344" width="152.762695" height="222.216797" frameX="-5.598633" frameY="0" frameWidth="170.758301" frameHeight="222.216797" />
+	<SubTexture name="bob_up0002" x="1320.877441" y="181.777344" width="170.758301" height="205.400391" frameX="0" frameY="-16.416016" frameWidth="170.758301" frameHeight="222.216797" />
+	<SubTexture name="bob_up0003" x="1320.877441" y="181.777344" width="170.758301" height="205.400391" frameX="0" frameY="-16.416016" frameWidth="170.758301" frameHeight="222.216797" />
+	<SubTexture name="bob_up0004" x="1320.877441" y="181.777344" width="170.758301" height="205.400391" frameX="0" frameY="-16.416016" frameWidth="170.758301" frameHeight="222.216797" />
+</TextureAtlas>

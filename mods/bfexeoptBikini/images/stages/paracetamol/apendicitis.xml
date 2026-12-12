@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="apendicitis.png">
+<SubTexture name="lmove0000" x="0" y="663" width="511" height="332" frameX="-11.8431" frameY="-8.9573" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0001" x="511" y="663" width="512" height="332" frameX="-11.8431" frameY="-9.2772" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0002" x="0" y="0" width="511" height="332" frameX="-11.8431" frameY="-9.5971" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0003" x="511" y="0" width="512" height="332" frameX="-11.8431" frameY="-10.5568" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0004" x="1023" y="0" width="511" height="332" frameX="-11.8431" frameY="-11.9964" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0005" x="1023" y="332" width="511" height="331" frameX="-11.8431" frameY="-15.3554" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0006" x="1023" y="663" width="511" height="331" frameX="-11.8431" frameY="-16.9549" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0007" x="0" y="332" width="511" height="331" frameX="-11.8431" frameY="-18.7144" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0008" x="511" y="332" width="512" height="331" frameX="-11.8431" frameY="-19.3542" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0009" x="0" y="995" width="511" height="331" frameX="-11.8431" frameY="-19.994" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0010" x="511" y="995" width="512" height="331" frameX="-11.8431" frameY="-20.4738" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0011" x="0" y="663" width="511" height="332" frameX="-11.8431" frameY="-8.9573" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0012" x="0" y="663" width="511" height="332" frameX="-11.8431" frameY="-8.9573" frameWidth="533.5791" frameHeight="352.2138" />
+<SubTexture name="lmove0013" x="0" y="663" width="511" height="332" frameX="-11.8431" frameY="-8.9573" frameWidth="533.5791" frameHeight="352.2138" />
+</TextureAtlas>

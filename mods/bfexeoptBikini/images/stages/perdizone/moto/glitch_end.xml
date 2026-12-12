@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="glitch_end.png">
+	
+	
+	<SubTexture name="idle_satan0000" x="2" y="2" width="380" height="402" frameX="-39.5903" frameY="-4.7988" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0001" x="2" y="2" width="380" height="402" frameX="-39.5903" frameY="-4.7988" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0002" x="2" y="2" width="380" height="402" frameX="-39.5903" frameY="-4.7988" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0003" x="398" y="2" width="363" height="411" frameX="-27.5933" frameY="0" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0004" x="398" y="2" width="363" height="411" frameX="-27.5933" frameY="0" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0005" x="398" y="2" width="363" height="411" frameX="-27.5933" frameY="0" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0006" x="777" y="2" width="456" height="408" frameX="0" frameY="-1.5996" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0007" x="777" y="2" width="456" height="408" frameX="0" frameY="-1.5996" frameWidth="456.6885" frameHeight="411.4995" />
+	<SubTexture name="idle_satan0008" x="777" y="2" width="456" height="408" frameX="0" frameY="-1.5996" frameWidth="456.6885" frameHeight="411.4995" />
+</TextureAtlas>

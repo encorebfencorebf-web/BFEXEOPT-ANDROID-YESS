@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ccaaarrrrol.png">
+	
+	
+	<SubTexture name="dowwwncarol0000" x="0" y="0" width="221.545898" height="241.141113" pivotX="0" pivotY="27.3" frameX="0" frameY="-10.797363" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0001" x="0" y="0" width="221.545898" height="241.141113" frameX="0" frameY="-10.797363" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0002" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0003" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0004" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0005" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0006" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0007" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0008" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0009" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0010" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0011" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0012" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="dowwwncarol0013" x="221.545898" y="0" width="221.545898" height="251.938477" frameX="-0.399902" frameY="0" frameWidth="221.945801" frameHeight="251.938477" />
+	<SubTexture name="idddlecar0000" x="443.091797" y="0" width="128.368652" height="320.321777" pivotX="0" pivotY="0" frameX="0" frameY="0" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0001" x="443.091797" y="0" width="128.368652" height="320.321777" frameX="0" frameY="0" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0002" x="443.091797" y="0" width="128.368652" height="320.321777" frameX="0" frameY="0" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0003" x="443.091797" y="0" width="128.368652" height="320.321777" frameX="0" frameY="0" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0004" x="443.091797" y="0" width="128.368652" height="320.321777" frameX="0" frameY="0" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0005" x="443.091797" y="0" width="128.368652" height="320.321777" frameX="0" frameY="0" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0006" x="443.091797" y="0" width="128.368652" height="320.321777" frameX="0" frameY="0" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0007" x="571.460449" y="0" width="129.568359" height="319.12207" frameX="-1.199707" frameY="-0.799805" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0008" x="571.460449" y="0" width="129.568359" height="319.12207" frameX="-1.199707" frameY="-0.799805" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0009" x="571.460449" y="0" width="129.568359" height="319.12207" frameX="-1.199707" frameY="-0.799805" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0010" x="571.460449" y="0" width="129.568359" height="319.12207" frameX="-1.199707" frameY="-0.799805" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0011" x="571.460449" y="0" width="129.568359" height="319.12207" frameX="-1.199707" frameY="-0.799805" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0012" x="571.460449" y="0" width="129.568359" height="319.12207" frameX="-1.199707" frameY="-0.799805" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="idddlecar0013" x="571.460449" y="0" width="129.568359" height="319.12207" frameX="-1.199707" frameY="-0.799805" frameWidth="130.768066" frameHeight="320.321777" />
+	<SubTexture name="leftcarrrrol0000" x="0" y="320.321777" width="234.742676" height="318.322266" pivotX="0" pivotY="8.4" frameX="0" frameY="-3.199219" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0001" x="0" y="320.321777" width="234.742676" height="318.322266" frameX="0" frameY="-3.199219" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0002" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0003" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0004" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0005" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0006" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0007" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0008" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0009" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0010" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0011" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0012" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="leftcarrrrol0013" x="234.742676" y="320.321777" width="202.350586" height="321.521484" frameX="-29.992676" frameY="0" frameWidth="234.742676" frameHeight="321.521484" />
+	<SubTexture name="rightcarrol0000" x="437.093262" y="320.321777" width="324.720703" height="329.119629" pivotX="0" pivotY="0" />
+	<SubTexture name="rightcarrol0001" x="437.093262" y="320.321777" width="324.720703" height="329.119629" />
+	<SubTexture name="rightcarrol0002" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0003" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0004" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0005" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0006" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0007" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0008" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0009" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0010" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0011" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0012" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="rightcarrol0013" x="0" y="649.441406" width="287.529785" height="329.119629" frameX="-12.396973" frameY="0" frameWidth="324.720703" frameHeight="329.119629" />
+	<SubTexture name="upcccarol0000" x="287.529785" y="649.441406" width="276.33252" height="364.710938" pivotX="-2.85" pivotY="0" frameX="-4.798828" frameY="0" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0001" x="287.529785" y="649.441406" width="276.33252" height="364.710938" frameX="-4.798828" frameY="0" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0002" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0003" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0004" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0005" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0006" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0007" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0008" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0009" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0010" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0011" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0012" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+	<SubTexture name="upcccarol0013" x="0" y="1014.152344" width="286.330078" height="355.513184" frameX="0" frameY="-9.197754" frameWidth="286.330078" frameHeight="364.710938" />
+</TextureAtlas>

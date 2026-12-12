@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character y="204.94" x="176.71" scale="2.500423" sprite="sirope/isaac1" flipX="true" camx="-647" camy="-171" isPlayer="true" icon="isaacicon1" color="#41A0FF" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="-17.6" y="31.99" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="23.6" y="5.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-37.6" y="2" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="23.6" y="-27.59" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="MISSdown" x="42.8" y="-15.6" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="MISSup" x="-12.4" y="41.99" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="MISSright" x="-42" y="-8" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="MISSleft" x="68" y="-2" fps="24" loop="false"/>
+</character>

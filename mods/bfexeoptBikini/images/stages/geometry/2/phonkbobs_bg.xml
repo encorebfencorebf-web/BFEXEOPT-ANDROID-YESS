@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="phonkbobs bg.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="dance0000" x="0" y="0" width="459" height="67" frameX="-11" frameY="-10" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0001" x="459" y="0" width="460" height="63" frameX="-11" frameY="-14" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0002" x="0" y="134" width="462" height="56" frameX="-9" frameY="-21" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0003" x="459" y="63" width="460" height="63" frameX="-9" frameY="-14" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0004" x="0" y="67" width="459" height="67" frameX="-10" frameY="-10" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0005" x="459" y="63" width="460" height="63" frameX="-9" frameY="-14" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0006" x="0" y="134" width="462" height="56" frameX="-9" frameY="-21" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0007" x="459" y="0" width="460" height="63" frameX="-11" frameY="-14" frameWidth="480" frameHeight="96"/>
+	<SubTexture name="dance0008" x="0" y="0" width="459" height="67" frameX="-11" frameY="-10" frameWidth="480" frameHeight="96"/>
+</TextureAtlas>

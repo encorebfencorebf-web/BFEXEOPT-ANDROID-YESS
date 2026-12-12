@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="barnacles.png">
+	
+	
+	<SubTexture name="matao instancia 10000" x="2" y="2" width="218" height="232" frameX="0" frameY="-16.7959" frameWidth="217.9468" frameHeight="249.5391" />
+	<SubTexture name="matao instancia 10001" x="221" y="2" width="218" height="241" frameX="0" frameY="-7.998" frameWidth="217.9468" frameHeight="249.5391" />
+	<SubTexture name="matao instancia 10002" x="441" y="2" width="218" height="249" />
+	<SubTexture name="matao instancia 10003" x="2" y="253" width="218" height="239" frameX="0" frameY="-10.3975" frameWidth="217.9468" frameHeight="249.5391" />
+	<SubTexture name="matao instancia 10004" x="221" y="253" width="218" height="228" frameX="0" frameY="-20.7949" frameWidth="217.9468" frameHeight="249.5391" />
+	<SubTexture name="matao instancia 10005" x="441" y="253" width="218" height="222" frameX="0" frameY="-27.1934" frameWidth="217.9468" frameHeight="249.5391" />
+	<SubTexture name="matao instancia 10006" x="2" y="493" width="218" height="226" frameX="0" frameY="-24.394" frameWidth="217.9468" frameHeight="249.5391" />
+	<SubTexture name="matao instancia 10007" x="221" y="493" width="218" height="235" frameX="0" frameY="-14.7964" frameWidth="217.9468" frameHeight="249.5391" />
+</TextureAtlas>

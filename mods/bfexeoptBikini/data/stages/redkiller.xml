@@ -1,0 +1,23 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/redkiller/" name="redkiller" zoom="0.7">
+	<sprite x="900" type="none" sprite="fondo" name="fondo" y="420" scale="3.749438"/>
+	<sprite x="900" type="none" sprite="red_KILLER" name="red_KILLER" y="420" alpha="0" scale="3.749438"/>
+	<sprite scale="2.499831" type="none" sprite="guest" name="guest" y="304" x="1175.95" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile1" y="703.62" x="4406.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile2" y="703.62" x="3906.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile3" y="703.62" x="3406.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile4" y="703.62" x="2906.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile5" y="703.62" x="2406.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile6" y="703.62" x="1906.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile7" y="703.62" x="1406.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile8" y="703.62" x="906.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile9" y="703.62" x="406.38" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile10" y="703.62" x="-93.62" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile11" y="703.62" x="-593.62" alpha="0"/>
+	<sprite scale="6.25003" type="loop" sprite="baile1" name="baile12" y="703.62" x="-1093.62" alpha="0"/>
+	<girlfriend x="400" y="196" alpha="0"/>
+	<boyfriend x="1580" y="404"/>
+	<sprite type="none" sprite="laser" name="laser" x="-382.18" y="513.72" alpha="0" scale="11.247646"/>
+	<dad x="-390" y="380"/>
+
+</stage>

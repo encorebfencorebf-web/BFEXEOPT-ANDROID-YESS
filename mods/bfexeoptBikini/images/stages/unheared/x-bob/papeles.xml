@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="papeles.png">
+	
+	
+	<SubTexture name="papeles instancia 10000" x="2" y="2" width="1000" height="270" />
+	<SubTexture name="papeles instancia 10001" x="2" y="2" width="1000" height="270" />
+	<SubTexture name="papeles instancia 10002" x="2" y="2" width="1000" height="270" />
+	<SubTexture name="papeles instancia 10003" x="2" y="2" width="1000" height="270" />
+	<SubTexture name="papeles instancia 10004" x="2" y="2" width="1000" height="270" />
+	<SubTexture name="papeles instancia 10005" x="2" y="274" width="998" height="266" frameX="-1.5996" frameY="-2.3994" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10006" x="2" y="274" width="998" height="266" frameX="-1.5996" frameY="-2.3994" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10007" x="2" y="274" width="998" height="266" frameX="-1.5996" frameY="-2.3994" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10008" x="2" y="274" width="998" height="266" frameX="-1.5996" frameY="-2.3994" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10009" x="2" y="274" width="998" height="266" frameX="-1.5996" frameY="-2.3994" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10010" x="2" y="541" width="998" height="267" frameX="-1.5996" frameY="-3.5991" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10011" x="2" y="541" width="998" height="267" frameX="-1.5996" frameY="-3.5991" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10012" x="2" y="541" width="998" height="267" frameX="-1.5996" frameY="-3.5991" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10013" x="2" y="541" width="998" height="267" frameX="-1.5996" frameY="-3.5991" frameWidth="1000.5557" frameHeight="270.334" />
+	<SubTexture name="papeles instancia 10014" x="2" y="541" width="998" height="267" frameX="-1.5996" frameY="-3.5991" frameWidth="1000.5557" frameHeight="270.334" />
+</TextureAtlas>

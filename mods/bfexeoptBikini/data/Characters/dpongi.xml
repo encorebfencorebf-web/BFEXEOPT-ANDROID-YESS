@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500248" x="-110.18" y="-218.31" sprite="trytrong/dpongi" icon="icon-panti" color="#FF5100" holdTime="6.1">
+	<anim name="idle" anim="dpongi_idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="dpongi_up" x="109.57" y="11.6" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="dpongi_left" x="36.39" y="8.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="dpongi_right" x="-14.48" y="-10.08" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="dpongi_down" x="47.65" y="-8.4" fps="24" loop="false"/>
+	<anim name="transform" anim="dpongi_transform" x="455.48" y="408.03" fps="24" loop="false"/>
+</character>

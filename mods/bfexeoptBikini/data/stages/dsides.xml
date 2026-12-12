@@ -1,0 +1,16 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/dsides/">
+	<combo/>
+	<sprite y="600" x="717.5" scale="2.499739" sprite="suelo" name="suelo"/>
+	<sprite y="600" x="717.5" scale="2.499739" sprite="cortinas_detras" name="fondoCortinas"/>
+	<sprite y="600" scale="2.499739" x="767.5" scrollx="1.1" sprite="cortinas_frente" name="frenteCortinas"/>
+	<sprite y="600" x="717.5" scale="2.499739" sprite="foco" name="foco"/>
+
+	<sprite scale="2.498156" x="717.5" y="1450.5" sprite="personajes" name="personajes"/>
+	<gf alpha="0" x="913" y="907"/>
+	<char scale="0.75" x="861" name="tragaperras_move" y="826"/>
+	<char scale="0.75" x="868" name="tragaperras" y="816"/>
+	<dad scale="0.75" x="571" y="780"/>
+	<bf scale="0.75" x="1264" y="761"/>
+	<sprite y="600" x="717.5" scale="2.499739" alpha="0.5" sprite="Luz" name="luz"/>
+</stage>

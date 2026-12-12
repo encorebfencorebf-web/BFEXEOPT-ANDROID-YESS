@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="corrupt_phanes_upset.png">
+	
+	
+	<SubTexture name="ALTupsetphanes_down0000" x="1.599609" y="1.599609" width="203.550293" height="260.736328" frameX="0" frameY="-1.999512" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0001" x="1.599609" y="1.599609" width="203.550293" height="260.736328" frameX="0" frameY="-1.999512" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0002" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0003" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0004" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0005" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0006" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0007" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0008" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0009" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0010" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0011" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0012" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0013" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0014" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0015" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_down0016" x="221.145996" y="1.599609" width="194.352539" height="261.936035" frameX="-2.799316" frameY="0" frameWidth="203.550293" frameHeight="262.73584" />
+	<SubTexture name="ALTupsetphanes_left0000" x="431.494629" y="1.599609" width="220.346191" height="250.73877" frameX="0" frameY="0" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0001" x="431.494629" y="1.599609" width="220.346191" height="250.73877" frameX="0" frameY="0" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0002" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0003" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0004" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0005" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0006" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0007" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0008" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0009" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0010" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0011" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0012" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0013" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0014" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0015" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_left0016" x="667.836914" y="1.599609" width="221.145996" height="251.538574" frameX="-3.199219" frameY="-0.399902" frameWidth="224.345215" frameHeight="251.938477" />
+	<SubTexture name="ALTupsetphanes_right0000" x="904.979004" y="1.599609" width="174.757324" height="274.73291" frameX="-5.598633" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0001" x="904.979004" y="1.599609" width="174.757324" height="274.73291" frameX="-5.598633" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0002" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0003" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0004" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0005" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0006" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0007" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0008" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0009" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0010" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0011" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0012" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0013" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0014" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0015" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0016" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_right0017" x="1095.732422" y="1.599609" width="172.757812" height="274.73291" frameX="0" frameY="0" frameWidth="180.355957" frameHeight="274.73291" />
+	<SubTexture name="ALTupsetphanes_up0000" x="1284.486328" y="1.599609" width="139.565918" height="279.931641" frameX="-4.398926" frameY="0" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0001" x="1284.486328" y="1.599609" width="139.565918" height="279.931641" frameX="-4.398926" frameY="0" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0002" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0003" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0004" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0005" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0006" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0007" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0008" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0009" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0010" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0011" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0012" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0013" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0014" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0015" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0016" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0017" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0018" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="ALTupsetphanes_up0019" x="1440.04834" y="1.599609" width="143.564941" height="276.33252" frameX="0" frameY="-5.19873" frameWidth="143.964844" frameHeight="281.53125" />
+	<SubTexture name="upsetphanes_down0000" x="1.599609" y="297.527344" width="171.158203" height="206.349609" frameX="-15.996094" frameY="0" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0001" x="1.599609" y="297.527344" width="171.158203" height="206.349609" frameX="-15.996094" frameY="0" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0002" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0003" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0004" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0005" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0006" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0007" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0008" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0009" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0010" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0011" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0012" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0013" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0014" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0015" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_down0016" x="188.753906" y="297.527344" width="210.748535" height="193.552734" frameX="0" frameY="-13.196777" frameWidth="210.748535" frameHeight="206.749512" />
+	<SubTexture name="upsetphanes_idle0000" x="415.498535" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0001" x="415.498535" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0002" x="415.498535" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0003" x="415.498535" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0004" x="415.498535" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0005" x="415.498535" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0006" x="415.498535" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0007" x="582.657715" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0008" x="582.657715" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0009" x="582.657715" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0010" x="582.657715" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0011" x="582.657715" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0012" x="582.657715" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_idle0013" x="582.657715" y="297.527344" width="151.163086" height="257.937012" />
+	<SubTexture name="upsetphanes_left0000" x="749.816895" y="297.527344" width="260.736328" height="194.752441" frameX="0" frameY="-5.998535" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0001" x="749.816895" y="297.527344" width="260.736328" height="194.752441" frameX="0" frameY="-5.998535" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0002" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0003" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0004" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0005" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0006" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0007" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0008" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0009" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0010" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0011" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0012" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0013" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0014" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0015" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_left0016" x="1026.549316" y="297.527344" width="255.9375" height="201.150879" frameX="-6.398438" frameY="0" frameWidth="262.335938" frameHeight="201.150879" />
+	<SubTexture name="upsetphanes_right0000" x="1298.48291" y="297.527344" width="211.54834" height="241.141113" frameX="-1.599609" frameY="-1.599609" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0001" x="1298.48291" y="297.527344" width="211.54834" height="241.141113" frameX="-1.599609" frameY="-1.599609" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0002" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0003" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0004" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0005" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0006" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0007" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0008" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0009" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0010" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0011" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0012" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0013" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0014" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0015" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0016" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_right0017" x="1.599609" y="571.460449" width="207.149414" height="241.541016" frameX="0" frameY="0" frameWidth="213.147949" frameHeight="242.740723" />
+	<SubTexture name="upsetphanes_up0000" x="224.745117" y="571.460449" width="144.764648" height="276.732422" frameX="-2.799316" frameY="0" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0001" x="224.745117" y="571.460449" width="144.764648" height="276.732422" frameX="-2.799316" frameY="0" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0002" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0003" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0004" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0005" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0006" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0007" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0008" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0009" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0010" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0011" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0012" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0013" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0014" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0015" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0016" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0017" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0018" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+	<SubTexture name="upsetphanes_up0019" x="385.505859" y="571.460449" width="152.762695" height="262.335938" frameX="0" frameY="-14.396484" frameWidth="152.762695" frameHeight="276.732422" />
+</TextureAtlas>

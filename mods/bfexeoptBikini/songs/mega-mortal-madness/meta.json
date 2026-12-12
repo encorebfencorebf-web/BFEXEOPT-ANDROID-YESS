@@ -1,0 +1,16 @@
+{
+	"customValues": {},
+	"color": "#FFFFFF",
+	"customGameOver": "credits",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"hard"
+	],
+	"icon": "nothing",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "MEGA MORTAL MADNESS",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 126
+}

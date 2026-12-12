@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.499993" x="646.64" y="1257.85" camx="620" icon="icon-madnesspacma" camy="-200" flipX="true" isPlayer="true" color="#AC8F10" holdTime="6.1" sprite="rumbeling/fase2/pakmapapapap">
+	<anim x="0" loop="false" anim="idle" y="0" fps="24" name="idle"/>
+
+	<anim x="-2.4" loop="false" anim="up" y="5.6" fps="24" name="singUP"/>
+
+	<anim x="48.39" loop="false" anim="left" y="18.4" fps="24" name="singLEFT"/>
+
+	<anim x="-94.06" loop="false" anim="right" y="-18.08" fps="24" name="singRIGHT"/>
+
+	<anim x="-74.73" loop="false" anim="down" y="-37.61" fps="24" name="singDOWN"/>
+
+	<anim x="55.19" loop="false" anim="dodge" y="16.4" fps="24" name="dodge"/>
+</character>

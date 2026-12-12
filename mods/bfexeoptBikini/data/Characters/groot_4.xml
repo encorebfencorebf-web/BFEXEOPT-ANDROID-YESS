@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="geometry/grootbobF" antialiasing="false" camx="350" camy="-80" icon="icon-tung" color="#F07070" holdTime="6.1">
+	<anim name="idle" anim="idle" x="-1" loop="true"/>
+	<anim name="singUP" anim="up" x="8"/>
+	<anim name="singLEFT" anim="left"/>
+	<anim name="singRIGHT" anim="right" x="7"/>
+	<anim name="singDOWN" anim="down" x="43"/>
+</character>

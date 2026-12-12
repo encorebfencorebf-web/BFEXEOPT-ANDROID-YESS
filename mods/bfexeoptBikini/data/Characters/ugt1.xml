@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="who/ugt1" flipX="true" camx="480" camy="-40" isPlayer="true" icon="icon-carol" color="#FF00FC">
+	<anim name="idle" anim="idle"/>
+	<anim name="singDOWN" anim="down" x="3" y="-129"/>
+	<anim name="singRIGHT" anim="right" x="-48" y="1"/>
+	<anim name="singLEFT" anim="left" x="264" y="1"/>
+	<anim name="singUP" anim="up" x="-8" y="105"/>
+</character>

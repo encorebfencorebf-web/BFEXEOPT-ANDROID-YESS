@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="800" y="700" sprite="odisea/cobalea" flipX="true" camx="90" camy="70" isPlayer="true" icon="icon-cobalea" color="#FFDA55" holdTime="6.1">
+	<anim name="idle" anim="idle"/>
+	<anim name="singUP" anim="up"/>
+	<anim name="singLEFT" anim="left"/>
+	<anim name="singRIGHT" anim="right"/>
+	<anim name="singDOWN" anim="down"/>
+	<anim name="singUPmiss" anim="umiss"/>
+	<anim name="singLEFTmiss" anim="lmiss"/>
+	<anim name="singRIGHTmiss" anim="rmiss"/>
+	<anim name="singDOWNmiss" anim="dmiss"/>
+</character>

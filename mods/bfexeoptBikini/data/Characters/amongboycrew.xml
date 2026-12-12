@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="missclick/amongboycrew" flipX="true" camx="-140" camy="-60" centercam="true" isPlayer="true" icon="amongboy1-icon" color="#34e6f6" holdTime="6.1">
+	<anim name="idle" anim="idle" x="1" y="5" fps="7"/>
+	<anim name="singUP" anim="up" y="-4"/>
+	<anim name="singLEFT" anim="left" x="-11" y="22"/>
+	<anim name="singRIGHT" anim="right" x="25" y="16"/>
+	<anim name="singDOWN" anim="down" x="-8" y="9"/>
+	<anim name="singDOWNmiss" anim="miss_down" x="-7" y="8"/>
+	<anim name="singUPmiss" anim="miss_up" y="-3"/>
+	<anim name="singLEFTmiss" anim="miss_left" x="-10" y="23"/>
+	<anim name="singRIGHTmiss" anim="miss_right" x="25" y="17"/>
+</character>

@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.5" x="-423.3" y="-608.4" icon="icon-daimago" camx="540" camy="740" color="#AC8F10" isPlayer="true" flipX="true" holdTime="6.1" sprite="rumbeling/fase4/daimago">
+	<anim loop="true" x="0" fps="24" y="0" anim="idle" name="idle"/>
+
+	<anim loop="false" x="-11.6" fps="24" y="18" anim="up" name="singUP"/>
+
+	<anim loop="false" x="-4.8" fps="24" y="-15.6" anim="left" name="singLEFT"/>
+
+	<anim loop="false" x="-36.48" fps="24" y="0.32" anim="right" name="singRIGHT"/>
+
+	<anim loop="false" x="1.26" fps="24" y="0.4" anim="down" name="singDOWN"/>
+
+	<anim loop="false" x="-882" fps="24" y="-934" anim="lanzar" name="lanzar"/>
+</character>
