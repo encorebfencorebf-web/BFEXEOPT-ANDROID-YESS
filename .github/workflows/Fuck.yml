@@ -107,11 +107,85 @@ jobs:
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" > /dev/null 2>&1 || true
           ls "$ANDROID_HOME/platforms" || true
 
+      - name: Ekstrak isi game.pck jadi file biasa (untuk dimasukkan ke APK)
+        run: |
+          GODOT_TAG=$(python3 -c '
+          import struct
+          d = open("godot/game.pck", "rb").read(20)
+          fmt, major, minor, patch = struct.unpack("<IIII", d[4:20])
+          print(str(major) + "." + str(minor) + (("." + str(patch)) if patch else "") + "-stable")
+          ')
+          echo "Godot $GODOT_TAG"
+          curl -fL -o g.zip "https://github.com/godotengine/godot/releases/download/${GODOT_TAG}/Godot_v${GODOT_TAG}_linux.x86_64.zip"
+          unzip -q -o g.zip
+          chmod +x "Godot_v${GODOT_TAG}_linux.x86_64"
+          cat > extract_pck.gd <<'GD'
+          extends SceneTree
+
+          var out_dir := ""
+          var count := 0
+
+          func _init():
+          	out_dir = OS.get_environment("OUT_DIR")
+          	_walk("res://")
+          	_walk("res://.godot")
+          	for p in ["res://project.binary", "res://.godot/global_script_class_cache.cfg", "res://.godot/uid_cache.bin", "res://.godot/extension_list.cfg"]:
+          		if FileAccess.file_exists(p):
+          			_copy(p)
+          	print("EKSTRAK_SELESAI file=", count)
+          	quit()
+
+          func _walk(path: String):
+          	var d := DirAccess.open(path)
+          	if d == null:
+          		return
+          	d.include_hidden = true
+          	d.list_dir_begin()
+          	var n := d.get_next()
+          	while n != "":
+          		if n != "." and n != "..":
+          			var full := path.path_join(n)
+          			if d.current_is_dir():
+          				_walk(full)
+          			else:
+          				_copy(full)
+          		n = d.get_next()
+          	d.list_dir_end()
+
+          var done := {}
+          func _copy(p: String):
+          	if done.has(p):
+          		return
+          	done[p] = true
+          	var f := FileAccess.open(p, FileAccess.READ)
+          	if f == null:
+          		print("GAGAL_BUKA ", p)
+          		return
+          	var data := f.get_buffer(f.get_length())
+          	f.close()
+          	var dest := out_dir.path_join(p.trim_prefix("res://"))
+          	DirAccess.make_dir_recursive_absolute(dest.get_base_dir())
+          	var w := FileAccess.open(dest, FileAccess.WRITE)
+          	if w == null:
+          		print("GAGAL_TULIS ", dest)
+          		return
+          	w.store_buffer(data)
+          	w.close()
+          	count += 1
+          GD
+          rm -rf _godot_assets; mkdir -p _godot_assets
+          OUT_DIR="$PWD/_godot_assets" "./Godot_v${GODOT_TAG}_linux.x86_64" --headless --main-pack godot/game.pck --script "$PWD/extract_pck.gd" 2>&1 | tail -n 40
+          echo "--- hasil ekstrak ---"
+          find _godot_assets -type f | wc -l
+          du -sh _godot_assets
+          test -f _godot_assets/project.binary || { echo "::error::project.binary tidak ikut terekstrak. Isi pck tidak terbaca dengan benar."; find _godot_assets | head -n 30; exit 1; }
+          echo "OK: project.binary ada"
+
       - name: Buat proyek Android mini
         run: |
           T="$PWD/_javatest"
           mkdir -p "$T/app/src/main" "$T/app/assets"
-          cp godot/game.pck "$T/app/assets/game.pck"
+          cp -a _godot_assets/. "$T/app/assets/"
 
           # Stub khusus tes: di build asli, kelas ini disediakan Lime (modul extension-api).
           mkdir -p "$T/app/stubs/org/haxe/extension"
@@ -286,6 +360,11 @@ jobs:
                   targetCompatibility JavaVersion.VERSION_17
               }
 
+              androidResources {
+                  // Tanpa ini folder tersembunyi seperti .godot/ ikut dibuang saat paket APK.
+                  ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:<dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~'
+              }
+
               sourceSets {
                   main {
                       java.srcDirs = [file("$rootDir/../java"), 'stubs']
@@ -352,9 +431,10 @@ jobs:
           ls -lh "$APK"
           unzip -Z1 "$APK" > apk_files.txt
 
-          # 1. game.pck
-          grep -q "assets/game.pck" apk_files.txt || { echo "::error::game.pck tidak ada di APK"; exit 1; }
-          echo "OK: game.pck ada"
+          # 1. file project Godot di assets
+          grep -qx "assets/project.binary" apk_files.txt || { echo "::error::assets/project.binary tidak ada di APK"; exit 1; }
+          grep -q "^assets/.godot/" apk_files.txt || echo "::warning::folder assets/.godot tidak ada di APK (resource impor hilang?)"
+          echo "OK: project Godot ada di assets"
 
           # 2. MiniGameActivity di dex
           FOUND=0
