@@ -13,7 +13,7 @@ function postCreate() {
 	GodotMiniGame.log("script Abuela postCreate");
 	try {
 		GodotMiniGame.log("panjang lagu: " + Std.int(inst.length / 1000) + " detik");
-	} catch (e) {
+	} catch (e:Dynamic) {
 		GodotMiniGame.log("panjang lagu tidak terbaca");
 	}
 }
@@ -22,7 +22,8 @@ function postUpdate(elapsed) {
 	// catat posisi lagu tiap 10 detik; setelah detik ke-55 tiap 1 detik, supaya terlihat
 	// kapan terakhir game masih hidup tepat sebelum keluar
 	var pos = Std.int(Conductor.songPosition / 1000);
-	var sec = pos >= 55 ? pos : Std.int(pos / 10) * 10;
+	var sec = Std.int(pos / 10) * 10;
+	if (pos >= 55) sec = pos;
 	if (sec != lastLogSec) {
 		lastLogSec = sec;
 		GodotMiniGame.log("lagu berjalan: " + pos + " detik");
