@@ -1,0 +1,14 @@
+{
+    "params": [
+        {
+            "name": "Stuff 1",
+            "type": "String",
+            "defaultValue": ""
+        },
+        {
+            "name": "Stuff 2",
+            "type": "String",
+            "defaultValue": ""
+        }
+    ]
+}

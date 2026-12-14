@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" sprite="dbtsphase2" icon="icon-doesbarnaclethingssponge" color="#A3493F" holdTime="6.1" camx="250" camy="-100" x="-1378.07" y="715.33">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="2" y="135.97" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="109.97" y="-35.59" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-45.59" y="-16" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="0" y="-70.38" fps="24" loop="false"/>
+</character>

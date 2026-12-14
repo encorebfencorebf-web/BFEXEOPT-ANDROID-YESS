@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="197.13" x="152.72" scale="2.500611" sprite="corrupt_phanes_1" icon="icon-spongephanes-evil" color="#AA2899" holdTime="6.1" camy="-100" camx="100">
+	<anim name="idle" anim="phanes_idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="phanes_up" x="-6" y="22.39" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="phanes_left" x="46.79" y="-0.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="phanes_right" x="-38.47" y="16.72" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="phanes_down" x="20.46" y="-10.4" fps="24" loop="false"/>
+</character>

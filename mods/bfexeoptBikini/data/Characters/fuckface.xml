@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.499682" x="385.47" y="453.3" sprite="buv/fuckface" camx="-320" camy="-140" isPlayer="true" icon="icon-fuckface" gameOverChar="fuckfaceGameOver">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="0.8" y="11.6" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="right" x="12" y="-2.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="left" x="-10" y="-1.2" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="12" y="-26.8" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="u alt" x="4" y="66" fps="24" loop="false"/>
+	<anim name="singLEFT-alt" anim="r alt" x="118.03" y="32" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="l alt" x="-42.01" y="4" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="d alt" x="56.01" y="-28" fps="24" loop="false"/>
+	<anim name="transform" anim="transform" x="37.21" y="30.4" fps="24" loop="false"/>
+	<anim name="shout" anim="shout" x="0" y="0" fps="24" loop="false"/>
+	<anim name="wave" anim="wave" x="27.61" y="4" fps="24" loop="true"/>
+</character>

@@ -1,0 +1,17 @@
+<!DOCTYPE codename-engine-character>
+<character y="99.9" x="123.86" sprite="pojapija/poja" scale="2.999287" antialiasing="false" camx="-177" camy="54" icon="icon-poja" color="#FFFF99" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="-22.01" y="45.2" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="34.02" y="11.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-64.03" y="-12" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="20.01" y="4.8" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="funnydown" x="16.81" y="32" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="funnyup" x="29.61" y="74" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="funnyright" x="44.02" y="38" fps="24" loop="false"/>
+	<anim name="singLEFT-alt" anim="funnyleft" x="72.03" y="19.6" fps="24" loop="false"/>
+	<anim name="idle-alt" anim="funnyidle" x="46.82" y="53.6" fps="24" loop="true"/>
+	<anim name="laugh" anim="laugh" x="27.21" y="34" fps="24" loop="false"/>
+	<anim name="gulp" anim="gulp" x="0" y="52" fps="24" loop="false"/>
+	<anim name="snake" anim="snake" x="-4" y="2" fps="24" loop="true"/>
+	<anim name="cat" anim="cat" x="16.01" y="-14" fps="24" loop="true"/>
+</character>

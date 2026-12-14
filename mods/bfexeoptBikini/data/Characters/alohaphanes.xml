@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="198.7" y="376.95" camx="-60" icon="icon-miniphanes" scale="1.50045" camy="-24" flipX="true" isPlayer="true" sprite="aloha/miniphanes">
+	<anim x="0" loop="false" anim="idle" y="0" fps="24" name="idle"/>
+
+	<anim x="-30" loop="false" anim="up" y="55.97" fps="24" name="singUP"/>
+
+	<anim x="8.4" loop="false" anim="left" y="7.6" fps="24" name="singLEFT"/>
+
+	<anim x="-38.4" loop="false" anim="right" y="2" fps="24" name="singRIGHT"/>
+
+	<anim x="-40" loop="false" anim="down" y="6" fps="24" name="singDOWN"/>
+</character>

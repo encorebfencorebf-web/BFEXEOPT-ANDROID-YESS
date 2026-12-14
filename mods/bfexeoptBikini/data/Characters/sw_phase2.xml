@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500132" x="-425.2" camx="90" y="244.32" icon="icon-pp-sw" camy="-230" color="#E27329" flipX="true" isPlayer="true" holdTime="6.1" sprite="pool_parti/spongewarrior_phase2" holdNoteAnim="true">
+	<anim loop="true" x="0" fps="24" y="0" anim="bf_idle" name="idle"/>
+
+	<anim loop="false" x="0" fps="24" y="44" anim="bf_up" name="singUP"/>
+
+	<anim loop="false" x="14.4" fps="24" y="8.4" anim="bf_left" name="singLEFT"/>
+
+	<anim loop="false" x="-39.2" fps="24" y="10.4" anim="bf_right" name="singRIGHT"/>
+
+	<anim loop="false" x="8" fps="24" y="-14.4" anim="bf_down" name="singDOWN"/>
+
+</character>

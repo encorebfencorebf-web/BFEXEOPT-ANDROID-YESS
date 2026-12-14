@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character y="197.13" x="152.72" scale="2.500611" sprite="corrupt_phanes_upset" camx="100" camy="-100" icon="icon-spongephanes-evil" color="#AA2899" holdTime="6.1">
+	<anim name="idle" anim="upsetphanes_idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="upsetphanes_up" x="4" y="20" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="upsetphanes_left" x="66.78" y="-49.19" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="upsetphanes_right" x="-60.47" y="-16.88" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="upsetphanes_down" x="16.46" y="-57.19" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="ALTupsetphanes_up" x="-6" y="22.39" fps="24" loop="false"/>
+	<anim name="singLEFT-alt" anim="ALTupsetphanes_left" x="46.79" y="-0.4" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="ALTupsetphanes_right" x="-38.47" y="16.72" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="ALTupsetphanes_down" x="20.46" y="-10.4" fps="24" loop="false"/>
+</character>

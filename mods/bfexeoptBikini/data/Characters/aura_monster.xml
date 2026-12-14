@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="249.91" x="261.85" scale="2.499739" sprite="sirope/aura_monster" flipX="true" camx="-1800" camy="-700" isPlayer="true" icon="isaacicon1" color="#41A0FF" holdTime="6.1">
+	<anim name="idle" anim="auraidle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="auraup" x="4.4" y="42" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="auraleft" x="54.42" y="-7.6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="auraright" x="-33.61" y="-16" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="auradown" x="27.61" y="-37.6" fps="24" loop="false"/>
+</character>

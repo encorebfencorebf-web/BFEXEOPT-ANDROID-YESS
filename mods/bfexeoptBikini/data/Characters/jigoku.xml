@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="509.91" x="509.96" scale="2.499545" sprite="fornite/jigoku" camx="10" camy="-600" icon="icon-spider" color="#49405A" holdTime="6.1" holdNoteAnim="true">
+	<anim name="idle" anim="idle" x="51.21" y="329.68" loop="true"/>
+	<anim name="singUP" anim="up" x="50.49" y="328.93" fps="40"/>
+	<anim name="singLEFT" anim="left" x="50.01" y="325.28" fps="40"/>
+	<anim name="singRIGHT" anim="right" x="51.13" y="328.4" fps="44"/>
+	<anim name="singDOWN" anim="down" x="53.67" y="339.69"/>
+</character>

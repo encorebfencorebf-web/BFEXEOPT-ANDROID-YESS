@@ -1,0 +1,10 @@
+<controls>
+    <category name="SIX KEY">
+        <control name="6k0" saveName="control_6k0" menuName="LEFT" keyP1="S" keyP2="LEFT" menuIcon="game/notes/rempalago" menuAnim="purple0"/>
+        <control name="6k1" saveName="control_6k1" menuName="DOWN" keyP1="D" keyP2="DOWN" menuIcon="game/notes/rempalago" menuAnim="blue0"/>
+        <control name="6k4" saveName="control_6k4" menuName="RIGHTER" keyP1="F" keyP2="" menuIcon="game/notes/rempalago" menuAnim="yellow0"/>
+        <control name="6k5" saveName="control_6k5" menuName="LEFTER" keyP1="J" keyP2="" menuIcon="game/notes/rempalago" menuAnim="pink0"/>
+        <control name="6k2" saveName="control_6k2" menuName="UP" keyP1="K" keyP2="UP" menuIcon="game/notes/rempalago" menuAnim="green0"/>
+        <control name="6k3" saveName="control_6k3" menuName="RIGHT" keyP1="L" keyP2="RIGHT" menuIcon="game/notes/rempalago" menuAnim="red0"/>
+    </category>
+</controls>

@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character y="229.19" x="200.09" scale="2.499847" sprite="perlitadisfraz" icon="icon-perlita" color="#FF0000" imagePath="perlita.png">
+	<anim name="idle" anim="Perlita_idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="transform" anim="Perlita_phrase" x="208.01" y="21.2" fps="24" loop="false"/>
+</character>

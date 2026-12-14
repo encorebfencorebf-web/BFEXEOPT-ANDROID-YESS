@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character x="990" y="190" camx="90" icon="icon-spongewarrior" camy="0" color="#AC8F10" flipX="true" isPlayer="true" holdTime="6.1" sprite="tot/tot_warrior_2">
+	<anim loop="true" x="0" fps="24" y="0" anim="idle" name="idle"/>
+
+	<anim loop="false" x="0" fps="24" y="0" anim="up" name="singUP"/>
+
+	<anim loop="false" x="0" fps="24" y="0" anim="left" name="singLEFT"/>
+
+	<anim loop="false" x="0" fps="24" y="0" anim="right" name="singRIGHT"/>
+
+	<anim loop="false" x="0" fps="24" y="0" anim="down" name="singDOWN"/>
+
+	<anim loop="false" x="0" fps="24" y="0" anim="hey" name="hey"/>
+</character>

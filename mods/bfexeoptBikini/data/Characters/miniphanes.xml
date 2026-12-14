@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="203.43" scale="2.500611" sprite="mini_phanes" flipX="true" isPlayer="true" icon="miniphanes" color="#F8FCFF" holdTime="6.1" y="-117.27" camy="400">
+	<anim name="idle" anim="phanes_idle0" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="phanes_up" x="-21.99" y="4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="phanes_right" x="8" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="phanes_left" x="6" y="-20" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="phanes_down" x="29.99" y="-47.99" fps="24" loop="false"/>
+</character>

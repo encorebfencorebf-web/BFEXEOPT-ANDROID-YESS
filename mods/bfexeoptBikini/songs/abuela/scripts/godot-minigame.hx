@@ -1,0 +1,35 @@
+// Saat lagu Abuela selesai: buka mini game Godot, lalu lanjutkan akhir lagu setelah kembali.
+import funkin.backend.utils.GodotMiniGame;
+
+// 0 = belum, 1 = Godot dipanggil, 2 = Godot berjalan (Codename kehilangan fokus), 3 = selesai
+var godotState = 0;
+
+function onSongEnd(event) {
+	// Sudah kembali dari Godot: biarkan lagu berakhir normal.
+	if (godotState == 3) return;
+
+	// Tahan akhir lagu yang normal.
+	event.cancel();
+
+	// Hindari memanggil Godot dua kali.
+	if (godotState != 0) return;
+
+	godotState = 1;
+	if (!GodotMiniGame.launch()) {
+		// Bukan Android: lewati mini game dan akhiri lagu seperti biasa.
+		godotState = 3;
+		endSong();
+	}
+}
+
+function onFocusLost() {
+	if (godotState == 1) godotState = 2;
+}
+
+function onFocus() {
+	// Kembali dari Godot: lanjutkan akhir lagu.
+	if (godotState == 2) {
+		godotState = 3;
+		endSong();
+	}
+}

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="missclick/amongbobsus" camx="30" camy="-20" centercam="true" icon="amongbob-icon" color="#ce2c2c" holdTime="6.1">
+	<anim name="idle" anim="idle" fps="7"/>
+	<anim name="singUP" anim="up" x="-29" y="-8"/>
+	<anim name="singLEFT" anim="left" x="-32" y="-9"/>
+	<anim name="singRIGHT" anim="right" x="-31" y="-7"/>
+	<anim name="singDOWN" anim="down" x="-32" y="-8"/>
+</character>

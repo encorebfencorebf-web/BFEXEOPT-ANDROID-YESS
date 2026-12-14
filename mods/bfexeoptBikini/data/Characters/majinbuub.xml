@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="120.79" y="103.82" sprite="majinbuub" scale="2.500229" camx="0" camy="0" icon="icon-majinbuub" color="#7CFF01" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="-0.8" y="19.6" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="74.4" y="31.19" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-61.68" y="12.72" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="19.26" y="-15.6" fps="24" loop="false"/>
+</character>
