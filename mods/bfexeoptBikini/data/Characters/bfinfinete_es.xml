@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="126.02" x="162.63" scale="2.500611" sprite="bfspanish" flipX="true" isPlayer="true" icon="icon-bfinfinete" color="#41A0FF" holdTime="6.1">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="11.6" y="27.99" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="85.98" y="-8" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="-4.4" y="-10" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="30.39" y="-44.39" fps="24" loop="false"/>
-	<anim name="look" anim="look" x="14.4" y="-16" fps="24" loop="true"/>
-</character>

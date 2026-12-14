@@ -1,4 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="235.3" y="645.08" sprite="aloha/guaterdemontransform" scale="1.499638" camx="130" icon="icon-uwlhappy">
-	<anim name="transform" anim="transform" x="0" y="0" fps="24" loop="false"/>
-</character>

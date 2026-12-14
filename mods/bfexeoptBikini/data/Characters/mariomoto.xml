@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="1600" y="500" sprite="zone/mariomoto_end" flipX="true" camx="-100" camy="-30" isPlayer="true" icon="icon-mario-1" color="#980D00" gameOverChar="spongewarrior_death" holdTime="6.1" holdNoteAnim="true">
-	<anim name="idle" anim="mario_idle" loop="true"/>
-	<anim name="singUP" anim="mario_up" x="21" y="34"/>
-	<anim name="singLEFT" anim="mario_left" x="0.5" y="0.5"/>
-	<anim name="singRIGHT" anim="mario_right" x="1"/>
-	<anim name="singDOWN" anim="mario_down" x="11" y="8"/>
-</character>

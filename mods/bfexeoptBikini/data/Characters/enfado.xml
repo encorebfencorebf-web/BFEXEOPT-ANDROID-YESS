@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="179.73" x="134.12" scale="2.500611" sprite="enfado" icon="icon-fleetway" color="#FF6600" holdTime="6.1" camy = "-150">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
-	<anim name="singUP" anim="up" x="21.99" y="23.59" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="74.78" y="53.99" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="-77.66" y="-5.28" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="-28.73" y="-18.8" fps="24" loop="false"/>
-</character>

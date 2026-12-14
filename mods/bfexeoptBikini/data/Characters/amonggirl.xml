@@ -1,6 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="missclick/among_girl" flipX="true" camx="30" camy="-70" centercam="true" isPlayer="true" icon="icon-bobeltriste" color="#AC8F10" holdTime="6.1">
-	<anim name="danceLeft" anim="idle" y="5" fps="10"/>
-	<anim name="danceRight" anim="2idle" y="5" fps="10"/>
-	<anim name="die" anim="die" x="5" y="40" fps="5"/>
-</character>

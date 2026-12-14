@@ -1,6 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="194.4" scale="2.499556" x="230.85" camx="-271" isGF="true" icon="gf" sprite="unheared/GF_assets" camy="-53" color="#A5004D">
-	<anim loop="false" x="49.62" fps="24" y="52" anim="GF Dancing Beat" indices="0..14" name="danceLeft"/>
-
-	<anim loop="false" x="49.62" fps="24" y="52" anim="GF Dancing Beat" indices="15..29" name="danceRight"/>
-</character>

@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="1600" y="500" sprite="zone/starbot_night" flipX="true" camx="-600" camy="-300" isPlayer="true" icon="icon-starbot-2" color="#6774A4" gameOverChar="spongewarrior_death" holdTime="6.1" holdNoteAnim="true">
-	<anim name="idle" anim="starbot_idle" x="504" y="-1" loop="true"/>
-	<anim name="singUP" anim="starbot_up" x="500" y="-15"/>
-	<anim name="singLEFT" anim="starbot_left" x="499.5" y="4.5"/>
-	<anim name="singRIGHT" anim="starbot_right" x="510" y="-4"/>
-	<anim name="singDOWN" anim="starbot_down" x="537" y="14"/>
-</character>

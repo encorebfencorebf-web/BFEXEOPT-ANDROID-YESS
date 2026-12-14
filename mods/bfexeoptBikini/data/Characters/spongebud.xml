@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="114.92" x="138.32" scale="2.500611" sprite="newspongebud" icon="icon-buddy" color="#809B81" holdTime="6.1" camx="-140" camy="-280">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="-0.4" y="37.99" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="39.99" y="-8.8" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="-33.67" y="1.12" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="3.26" y="7.2" fps="24" loop="false"/>
-	<anim name="corre" anim="correcorrequetepillo" x="-12" y="-2" fps="24" loop="true"/>
-</character>

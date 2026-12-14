@@ -1,5 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="255.4" y="397.31" sprite="aloha/miniphaneslaugh" scale="1.500094" flipX="true" camx="-60" camy="-24" isPlayer="true" icon="icon-miniphanes">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="jaja" anim="jaja" x="49.6" y="56.39" fps="24" loop="false"/>
-</character>

@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="214.53" x="193.23" scale="2.500611" sprite="old_spongewarrior" flipX="true" isPlayer="true" icon="old-warrior" color="#3C525F" holdTime="6.1">
-	<anim name="idle" anim="bf_idle0" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="bf_up" x="85.18" y="287.93" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="bf_right" x="123.97" y="261.94" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="bf_left" x="209.95" y="241.94" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="bf_down" x="63.58" y="233.14" fps="24" loop="false"/>
-</character>

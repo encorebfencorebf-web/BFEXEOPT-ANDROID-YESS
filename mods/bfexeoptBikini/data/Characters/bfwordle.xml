@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="134.72" x="135.92" scale="2.500611" sprite="bfwordle" flipX="true" camx="-210" camy="-150" isPlayer="true" icon="icon-bfwordle" color="#BEFF5B" holdTime="6.1">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="31.99" y="33.19" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="47.59" y="-8" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="3.2" y="-6" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="32.39" y="-20.4" fps="24" loop="false"/>
-</character>

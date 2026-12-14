@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="2.4989" x="-105.1" y="142.09" sprite="lefa/lefa_phanes" camy="170" icon="icon-lefaphanes" color="#AA2899" holdTime="6.1">
-	<anim name="idle" anim="idle" loop="true"/>
-	<anim name="singUP" anim="up" x="29.62" y="80.01"/>
-	<anim name="singLEFT" anim="left" x="107.69" y="6.4"/>
-	<anim name="singRIGHT" anim="right" x="-25.22" y="17.92"/>
-	<anim name="singDOWN" anim="down" x="-15.95" y="-33.2"/>
-	<anim name="laugh" anim="laugh" x="20.02" y="8.4" loop="true"/>
-</character>

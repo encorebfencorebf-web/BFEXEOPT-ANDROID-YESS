@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<TextureAtlas imagePath="SEMMEN.png">
-<SubTexture name="up0000" x="1377" y="0" width="545" scale="1.5" height="485" frameX="0" frameY="0" frameWidth="545" frameHeight="485" />
-<SubTexture name="left0000" x="735" y="0" width="642" scale="1.5" height="566" frameX="0" frameY="0" frameWidth="642" frameHeight="566" />
-<SubTexture name="right0000" x="0" y="596" width="431" scale="1.5" height="559" frameX="0" frameY="0" frameWidth="431" frameHeight="559" />
-<SubTexture name="down0000" x="0" y="0" width="735" scale="1.5" height="596" frameX="0" frameY="0" frameWidth="735" frameHeight="596" />
-<SubTexture name="idle0000" x="431" y="596" width="642" scale="1.5" height="553" frameX="0" frameY="0" frameWidth="642" frameHeight="553" />
-</TextureAtlas>

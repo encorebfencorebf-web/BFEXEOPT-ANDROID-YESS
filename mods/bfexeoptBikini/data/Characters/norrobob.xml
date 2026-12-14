@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="redkiller/nemes" icon="icon-norrobob" color="#000000" holdTime="6.1">
-	<anim name="idle" anim="idle" loop="true"/>
-	<anim name="singUP" anim="up" x="0" y="0"/>
-	<anim name="singLEFT" anim="left" y="-0"/>
-	<anim name="singRIGHT" anim="right" y="0"/>
-	<anim name="singDOWN" anim="down" y="0"/>
-</character>

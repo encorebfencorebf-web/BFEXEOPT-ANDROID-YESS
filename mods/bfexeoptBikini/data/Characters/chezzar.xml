@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="1219.35" x="2164.44" scale="2.499974" sprite="bobosome" flipX="true" isPlayer="true" icon="icon-chezzar" color="#FFFFFF" holdTime="6.1">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="0" y="30.01" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="-33.99" y="0" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="26" y="8" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="0" y="-34.01" fps="24" loop="false"/>
-</character>

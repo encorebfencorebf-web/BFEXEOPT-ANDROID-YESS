@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="270.73" y="286.63" sprite="abuela_jorgi" scale="3.500855" icon="icon-ketchup" color="#F80000" holdTime="9.5">
-	<anim name="idle" anim="jorgi_idle" x="0" y="0" fps="24" loop="false"/>
-	<anim name="singUP" anim="jorgi_up" x="-11.2" y="44.39" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="jorgi_left" x="86.38" y="-22.39" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="jorgi_right" x="35.99" y="20.4" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="jorgi_down" x="9.6" y="-22.79" fps="24" loop="false"/>
-	<anim name="sienten" anim="se_sienten" x="13.2" y="114.77" fps="24" loop="false"/>
-</character>

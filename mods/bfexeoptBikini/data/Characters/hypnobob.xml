@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="187.23" x="224.99" scale="2.500229" sprite="hypnobob" icon="icon-hypnobob" color="#715E00" holdTime="6.1">
-	<anim name="idle" anim="hypnobob_idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="hypnobob_up" x="20" y="41.19" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="hypnobob_left" x="38.8" y="14" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="hypnobob_right" x="-18.88" y="13.92" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="hypnobob_down" x="0.86" y="0" fps="24" loop="false"/>
-	<anim name="what" anim="hypnobob_wait" x="511.23" y="47.19" fps="24" loop="false"/>
-</character>

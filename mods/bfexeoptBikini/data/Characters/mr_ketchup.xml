@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="201.29" x="233.69" sprite="mr_ketchup" scale="3.749771" icon="icon-ketchup" color="#F80000" holdTime="9.5">
-	<anim name="idle" anim="ketchup_idle" x="0" y="0" fps="24" loop="false"/>
-	<anim name="singUP" anim="ketchup_up" x="68.4" y="64.8" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="ketchup_left" x="104.41" y="-24.4" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="ketchup_right" x="-80" y="0.4" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="ketchup_down" x="72.4" y="-78" fps="24" loop="false"/>
-</character>

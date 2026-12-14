@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="324.04" x="576" scale="2.500207" sprite="zone/satanos_first_person" camx="-560" camy="1100" icon="icon-megasatan-2" color="#FF0000" holdTime="6.1">
-	<anim name="idle" anim="satanos_first_person idle" x="164" y="-434.33" loop="true"/>
-	<anim name="singUP" anim="satanos_first_person up" x="175.69" y="-435.48" fps="40"/>
-	<anim name="singLEFT" anim="satanos_first_person left" x="148" y="-437.13" fps="40"/>
-	<anim name="singRIGHT" anim="satanos_first_person right" x="173.12" y="-432.81" fps="44"/>
-	<anim name="singDOWN" anim="satanos_first_person down" x="153.66" y="-435.53"/>
-</character>

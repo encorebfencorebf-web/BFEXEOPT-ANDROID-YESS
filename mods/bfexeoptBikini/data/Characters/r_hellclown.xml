@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="2.500739" x="-604.99" y="-298.18" sprite="rumbeling/fase4/hellclown" camx="-100" camy="340" icon="hellclown" color="#AC8F10" holdTime="6.1">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="4.4" y="-87.95" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="91.19" y="-17.59" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="-30.48" y="-1.68" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="-14.74" y="18.39" fps="24" loop="false"/>
-</character>

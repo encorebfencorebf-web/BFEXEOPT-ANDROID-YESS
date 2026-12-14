@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="902.92" y="162.12" sprite="who/ugt_pov" scale="2.998906" flipX="true" camx="480" camy="-40" isPlayer="true" icon="icon-ugt" color="#FF00FC">
-	<anim name="idle" anim="idle"/>
-	<anim name="singDOWN" anim="down"/>
-	<anim name="singRIGHT" anim="right" x="-0.4"/>
-	<anim name="singLEFT" anim="left" x="-0.4"/>
-	<anim name="singUP" anim="up"/>
-</character>

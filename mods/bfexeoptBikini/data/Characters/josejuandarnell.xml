@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="144.6" x="153" scale="2.5" sprite="pool_parti/darnelljuan" camx="100" camy="100" icon="icon-pp-jj" color="#FA1E4D" holdTime="6.1">
-	<anim name="idle" anim="darnellidle" x="0.4" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="darnelup" x="0.4" y="29.2" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="darnellleft" x="0" y="-9.2" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="darnellright" x="0.4" y="8.4" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="darnelldown" x="0.8" y="-17.6" fps="24" loop="false"/>
-	<anim name="Spin" anim="darnelltransformation" x="66.4" y="14.4" fps="24" loop="false"/>
-</character>

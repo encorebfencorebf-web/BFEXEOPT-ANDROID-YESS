@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="2.499981" x="353.23" y="469.37" sprite="sirope/crisbobal2glitch1" camx="60" camy="70" icon="crisbobicon2">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="59.19" y="56.01" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="203.16" y="13.6" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="31.99" y="22.4" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="63.59" y="-93.62" fps="24" loop="false"/>
-</character>

@@ -1,4 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="485.13" y="619.77" sprite="sirope/crisbob2-3trans" camx="60" camy="70" icon="crisbobicon2" scale="2.499718">
-	<anim name="transform" anim="transformacion" x="0" y="0" fps="24" loop="false"/>
-</character>

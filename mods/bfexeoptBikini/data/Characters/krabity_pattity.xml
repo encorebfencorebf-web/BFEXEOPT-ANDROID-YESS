@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="120.02" x="128.42" sprite="krabity" flipX="true" isPlayer="true" icon="icon-krabity" color="#F80000" holdTime="6.1" scale="3.000733">
-	<anim name="idle" anim="krabity_idle" x="0" y="0" fps="24" loop="false"/>
-	<anim name="singUP" anim="krabity_up" x="3.6" y="47.19" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="krabity_left" x="43.99" y="-11.2" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="krabity_right" x="-19.2" y="0.8" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="krabity_down" x="-4" y="-6" fps="24" loop="false"/>
-</character>
