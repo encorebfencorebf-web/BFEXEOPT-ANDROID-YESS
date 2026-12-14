@@ -193,6 +193,91 @@ jobs:
           path: build.log
           if-no-files-found: warn
 
+      # ===== Isi game.pck dimasukkan ke APK sebagai file biasa =====
+      # Library Godot dari Maven menolak --main-pack, jadi project dibaca langsung dari assets APK.
+      # Dimasukkan lewat zip supaya folder tersembunyi .godot/ ikut terbawa.
+      - name: Masukkan isi game.pck ke APK (assets)
+        run: |
+          APK=$(find export -name "*.apk" | head -n 1)
+          [ -n "$APK" ] || { echo "::error::APK tidak ditemukan"; exit 1; }
+          APK=$(realpath "$APK")
+
+          curl -fL -o g.zip "https://github.com/godotengine/godot/releases/download/${GODOT_TAG}/Godot_v${GODOT_TAG}_linux.x86_64.zip"
+          unzip -q -o g.zip
+          chmod +x "Godot_v${GODOT_TAG}_linux.x86_64"
+          cat > extract_pck.gd <<'GD'
+          extends SceneTree
+
+          var out_dir := ""
+          var count := 0
+
+          func _init():
+          	out_dir = OS.get_environment("OUT_DIR")
+          	_walk("res://")
+          	_walk("res://.godot")
+          	for p in ["res://project.binary", "res://.godot/global_script_class_cache.cfg", "res://.godot/uid_cache.bin", "res://.godot/extension_list.cfg"]:
+          		if FileAccess.file_exists(p):
+          			_copy(p)
+          	print("EKSTRAK_SELESAI file=", count)
+          	quit()
+
+          func _walk(path: String):
+          	var d := DirAccess.open(path)
+          	if d == null:
+          		return
+          	d.include_hidden = true
+          	d.list_dir_begin()
+          	var n := d.get_next()
+          	while n != "":
+          		if n != "." and n != "..":
+          			var full := path.path_join(n)
+          			if d.current_is_dir():
+          				_walk(full)
+          			else:
+          				_copy(full)
+          		n = d.get_next()
+          	d.list_dir_end()
+
+          var done := {}
+          func _copy(p: String):
+          	if done.has(p):
+          		return
+          	done[p] = true
+          	var f := FileAccess.open(p, FileAccess.READ)
+          	if f == null:
+          		print("GAGAL_BUKA ", p)
+          		return
+          	var data := f.get_buffer(f.get_length())
+          	f.close()
+          	var dest := out_dir.path_join(p.trim_prefix("res://"))
+          	DirAccess.make_dir_recursive_absolute(dest.get_base_dir())
+          	var w := FileAccess.open(dest, FileAccess.WRITE)
+          	if w == null:
+          		print("GAGAL_TULIS ", dest)
+          		return
+          	w.store_buffer(data)
+          	w.close()
+          	count += 1
+          GD
+          rm -rf _godot_assets inj_assets; mkdir -p _godot_assets inj_assets/assets
+          OUT_DIR="$PWD/_godot_assets" "./Godot_v${GODOT_TAG}_linux.x86_64" --headless --main-pack godot/game.pck --script "$PWD/extract_pck.gd" 2>&1 | tail -n 40
+          find _godot_assets -type f | wc -l
+          test -f _godot_assets/project.binary || { echo "::error::project.binary tidak ikut terekstrak dari pck"; exit 1; }
+          cp -a _godot_assets/. inj_assets/assets/
+
+          zip -q -d "$APK" 'META-INF/*' || true
+          zip -q -d "$APK" 'assets/game.pck' || true
+          (cd inj_assets && zip -q -r "$APK" assets)
+
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          "$BT/zipalign" -p -f 4 "$APK" "$PWD/aligned_assets.apk"
+          "$BT/apksigner" sign --ks key.keystore --ks-pass pass:psychengine \
+            --ks-key-alias psychport --key-pass pass:psychengine \
+            --out "$PWD/signed_assets.apk" "$PWD/aligned_assets.apk"
+          "$BT/apksigner" verify "$PWD/signed_assets.apk" && echo "OK: tanda tangan valid"
+          mv -f "$PWD/signed_assets.apk" "$APK"
+          echo "OK: isi game.pck masuk ke APK"
+
       # ===== Lengkapi library Godot 32-bit (armeabi-v7a) dan 64-bit (arm64-v8a) =====
       # Kalau godot-lib hanya membawa satu arsitektur, library yang kurang diambil dari
       # export template resmi Godot (versi sama dengan pck), dimasukkan ke APK,
@@ -265,9 +350,9 @@ jobs:
           fi
           echo "OK: tidak ada .hx terbuka di mods"
 
-          # 2. game.pck harus ada
-          grep -q "game.pck" apk_files.txt || { echo "::error::game.pck tidak ada di APK"; exit 1; }
-          echo "OK: game.pck ada"
+          # 2. Project Godot harus ada di assets
+          grep -qx "assets/project.binary" apk_files.txt || { echo "::error::assets/project.binary tidak ada di APK"; exit 1; }
+          echo "OK: project Godot ada di assets"
 
           # 3. MiniGameActivity harus ada di dex
           FOUND=0
