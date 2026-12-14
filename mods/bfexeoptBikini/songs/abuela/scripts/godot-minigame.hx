@@ -4,7 +4,24 @@ import funkin.backend.utils.GodotMiniGame;
 // 0 = belum, 1 = Godot dipanggil, 2 = Godot berjalan (Codename kehilangan fokus), 3 = selesai
 var godotState = 0;
 
+function create() {
+	GodotMiniGame.log("script Abuela dimuat (create)");
+}
+
+function postCreate() {
+	GodotMiniGame.log("script Abuela postCreate");
+}
+
+function finishGodot() {
+	if (godotState == 3) return;
+	godotState = 3;
+	GodotMiniGame.log("finishGodot: lanjut endSong()");
+	endSong();
+}
+
 function onSongEnd(event) {
+	GodotMiniGame.log("onSongEnd dipanggil, state=" + godotState);
+
 	// Sudah kembali dari Godot: biarkan lagu berakhir normal.
 	if (godotState == 3) return;
 
@@ -16,20 +33,27 @@ function onSongEnd(event) {
 
 	godotState = 1;
 	if (!GodotMiniGame.launch()) {
-		// Bukan Android: lewati mini game dan akhiri lagu seperti biasa.
-		godotState = 3;
-		endSong();
+		// Bukan Android atau gagal: lewati mini game dan akhiri lagu seperti biasa.
+		finishGodot();
+		return;
 	}
+
+	// Cadangan: kalau layar tidak pernah berpindah ke Godot, jangan biarkan lagu macet.
+	new FlxTimer().start(20, function(t) {
+		if (godotState == 1) {
+			GodotMiniGame.log("timer 20 detik: Godot tidak mengambil layar, lanjut");
+			finishGodot();
+		}
+	});
 }
 
 function onFocusLost() {
+	GodotMiniGame.log("onFocusLost, state=" + godotState);
 	if (godotState == 1) godotState = 2;
 }
 
 function onFocus() {
+	GodotMiniGame.log("onFocus, state=" + godotState);
 	// Kembali dari Godot: lanjutkan akhir lagu.
-	if (godotState == 2) {
-		godotState = 3;
-		endSong();
-	}
+	if (godotState == 2) finishGodot();
 }
