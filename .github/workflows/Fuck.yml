@@ -154,7 +154,7 @@ jobs:
 
           		LinearLayout root = new LinearLayout(this);
           		root.setOrientation(LinearLayout.VERTICAL);
-          		root.setPadding(24, 48, 24, 24);
+          		root.setPadding(24, 300, 24, 120);
 
           		Button run = new Button(this);
           		run.setText("Jalankan mini game");
