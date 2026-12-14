@@ -34,21 +34,34 @@ function destroy() {
 	GodotMiniGame.log("PlayState ditutup normal (destroy)");
 }
 
+// true kalau engine memberi event yang bisa ditahan (event.cancel). Di engine versi lama
+// onSongEnd dipanggil TANPA event, jadi akhir lagu tidak bisa ditahan.
+var canHold = false;
+
 function finishGodot() {
 	if (godotState == 3) return;
 	godotState = 3;
+	if (!canHold) {
+		GodotMiniGame.log("finishGodot: akhir lagu sudah berjalan sendiri, tidak perlu endSong()");
+		return;
+	}
 	GodotMiniGame.log("finishGodot: lanjut endSong()");
 	endSong();
 }
 
-function onSongEnd(event) {
-	GodotMiniGame.log("onSongEnd dipanggil, state=" + godotState);
+// Tanda "?" membuat parameter event opsional, jadi fungsi tetap jalan
+// baik engine memanggil dengan event maupun tanpa event.
+function onSongEnd(?event) {
+	GodotMiniGame.log("onSongEnd dipanggil, state=" + godotState + ", event=" + (event != null));
 
 	// Sudah kembali dari Godot: biarkan lagu berakhir normal.
 	if (godotState == 3) return;
 
-	// Tahan akhir lagu yang normal.
-	event.cancel();
+	// Tahan akhir lagu yang normal (kalau engine mengizinkan).
+	if (event != null) {
+		canHold = true;
+		event.cancel();
+	}
 
 	// Hindari memanggil Godot dua kali.
 	if (godotState != 0) return;
@@ -61,12 +74,14 @@ function onSongEnd(event) {
 	}
 
 	// Cadangan: kalau layar tidak pernah berpindah ke Godot, jangan biarkan lagu macet.
-	new FlxTimer().start(20, function(t) {
-		if (godotState == 1) {
-			GodotMiniGame.log("timer 20 detik: Godot tidak mengambil layar, lanjut");
-			finishGodot();
-		}
-	});
+	if (canHold) {
+		new FlxTimer().start(20, function(t) {
+			if (godotState == 1) {
+				GodotMiniGame.log("timer 20 detik: Godot tidak mengambil layar, lanjut");
+				finishGodot();
+			}
+		});
+	}
 }
 
 function onFocusLost() {
