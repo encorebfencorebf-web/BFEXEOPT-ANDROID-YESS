@@ -81,7 +81,19 @@ class Main extends Sprite
 		Sys.setCwd(MobileUtil.getAssetDirectory());
 		//Sys.setCwd(haxe.io.Path.addTrailingSlash(MobileUtil.getDirectory()));
 		MobileUtil.copyAssets();
-		MobileUtil.copyMods(); // extract folder mods dari APK ke storage
+		if (MobileUtil.modsNeedExtract()) {
+			// pertama kali dibuka: tampilkan layar "Menyiapkan file...", game dibuat setelah selesai
+			addChild(new ModsLoadingScreen(startGame));
+			return;
+		}
+		#end
+		startGame();
+	}
+
+	function startGame():Void
+	{
+		#if mobile
+		MobileUtil.copyMods(); // tidak melakukan apa-apa kalau sudah selesai
 		EmbeddedScripts.restore(MobileUtil.getDirectory()); // timpa script mods dengan versi asli yang tertanam di binary
 		#end
 		CrashHandler.init();
