@@ -125,6 +125,107 @@ jobs:
           }
           EOF
 
+          # Layar menu khusus APK tes: tombol jalankan mini game + tampilan log di dalam aplikasi.
+          mkdir -p "$T/app/stubs/com/bfexeopt2/codenameenginelegacy"
+          cat > "$T/app/stubs/com/bfexeopt2/codenameenginelegacy/TestMenuActivity.java" <<'EOF'
+          package com.bfexeopt2.codenameenginelegacy;
+
+          import android.app.Activity;
+          import android.os.Bundle;
+          import android.view.View;
+          import android.widget.Button;
+          import android.widget.LinearLayout;
+          import android.widget.ScrollView;
+          import android.widget.TextView;
+          import java.io.ByteArrayOutputStream;
+          import java.io.File;
+          import java.io.FileInputStream;
+          import org.haxe.extension.Extension;
+
+          // KHUSUS APK tes. Tidak ikut ke game utama.
+          public class TestMenuActivity extends Activity {
+          	private TextView logView;
+
+          	@Override
+          	protected void onCreate(Bundle b) {
+          		super.onCreate(b);
+          		// GodotLauncher.launch() membaca Extension.mainActivity (di game asli diisi oleh Lime).
+          		Extension.mainActivity = this;
+
+          		LinearLayout root = new LinearLayout(this);
+          		root.setOrientation(LinearLayout.VERTICAL);
+          		root.setPadding(24, 48, 24, 24);
+
+          		Button run = new Button(this);
+          		run.setText("Jalankan mini game");
+          		run.setOnClickListener(new View.OnClickListener() {
+          			public void onClick(View v) {
+          				GodotLauncher.launch();
+          			}
+          		});
+          		root.addView(run);
+
+          		Button refresh = new Button(this);
+          		refresh.setText("Muat ulang log");
+          		refresh.setOnClickListener(new View.OnClickListener() {
+          			public void onClick(View v) {
+          				showLogs();
+          			}
+          		});
+          		root.addView(refresh);
+
+          		Button clear = new Button(this);
+          		clear.setText("Hapus log");
+          		clear.setOnClickListener(new View.OnClickListener() {
+          			public void onClick(View v) {
+          				new File(getFilesDir(), "minigame_log.txt").delete();
+          				new File(getFilesDir(), "godot_logcat.txt").delete();
+          				showLogs();
+          			}
+          		});
+          		root.addView(clear);
+
+          		ScrollView sv = new ScrollView(this);
+          		logView = new TextView(this);
+          		logView.setTextIsSelectable(true);
+          		logView.setTextSize(11f);
+          		sv.addView(logView);
+          		root.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1f));
+
+          		setContentView(root);
+          	}
+
+          	@Override
+          	protected void onResume() {
+          		super.onResume();
+          		showLogs();
+          	}
+
+          	private String read(String name) {
+          		File f = new File(getFilesDir(), name);
+          		if (!f.exists()) return "(" + name + " belum ada)";
+          		try {
+          			FileInputStream in = new FileInputStream(f);
+          			ByteArrayOutputStream out = new ByteArrayOutputStream();
+          			byte[] buf = new byte[8192];
+          			int n;
+          			while ((n = in.read(buf)) != -1) out.write(buf, 0, n);
+          			in.close();
+          			String s = out.toString("UTF-8");
+          			if (s.length() > 30000) s = "...\n" + s.substring(s.length() - 30000);
+          			return s;
+          		} catch (Throwable t) {
+          			return "gagal membaca " + name + ": " + t;
+          		}
+          	}
+
+          	private void showLogs() {
+          		logView.setText("=== minigame_log.txt ===\n" + read("minigame_log.txt")
+          				+ "\n\n=== godot_logcat.txt ===\n" + read("godot_logcat.txt"));
+          	}
+          }
+          EOF
+
           cat > "$T/settings.gradle" <<'EOF'
           pluginManagement {
               repositories {
@@ -204,17 +305,20 @@ jobs:
               <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
               <application android:label="Godot Test">
                   <activity
-                      android:name="com.bfexeopt2.codenameenginelegacy.MiniGameActivity"
-                      android:exported="true"
-                      android:process=":godot"
-                      android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
-                      android:screenOrientation="sensorLandscape"
-                      android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|density|keyboard|navigation|screenLayout|uiMode">
+                      android:name="com.bfexeopt2.codenameenginelegacy.TestMenuActivity"
+                      android:exported="true">
                       <intent-filter>
                           <action android:name="android.intent.action.MAIN" />
                           <category android:name="android.intent.category.LAUNCHER" />
                       </intent-filter>
                   </activity>
+                  <activity
+                      android:name="com.bfexeopt2.codenameenginelegacy.MiniGameActivity"
+                      android:exported="false"
+                      android:process=":godot"
+                      android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+                      android:screenOrientation="sensorLandscape"
+                      android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|density|keyboard|navigation|screenLayout|uiMode" />
               </application>
           </manifest>
           EOF
@@ -227,7 +331,7 @@ jobs:
 
       # APK ini bisa dipasang di HP untuk menguji mini game Godot SAJA, tanpa build penuh 800 MB.
       # Nama paket berbeda (com.bfexeopt2.godottest), jadi tidak menimpa game utama.
-      - name: Unggah APK tes Godot (pasang di HP)
+      - name: Unggah APK tes Godot (pasang di HP, ada layar log)
         uses: actions/upload-artifact@v4
         with:
           name: godot-test-apk
