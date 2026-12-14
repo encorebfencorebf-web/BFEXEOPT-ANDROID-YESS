@@ -39,11 +39,8 @@ public class GodotLauncher {
 		// Salin pck di thread terpisah supaya game tidak membeku, lalu buka activity di UI thread.
 		new Thread(new Runnable() {
 			public void run() {
-				File pck = ensurePck(a);
-				if (pck == null) {
-					fail(a, "launch dibatalkan: game.pck gagal disiapkan");
-					return;
-				}
+				// Isi game Godot sudah ada di assets APK (hasil ekstrak pck saat build),
+				// jadi tidak ada file yang perlu disalin lagi.
 				a.runOnUiThread(new Runnable() {
 					public void run() {
 						try {
