@@ -3,6 +3,7 @@ import funkin.backend.utils.GodotMiniGame;
 
 // 0 = belum, 1 = Godot dipanggil, 2 = Godot berjalan (Codename kehilangan fokus), 3 = selesai
 var godotState = 0;
+var lastLogSec = -1;
 
 function create() {
 	GodotMiniGame.log("script Abuela dimuat (create)");
@@ -10,6 +11,19 @@ function create() {
 
 function postCreate() {
 	GodotMiniGame.log("script Abuela postCreate");
+}
+
+function postUpdate(elapsed) {
+	// catat posisi lagu tiap 10 detik, supaya terlihat kapan terakhir game masih hidup
+	var sec = Std.int(Conductor.songPosition / 10000);
+	if (sec != lastLogSec) {
+		lastLogSec = sec;
+		GodotMiniGame.log("lagu berjalan: " + Std.int(Conductor.songPosition / 1000) + " detik");
+	}
+}
+
+function destroy() {
+	GodotMiniGame.log("PlayState ditutup normal (destroy)");
 }
 
 function finishGodot() {
