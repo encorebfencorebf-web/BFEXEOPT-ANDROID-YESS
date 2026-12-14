@@ -71,9 +71,82 @@ public class GodotLauncher {
 	public static void dumpPreviousRun() {
 		new Thread(new Runnable() {
 			public void run() {
-				dumpLogcat(Extension.mainActivity, "previous_run_logcat.txt");
+				Context c = Extension.mainActivity;
+				if (c == null) c = appContext();
+				dumpExitReasons(c);
+				dumpLogcat(c, "previous_run_logcat.txt");
 			}
 		}).start();
+	}
+
+	/**
+	 * Alasan Android untuk matinya proses game sebelumnya (Android 11+): kehabisan memori,
+	 * crash native, dimatikan sistem, keluar sendiri, dll. Ini yang menjelaskan "game keluar
+	 * tanpa error". Disimpan ke exit_reasons.txt.
+	 */
+	public static void dumpExitReasons(Context c) {
+		try {
+			if (c == null) c = appContext();
+			logMsg("dumpExitReasons dipanggil, sdk=" + Build.VERSION.SDK_INT + ", context=" + (c != null));
+			if (c == null) {
+				writeAll(null, "exit_reasons.txt", "context aplikasi tidak tersedia, alasan keluar tidak bisa dibaca\n", false);
+				return;
+			}
+			if (Build.VERSION.SDK_INT < 30) {
+				writeAll(c, "exit_reasons.txt", "Android di bawah 11: alasan keluar tidak tersedia\n", false);
+				return;
+			}
+			android.app.ActivityManager am = (android.app.ActivityManager) c.getSystemService(Context.ACTIVITY_SERVICE);
+			java.util.List<android.app.ApplicationExitInfo> list = am.getHistoricalProcessExitReasons(null, 0, 8);
+			StringBuilder sb = new StringBuilder();
+			sb.append("Dicatat ").append(new java.util.Date()).append("  (paling baru di atas)\n");
+			if (list == null || list.isEmpty()) sb.append("(tidak ada riwayat)\n");
+			else for (android.app.ApplicationExitInfo i : list) {
+				sb.append(new java.util.Date(i.getTimestamp())).append("  proses=").append(i.getProcessName())
+					.append("  alasan=").append(reasonName(i.getReason()))
+					.append("  status=").append(i.getStatus())
+					.append("  rss=").append(i.getRss() / 1024).append("MB")
+					.append("  pss=").append(i.getPss() / 1024).append("MB")
+					.append("  ket=").append(i.getDescription()).append('\n');
+			}
+			writeAll(c, "exit_reasons.txt", sb.toString(), false);
+		} catch (Throwable t) {
+			log(c, "dumpExitReasons gagal: " + t);
+		}
+	}
+
+	/** Cadangan kalau Extension.mainActivity belum siap: ambil Application lewat ActivityThread. */
+	private static Context appContext() {
+		try {
+			Class<?> at = Class.forName("android.app.ActivityThread");
+			Object app = at.getMethod("currentApplication").invoke(null);
+			return (Context) app;
+		} catch (Throwable t) {
+			return null;
+		}
+	}
+
+	private static String reasonName(int r) {
+		switch (r) {
+			case 1: return "EXIT_SELF (game menutup dirinya sendiri)";
+			case 2: return "SIGNALED (dimatikan sinyal)";
+			case 3: return "LOW_MEMORY (dimatikan sistem karena kehabisan memori)";
+			case 4: return "CRASH (error Java tidak tertangkap)";
+			case 5: return "CRASH_NATIVE (crash kode native/C++)";
+			case 6: return "ANR (tidak merespons)";
+			case 7: return "INITIALIZATION_FAILURE";
+			case 8: return "PERMISSION_CHANGE";
+			case 9: return "EXCESSIVE_RESOURCE_USAGE";
+			case 10: return "USER_REQUESTED";
+			case 11: return "USER_STOPPED";
+			case 12: return "DEPENDENCY_DIED";
+			case 13: return "OTHER";
+			case 14: return "FREEZER";
+			case 15: return "PERMISSION_CHANGE";
+			case 16: return "PACKAGE_STATE_CHANGE";
+			case 17: return "PACKAGE_UPDATED";
+			default: return "tidak dikenal (" + r + ")";
+		}
 	}
 
 	/** Dipanggil dari Haxe. Membuka MiniGameActivity. */
