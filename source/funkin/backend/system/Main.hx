@@ -96,6 +96,7 @@ class Main extends Sprite
 		MobileUtil.copyMods(); // tidak melakukan apa-apa kalau sudah selesai
 		EmbeddedScripts.restore(MobileUtil.getDirectory()); // timpa script mods dengan versi asli yang tertanam di binary
 		#end
+		#if android funkin.backend.utils.GodotMiniGame.init(); #end // pencatat log mini game
 		CrashHandler.init();
 
 		addChild(game = new FunkinGame(gameWidth, gameHeight, MainState, Options.framerate, Options.framerate, skipSplash, startFullscreen));
