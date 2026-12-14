@@ -28,31 +28,84 @@ public class GodotLauncher {
 	public static final String PCK_ASSET = "game.pck";
 	private static boolean dumping = false;
 
-	/** Dipanggil dari Haxe. Menyiapkan game.pck lalu membuka MiniGameActivity. */
-	public static void launch() {
-		final Activity a = Extension.mainActivity;
-		if (a == null) {
-			Log.e(TAG, "launch: Extension.mainActivity null");
-			return;
-		}
+	private static String extraDir = null;
+	private static boolean crashLoggerOn = false;
 
-		// Salin pck di thread terpisah supaya game tidak membeku, lalu buka activity di UI thread.
+	/** Dipanggil dari Haxe saat game mulai: folder penyimpanan game (mis. /sdcard/bfexeoptfilev4/). */
+	public static void setLogDir(String dir) {
+		extraDir = dir;
+		logMsg("log dir: " + dir);
+	}
+
+	/** Dipanggil dari Haxe: catat satu baris ke file log (tanpa perlu Context). */
+	public static void logMsg(String msg) {
+		log(Extension.mainActivity, msg);
+	}
+
+	/**
+	 * Catat error Java yang tidak tertangkap (yang biasanya membuat game langsung keluar)
+	 * ke crash_log.txt sebelum proses mati.
+	 */
+	public static synchronized void installCrashLogger() {
+		if (crashLoggerOn) return;
+		crashLoggerOn = true;
+		final Thread.UncaughtExceptionHandler old = Thread.getDefaultUncaughtExceptionHandler();
+		Thread.setDefaultUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() {
+			public void uncaughtException(Thread t, Throwable e) {
+				try {
+					java.io.StringWriter sw = new java.io.StringWriter();
+					e.printStackTrace(new java.io.PrintWriter(sw));
+					writeAll(Extension.mainActivity, "crash_log.txt",
+							new java.util.Date() + "  CRASH di thread " + t.getName() + "\n" + sw + "\n", true);
+				} catch (Throwable ignored) {
+				}
+				if (old != null) old.uncaughtException(t, e);
+			}
+		});
+	}
+
+	/**
+	 * Simpan log sistem milik aplikasi ini dari proses SEBELUMNYA (termasuk sebab game tiba-tiba keluar)
+	 * ke previous_run_logcat.txt. Dipanggil dari Haxe tiap game dibuka.
+	 */
+	public static void dumpPreviousRun() {
 		new Thread(new Runnable() {
 			public void run() {
-				// Isi game Godot sudah ada di assets APK (hasil ekstrak pck saat build),
-				// jadi tidak ada file yang perlu disalin lagi.
-				a.runOnUiThread(new Runnable() {
-					public void run() {
-						try {
-							log(a, "membuka MiniGameActivity");
-							a.startActivity(new Intent(a, MiniGameActivity.class));
-						} catch (Throwable t) {
-							fail(a, "startActivity gagal: " + t);
-						}
-					}
-				});
+				dumpLogcat(Extension.mainActivity, "previous_run_logcat.txt");
 			}
 		}).start();
+	}
+
+	/** Dipanggil dari Haxe. Membuka MiniGameActivity. */
+	public static void launch() {
+		try {
+			installCrashLogger();
+			final Activity a = Extension.mainActivity;
+			logMsg("launch() dipanggil, mainActivity=" + (a != null));
+			if (a == null) {
+				Log.e(TAG, "launch: Extension.mainActivity null");
+				return;
+			}
+			startLogcatDumps(a);
+
+			a.runOnUiThread(new Runnable() {
+				public void run() {
+					try {
+						log(a, "membuka MiniGameActivity");
+						a.startActivity(new Intent(a, MiniGameActivity.class));
+						log(a, "startActivity selesai tanpa error");
+					} catch (Throwable t) {
+						fail(a, "startActivity gagal: " + t);
+					}
+				}
+			});
+		} catch (Throwable t) {
+			Log.e(TAG, "launch gagal: " + t);
+			try {
+				logMsg("launch gagal: " + t);
+			} catch (Throwable ignored) {
+			}
+		}
 	}
 
 	/**
@@ -162,7 +215,7 @@ public class GodotLauncher {
 		dumping = true;
 		new Thread(new Runnable() {
 			public void run() {
-				int[] delays = {3000, 5000, 12000};
+				int[] delays = {1500, 2000, 4000, 8000};
 				for (int i = 0; i < delays.length; i++) {
 					try {
 						Thread.sleep(delays[i]);
@@ -177,26 +230,23 @@ public class GodotLauncher {
 
 	public static void dumpLogcat(Context c, String fileName) {
 		try {
-			Process p = Runtime.getRuntime().exec(new String[] {"logcat", "-d", "-v", "time", "-t", "2000"});
+			Process p = Runtime.getRuntime().exec(new String[] {"logcat", "-d", "-v", "time", "-t", "4000"});
 			BufferedReader r = new BufferedReader(new InputStreamReader(p.getInputStream()));
 			StringBuilder sb = new StringBuilder();
 			String line;
 			while ((line = r.readLine()) != null) {
 				String l = line.toLowerCase();
 				if (l.contains("godot") || l.contains("androidruntime") || l.contains("fatal")
-						|| l.contains("sigsegv") || l.contains("libc ") || l.contains("minigame")) {
+						|| l.contains("sigsegv") || l.contains("libc ") || l.contains("minigame")
+						|| l.contains("signal") || l.contains("abort") || l.contains("hxcpp")
+						|| l.contains("lowmemory") || l.contains("outofmemory") || l.contains("died")
+						|| l.contains("killed") || l.contains("jni") || l.contains("crash")) {
 					sb.append(line).append('\n');
 				}
 			}
 			r.close();
 			String text = sb.length() == 0 ? "(tidak ada baris godot di logcat)\n" : sb.toString();
-			writeFile(new File(c.getFilesDir(), fileName), text, false);
-			try {
-				File dir = new File(Environment.getExternalStorageDirectory(), "bfexeoptfilev4");
-				if (!dir.exists()) dir.mkdirs();
-				writeFile(new File(dir, fileName), text, false);
-			} catch (Throwable ignored) {
-			}
+			writeAll(c, fileName, text, false);
 		} catch (Throwable t) {
 			log(c, "dumpLogcat gagal: " + t);
 		}
@@ -224,42 +274,57 @@ public class GodotLauncher {
 		}
 	}
 
-	private static void writeFile(File f, String s, boolean append) {
+	private static boolean writeFile(File f, String s, boolean append) {
 		try {
 			FileWriter w = new FileWriter(f, append);
 			w.write(s);
 			w.close();
-		} catch (Throwable ignored) {
+			return true;
+		} catch (Throwable t) {
+			Log.e(TAG, "gagal menulis " + f + ": " + t);
+			return false;
 		}
 	}
 
+	/** Semua folder tujuan log. Folder yang tidak bisa ditulis dilewati dan dicatat di logcat. */
+	private static java.util.List<File> logDirs(Context c) {
+		java.util.List<File> dirs = new java.util.ArrayList<File>();
+		if (extraDir != null && extraDir.length() > 0) dirs.add(new File(extraDir));
+		try {
+			dirs.add(new File(Environment.getExternalStorageDirectory(), "bfexeoptfilev4"));
+		} catch (Throwable ignored) {
+		}
+		try {
+			if (c != null) {
+				File ext = c.getExternalFilesDir(null);
+				if (ext != null) dirs.add(ext);
+				dirs.add(c.getFilesDir());
+			}
+		} catch (Throwable ignored) {
+		}
+		return dirs;
+	}
+
+	/** Tulis ke semua folder tujuan. Mengembalikan jumlah folder yang berhasil. */
+	public static int writeAll(Context c, String name, String text, boolean append) {
+		int ok = 0;
+		for (File dir : logDirs(c)) {
+			try {
+				if (!dir.exists()) dir.mkdirs();
+				if (writeFile(new File(dir, name), text, append)) ok++;
+			} catch (Throwable t) {
+				Log.e(TAG, "folder log gagal " + dir + ": " + t);
+			}
+		}
+		return ok;
+	}
+
 	/**
-	 * Catat ke logcat dan ke tiga file minigame_log.txt:
-	 *  1. folder internal aplikasi (selalu bisa; dibaca oleh aplikasi tes)
-	 *  2. /sdcard/bfexeoptfilev4/ (butuh izin akses semua file)
-	 *  3. folder khusus aplikasi di Android/data (cadangan)
+	 * Catat ke logcat dan ke minigame_log.txt di: folder game (dari Haxe), /sdcard/bfexeoptfilev4/,
+	 * Android/data dan folder internal aplikasi.
 	 */
 	public static void log(Context c, String msg) {
 		Log.e(TAG, msg);
-		String line = new java.util.Date() + "  " + msg + "\n";
-
-		try {
-			if (c != null) writeFile(new File(c.getFilesDir(), "minigame_log.txt"), line, true);
-		} catch (Throwable ignored) {
-		}
-
-		try {
-			File dir = new File(Environment.getExternalStorageDirectory(), "bfexeoptfilev4");
-			if (!dir.exists()) dir.mkdirs();
-			writeFile(new File(dir, "minigame_log.txt"), line, true);
-		} catch (Throwable ignored) {
-		}
-
-		try {
-			if (c == null) return;
-			File dir = c.getExternalFilesDir(null);
-			if (dir != null) writeFile(new File(dir, "minigame_log.txt"), line, true);
-		} catch (Throwable ignored) {
-		}
+		writeAll(c, "minigame_log.txt", new java.util.Date() + "  " + msg + "\n", true);
 	}
 }
