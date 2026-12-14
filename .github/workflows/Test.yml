@@ -333,6 +333,70 @@ jobs:
           mv -f "$W/signed.apk" "$APK"
           echo "OK: APK dilengkapi library Godot untuk:$MISSING"
 
+      # ===== Samakan libc++_shared.so dengan versi yang dipakai Godot =====
+      # libgodot_android.so butuh libc++_shared.so versi Godot. APK hasil build Lime membawa
+      # libc++_shared.so dari NDK-nya sendiri; kalau lebih lama, Godot gagal start dengan
+      # "cannot locate symbol ... basic_ostringstream". Di sini ia diganti dengan milik Godot
+      # (sumber: AAR Godot di cache Gradle, cadangan: export template resmi).
+      - name: Samakan libc++_shared.so dengan Godot
+        run: |
+          APK=$(find export -name "*.apk" | head -n 1)
+          [ -n "$APK" ] || { echo "::error::APK tidak ditemukan"; exit 1; }
+          APK=$(realpath "$APK")
+          W="$PWD/godot_cxx"; rm -rf "$W"; mkdir -p "$W/inj" "$W/aar" "$W/tpl"
+
+          echo "--- library native di APK (sebelum) ---"
+          unzip -Z1 "$APK" | grep -E '^lib/' | grep -E 'c\+\+_shared|godot' || echo "(tidak ada)"
+          for abi in armeabi-v7a arm64-v8a; do
+            unzip -p "$APK" "lib/$abi/libc++_shared.so" 2>/dev/null | md5sum | sed "s#^#APK $abi libc++_shared md5: #"
+          done
+
+          # sumber 1: AAR Godot di cache Gradle
+          AAR=$(find "$HOME/.gradle" "$PWD" \( -name 'godot-*.aar' -o -name 'godot.aar' -o -name 'godot-lib*.aar' \) 2>/dev/null | head -n 1)
+          echo "AAR Godot: ${AAR:-(tidak ditemukan)}"
+          [ -n "$AAR" ] && unzip -Z1 "$AAR" | grep -E 'c\+\+_shared|libgodot' || true
+
+          TPL_READY=0
+          for abi in armeabi-v7a arm64-v8a; do
+            mkdir -p "$W/inj/lib/$abi"
+            OK=0
+            if [ -n "$AAR" ] && unzip -q -o "$AAR" "jni/$abi/libc++_shared.so" -d "$W/aar" 2>/dev/null; then
+              cp "$W/aar/jni/$abi/libc++_shared.so" "$W/inj/lib/$abi/"
+              echo "libc++_shared.so $abi diambil dari AAR Godot"
+              OK=1
+            else
+              if [ "$TPL_READY" = 0 ]; then
+                curl -fL -o "$W/tpl.zip" "https://github.com/godotengine/godot/releases/download/${GODOT_TAG}/Godot_v${GODOT_TAG}_export_templates.tpz" \
+                  || { echo "::error::Gagal mengunduh export template Godot ${GODOT_TAG}"; exit 1; }
+                unzip -q -o "$W/tpl.zip" 'templates/android_release.apk' 'templates/android_source.zip' -d "$W/tpl" || true
+                TPL_READY=1
+              fi
+              if unzip -q -o "$W/tpl/templates/android_release.apk" "lib/$abi/libc++_shared.so" -d "$W/tpl/x" 2>/dev/null; then
+                cp "$W/tpl/x/lib/$abi/libc++_shared.so" "$W/inj/lib/$abi/"
+                echo "libc++_shared.so $abi diambil dari android_release.apk"
+                OK=1
+              fi
+            fi
+            if [ "$OK" = 0 ]; then
+              echo "::error::libc++_shared.so untuk $abi tidak ditemukan di AAR maupun export template"
+              exit 1
+            fi
+            md5sum "$W/inj/lib/$abi/libc++_shared.so" | sed "s#^#pengganti $abi md5: #"
+          done
+
+          # Ganti di APK (tanpa kompresi), align, tanda tangan ulang
+          zip -q -d "$APK" 'META-INF/*' || true
+          (cd "$W/inj" && zip -q -0 -r "$APK" lib)
+
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          "$BT/zipalign" -p -f 4 "$APK" "$W/aligned.apk"
+          "$BT/apksigner" sign --ks key.keystore --ks-pass pass:psychengine \
+            --ks-key-alias psychport --key-pass pass:psychengine \
+            --out "$W/signed.apk" "$W/aligned.apk"
+          "$BT/apksigner" verify "$W/signed.apk" && echo "OK: tanda tangan APK valid"
+          mv -f "$W/signed.apk" "$APK"
+          echo "OK: libc++_shared.so disamakan dengan Godot"
+
       # ===== Pengecekan isi APK (sebelum upload/release) =====
       - name: Cek isi APK (Godot + script)
         run: |
