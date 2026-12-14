@@ -229,42 +229,108 @@ class MobileUtil
 	 * Marker hanya ditulis kalau SEMUA file berhasil di-extract.
 	 * Hapus file `.extracted_<version>` di folder mods untuk paksa ekstrak ulang.
 	 */
-	public static function copyMods():Void {
+	/**
+	 * Revisi isi folder mods. Ekstrak hanya diulang kalau angka ini DIUBAH,
+	 * bukan setiap kali versi aplikasi naik. Naikkan (mis. "2") hanya kalau isi mods berubah.
+	 */
+	public static inline var MODS_REV:String = "1";
+
+	// ---- ekstrak mods bertahap (dipakai layar loading) ----
+	static var modsList:Array<String> = [];
+	static var modsResuming:Bool = false;
+	static var modsFailed:Int = 0;
+
+	static inline function modsMarker():String return getDirectory() + "mods/.extracted_rev" + MODS_REV;
+	static inline function modsProgressFile():String return getDirectory() + "mods/.extracting_rev" + MODS_REV;
+
+	/** true kalau mods revisi ini belum selesai di-extract. */
+	public static function modsNeedExtract():Bool {
 		#if mobile
-		var modsTarget = getDirectory() + "mods/";
-		var version = Application.current.meta.get('version');
-		var marker = modsTarget + ".extracted_" + version;
+		return !FileSystem.exists(modsMarker());
+		#else
+		return false;
+		#end
+	}
 
-		// sudah pernah di-extract untuk versi ini, lewati
-		if (FileSystem.exists(marker)) return;
-
+	/** Mulai ekstrak: kembalikan jumlah file yang akan diproses. */
+	public static function modsExtractBegin():Int {
+		#if mobile
+		modsList = [];
+		modsFailed = 0;
 		try {
+			var modsTarget = getDirectory() + "mods/";
 			if (!FileSystem.exists(modsTarget)) FileSystem.createDirectory(modsTarget);
-
-			var failed = 0;
+			// proses sebelumnya terputus: file yang sudah selesai dilewati
+			modsResuming = FileSystem.exists(modsProgressFile());
+			if (!modsResuming) File.saveContent(modsProgressFile(), "mulai");
 
 			for (assetKey in Assets.list()) {
 				var cleanPath = assetKey;
 				var colonIndex = cleanPath.indexOf(":");
 				if (colonIndex != -1) cleanPath = cleanPath.substring(colonIndex + 1);
-
-				if (!StringTools.startsWith(cleanPath, "mods/")) continue;
-
-				var fullPath = Path.join([getDirectory(), cleanPath]);
-				var dir = Path.directory(fullPath);
-				if (!FileSystem.exists(dir)) FileSystem.createDirectory(dir);
-
-				var bytes:Bytes = null;
-				try bytes = Assets.getBytes(assetKey) catch (e:Dynamic) {}
-				if (bytes != null) File.saveBytes(fullPath, bytes);
-				else { failed++; trace('Gagal extract: $assetKey'); }
+				if (StringTools.startsWith(cleanPath, "mods/")) modsList.push(assetKey);
 			}
-
-			// marker hanya ditulis kalau semua file sukses
-			if (failed == 0) File.saveContent(marker, "ok");
 		} catch (e:Dynamic) {
+			trace('Mods Begin Error: $e');
+		}
+		return modsList.length;
+		#else
+		return 0;
+		#end
+	}
+
+	/** Ekstrak satu file ke-i dari daftar. */
+	public static function modsExtractStep(i:Int):Void {
+		#if mobile
+		var assetKey = modsList[i];
+		try {
+			var cleanPath = assetKey;
+			var colonIndex = cleanPath.indexOf(":");
+			if (colonIndex != -1) cleanPath = cleanPath.substring(colonIndex + 1);
+
+			var fullPath = Path.join([getDirectory(), cleanPath]);
+			if (modsResuming && FileSystem.exists(fullPath)) return;
+
+			var dir = Path.directory(fullPath);
+			if (!FileSystem.exists(dir)) FileSystem.createDirectory(dir);
+
+			var bytes:Bytes = null;
+			try bytes = Assets.getBytes(assetKey) catch (e:Dynamic) {}
+			if (bytes != null) {
+				// tulis ke file sementara lalu ganti nama: file setengah jadi tidak dianggap selesai
+				var tmp = fullPath + ".part";
+				File.saveBytes(tmp, bytes);
+				FileSystem.rename(tmp, fullPath);
+			} else { modsFailed++; trace('Gagal extract: $assetKey'); }
+		} catch (e:Dynamic) {
+			modsFailed++;
 			trace('Mods Copy Error: $e');
 		}
+		#end
+	}
+
+	/** Selesai: marker hanya ditulis kalau semua file sukses. */
+	public static function modsExtractEnd():Void {
+		#if mobile
+		try {
+			if (modsFailed == 0) {
+				File.saveContent(modsMarker(), "ok");
+				try FileSystem.deleteFile(modsProgressFile()) catch (e:Dynamic) {}
+			}
+		} catch (e:Dynamic) {
+			trace('Mods End Error: $e');
+		}
+		modsList = [];
+		#end
+	}
+
+	/** Versi sekali jalan tanpa layar loading (cadangan). Tidak melakukan apa-apa kalau sudah selesai. */
+	public static function copyMods():Void {
+		#if mobile
+		if (!modsNeedExtract()) return;
+		var total = modsExtractBegin();
+		for (i in 0...total) modsExtractStep(i);
+		modsExtractEnd();
 		#end
 	}
 
