@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="105.74" y="90.43" sprite="dvd_telecinco" scale="3.500855" icon="icon-dvd" color="#FFCC00" holdTime="6.1">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="0" y="6" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="0" y="0" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="0" y="0" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="0" y="0" fps="24" loop="false"/>
-	<anim name="vash" anim="vash" x="0" y="0" fps="24" loop="false"/>
-</character>

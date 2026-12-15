@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="228.04" x="194.43" scale="2.500611" sprite="bite/Bobnie" icon="icon" color="#BEE12E" holdTime="6.1" holdNoteAnim="true">
-	<anim name="idle" anim="Idle" loop="true"/>
-	<anim name="singUP" anim="Up" x="3.6" y="8.4"/>
-	<anim name="singLEFT" anim="Left" x="2.4" y="-1.6"/>
-	<anim name="singRIGHT" anim="Right" x="-0.4" y="-13.2"/>
-	<anim name="singDOWN" anim="Down" x="0.8" y="-12.8"/>
-</character>

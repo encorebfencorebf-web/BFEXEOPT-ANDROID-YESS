@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="-20" x="1425" sprite="TPM/tummykenny" flipX="true" camx="60" camy="110" isPlayer="true" icon="icon-tummy" color="#F99E42" holdTime="6.1">
-	<anim name="idle" anim="idle" loop="true"/>
-	<anim name="singUP" anim="up" x="-19" y="-12"/>
-	<anim name="singLEFT" anim="left" x="117" y="-41"/>
-	<anim name="singRIGHT" anim="right" x="-142.2" y="-28.2"/>
-	<anim name="singDOWN" anim="down" x="-9.85" y="-173"/>
-</character>

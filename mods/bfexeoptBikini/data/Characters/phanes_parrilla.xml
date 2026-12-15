@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="6.249679" x="3936.91" y="1058.57" sprite="corre/parrilla_phanes" camx="-700" camy="200" icon="icon-cc-phanes-tarde" color="#E38A60" holdTime="6.1">
-	<anim name="idle" anim="parrilla_phanes idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="parrilla_phanes up" x="-7.36" y="-4.64" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="parrilla_phanes left" x="-20.16" y="-19.36" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="parrilla_phanes right" x="-51.41" y="-1.47" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="parrilla_phanes down" x="51.06" y="-1.12" fps="24" loop="false"/>
-</character>

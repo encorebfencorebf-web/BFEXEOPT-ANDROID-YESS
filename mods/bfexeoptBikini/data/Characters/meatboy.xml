@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="158.73" x="212.13" scale="2.500611" sprite="sirope/meatboy" camx="-647" camy="-171" icon="isaacicon1" color="#41A0FF" holdTime="6.1">
-	<anim name="idle" anim="meatidle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="meatup" x="-3.2" y="2" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="meatleft" x="-2.4" y="0" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="meatright" x="-2.4" y="0" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="meatdown" x="-2.4" y="-0.4" fps="24" loop="false"/>
-</character>

@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="348.59" x="768.27" scale="2.499847" sprite="zone/satan_final" camx="-700" camy="-150" icon="icon-megasatan-1" color="#B85688" holdTime="6.1" holdNoteAnim="true">
-	<anim name="idle" anim="satan_idle" loop="true"/>
-	<anim name="singUP" anim="satan_up" x="145.7" y="188.06" fps="40"/>
-	<anim name="singLEFT" anim="satan_left" x="76" y="-8" fps="40"/>
-	<anim name="singRIGHT" anim="satan_right" x="-56.08" y="25.92" fps="44"/>
-	<anim name="singDOWN" anim="satan_down" x="200.87" y="-20.8"/>
-</character>

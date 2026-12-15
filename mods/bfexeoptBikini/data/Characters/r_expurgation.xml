@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="2.499873" x="-547.38" y="-410.95" sprite="rumbeling/fase5/epurgatio" camx="-70" camy="170" icon="expurgation" color="#AC8F10" holdTime="6.1">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="-67.59" y="226.05" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="371.96" y="-41.61" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="-118.47" y="-5.68" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="27.26" y="-93.62" fps="24" loop="false"/>
-</character>

@@ -1,4 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="redkiller/nemesmuerte" icon="icon-norrobob" color="#000000" holdTime="6.1">
-	<anim name="idle" anim="muerte" loop="false"/>
-</character>

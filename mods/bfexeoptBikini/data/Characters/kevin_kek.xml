@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="geometry/kevin" flipX="true" camx="-200" isPlayer="true" icon="icon-komni" color="#00FFD8" holdTime="6.1">
-	<anim name="idle" anim="idle"/>
-	<anim name="singUP" anim="up"/>
-	<anim name="singLEFT" anim="left"/>
-	<anim name="singRIGHT" anim="right"/>
-	<anim name="singDOWN" anim="down"/>
-</character>

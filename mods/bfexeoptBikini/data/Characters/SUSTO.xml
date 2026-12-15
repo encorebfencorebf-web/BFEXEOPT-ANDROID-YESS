@@ -1,6 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="redkiller/semen_susto" icon="icon-boborron" color="#FFE96F" holdTime="6.1">
-	<anim name="idle" anim="susto" loop="false"/>
-	<anim name="still" anim="still" loop="true"/>
-	<anim name="andar" anim="andar" loop="true"/>
-</character>

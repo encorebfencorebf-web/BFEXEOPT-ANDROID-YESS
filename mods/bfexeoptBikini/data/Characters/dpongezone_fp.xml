@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="1600" y="500" sprite="zone/dpongezone" flipX="true" camx="-700" camy="-300" isPlayer="true" icon="icon-dpongi-2" color="#FF0000" gameOverChar="spongewarrior_death" holdTime="6.1">
-	<anim name="idle" anim="dpongi_idle" x="504" y="-1" loop="true"/>
-	<anim name="singUP" anim="dpongi_up" x="565" y="59"/>
-	<anim name="singLEFT" anim="dpongi_left" x="505.5" y="17.5"/>
-	<anim name="singRIGHT" anim="dpongi_right" x="503" y="13"/>
-	<anim name="singDOWN" anim="dpongi_down" x="563" y="5"/>
-</character>

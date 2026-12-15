@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="136.52" x="143.12" sprite="SAKURAI" scale="1.750427" antialiasing="false" flipX="true" camx="-100" isPlayer="true" icon="icon-sakurai" color="#A23647" holdTime="6.1">
-	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="up" x="-25.19" y="43.99" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="left" x="26.39" y="5.6" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="right" x="-21.99" y="-30.79" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="down" x="8.8" y="-87.58" fps="24" loop="false"/>
-</character>

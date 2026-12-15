@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="lefa/retrophanes" flipX="false" camx="50" camy="270" isPlayer="false" icon="icon-retrophanes" color="#F0D92F" holdTime="6.1" x="-50" y="270">
-	<anim name="idle" anim="idle" loop="true"/>
-	<anim name="singUP" anim="up"/>
-	<anim name="singLEFT" anim="left"/>
-	<anim name="singRIGHT" anim="right"/>
-	<anim name="singDOWN" anim="down"/>
-</character>

@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="zone/satanzone" scale="0.45" camx="-100" camy="-90" icon="icon-satanpants-1" color="#DE8F25" holdTime="6.1" holdNoteAnim="true">
-	<anim name="idle" anim="bob_idle" loop="true"/>
-	<anim name="singUP" anim="bob_up" x="-2.78" y="75.11" fps="40"/>
-	<anim name="singLEFT" anim="bob_right" x="32" fps="40"/>
-	<anim name="singRIGHT" anim="bob_left" x="57.8" y="0.8" fps="44"/>
-	<anim name="singDOWN" anim="bob_down" x="23.15" y="-1"/>
-</character>

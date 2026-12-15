@@ -1,4 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="2.500611" x="-31.16" holdTime="6.1" y="119.44" icon="icon-josejuan" sprite="jj_maracca" color="#FB43AA">
-	<anim loop="true" x="0" fps="24" y="0" anim="maracca" name="idle"/>
-</character>

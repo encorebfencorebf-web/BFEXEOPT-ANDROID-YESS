@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="lefa/sketchwarrior" flipX="true" camx="90" camy="70" isPlayer="true" icon="icon-sketchwarrior" color="#FFFFFF" holdTime="6.1" x="800" y="700">
-	<anim name="idle" anim="idle" loop="true"/>
-	<anim name="singUP" anim="up"/>
-	<anim name="singLEFT" anim="left"/>
-	<anim name="singRIGHT" anim="right"/>
-	<anim name="singDOWN" anim="down"/>
-</character>

@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="305.15" x="291.29" scale="2.500229" sprite="phanes_angry" icon="icon-spongephanes-evil" color="#AA2899" holdTime="6.1" camy = "-150" camx="100">
-	<anim name="idle" anim="sponge_idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="sponge_up" x="7.2" y="80.78" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="sponge_left" x="98.81" y="10.8" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="sponge_right" x="-47.28" y="12.32" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="sponge_down" x="36.06" y="-12.4" fps="24" loop="false"/>
-</character>

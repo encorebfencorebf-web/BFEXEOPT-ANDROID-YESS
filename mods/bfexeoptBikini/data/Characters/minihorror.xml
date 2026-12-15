@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="2.500611" x="10.14" y="-52.95" sprite="mini_horror" icon="minihorror" color="#FFFFFF" holdTime="6.1">
-	<anim name="idle" anim="horror_idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="horror_up" x="-14.4" y="54.39" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="horror_left" x="-29.19" y="27.59" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="horror_right" x="-31.27" y="-10.48" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="horror_down" x="-31.13" y="-50.79" fps="24" loop="false"/>
-</character>

@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="missclick/amongbobmeeting" camy="40" centercam="true" icon="amongbob-icon" color="#ce2c2c" holdTime="6.1">
-	<anim name="idle" anim="idle" fps="7"/>
-	<anim name="singUP" anim="up" x="4" y="-2"/>
-	<anim name="singLEFT" anim="left" x="14" y="-4"/>
-	<anim name="singRIGHT" anim="right" x="2" y="-1"/>
-	<anim name="singDOWN" anim="down" x="21" y="-8"/>
-</character>

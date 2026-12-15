@@ -1,7 +1,0 @@
-<!DOCTYPE codename-engine-stage>
-<stage folder="stages/guater-game/" name="water_house" zoom="0.7"  startCamPosX="500" startCamPosY="200">
-	<sprite antialiasing="false" x="-73.5" scroll="1" sprite="water_house" y="-238.5" type="none" scale="2.500668" name="house"/>
-	<dad camxoffset="100" x="-50" camyoffset="-250" y="230"/>
-	<boyfriend camxoffset="-250" x="1000" camyoffset="-50" y="50"/>
-	<girlfriend camxoffset="-100" x="130" camyoffset="00" y="-350"/>
-</stage>

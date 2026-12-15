@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="114.53" x="186.93" scale="2.499085" sprite="bubbletwisterPhase1" icon="icon-bubbletwister" color="#EEFB00" holdTime="6.1">
-	<anim name="idle" anim="bob_idle" x="0" y="0" fps="24" loop="true"/>
-	<anim name="singUP" anim="bob_up" x="-16" y="42.04" fps="24" loop="false"/>
-	<anim name="singLEFT" anim="bob_left" x="19.2" y="0" fps="24" loop="false"/>
-	<anim name="singRIGHT" anim="bob_right" x="-11.28" y="4.72" fps="24" loop="false"/>
-	<anim name="singDOWN" anim="bob_down" x="30.45" y="-26.43" fps="24" loop="false"/>
-	<anim name="sad" anim="bob_sad" x="20.79" y="16.02" fps="24" loop="true"/>
-</character>

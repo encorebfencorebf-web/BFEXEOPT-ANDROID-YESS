@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="bibi/bibbisprites" icon="icon" color="#FFFFFF" holdTime="6.1">
-	<anim name="idle" anim="bibbidle" loop="true"/>
-	<anim name="singUP" anim="bibup" x="-1" y="21" loop="true"/>
-	<anim name="singLEFT" anim="bibeft" x="1" y="16" loop="true"/>
-	<anim name="singRIGHT" anim="bibright" y="1" loop="true"/>
-	<anim name="singDOWN" anim="bibown" x="3" y="-1" loop="true"/>
-	<anim name="extra" anim="bibextra" x="52" y="1" loop="true"/>
-</character>

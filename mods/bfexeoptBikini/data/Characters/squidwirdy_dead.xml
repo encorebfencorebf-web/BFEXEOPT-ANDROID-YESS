@@ -1,6 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="384.28" x="626.67" scale="2.499847" sprite="squidwirdy_dead" flipX="true" isPlayer="true" icon="nothing" color="#30B0D1" gameOverChar="squidwirdy_dead">
-	<anim name="firstDeath" anim="ded0" x="0" y="0" fps="24" loop="false"/>
-	<anim name="deathLoop" anim="dedloop" x="-268.82" y="-258.82" fps="24" loop="false"/>
-	<anim name="deathConfirm" anim="squidward_retry" x="130.81" y="95.61" fps="24" loop="false"/>
-</character>

@@ -1,9 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character y="151.49" x="140.09" scale="2.499766" sprite="sirope/voidisaac2" flipX="true" camx="-647" camy="-171" isPlayer="true" icon="isaacicon1" color="#41A0FF" holdTime="6.1">
-	<anim name="idle" anim="coloridle" loop="true"/>
-	<anim name="singUP-alt" anim="colorup" x="1.2" y="22.4"/>
-	<anim name="singLEFT-alt" anim="colorleft" x="30.8" y="-2"/>
-	<anim name="singRIGHT-alt" anim="colorright" x="-13.6" y="-1.2"/>
-	<anim name="singDOWN-alt" anim="colordown" x="1.6" y="-52.4"/>
-	<anim name="wings" anim="wings" x="224.02" y="716.87"/>
-</character>

@@ -1,4 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character sprite="bibi/slenderbab" icon="icon" color="#FFFFFF" holdTime="6.1">
-	<anim name="idle" anim="slenderbab" loop="true"/>
-</character>

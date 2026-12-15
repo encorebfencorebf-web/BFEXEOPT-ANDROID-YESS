@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character scale="2.499737" x="455.95" y="373.97" sprite="odisea/travieso" camy="170" icon="icon-spongeovanni" color="#FFDA55" holdTime="6.1">
-	<anim name="idle" anim="idle" x="-1.6" y="0.4"/>
-	<anim name="singUP" anim="up" y="-0.8"/>
-	<anim name="singLEFT" anim="left"/>
-	<anim name="singRIGHT" anim="right"/>
-	<anim name="singDOWN" anim="down"/>
-</character>
