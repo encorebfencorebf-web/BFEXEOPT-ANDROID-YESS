@@ -136,6 +136,13 @@ class Options
 		__save.bind("options", "CodenameEngine");
 		__load();
 
+		// Opsi mobile yang disembunyikan dari menu dipaksa ke nilai aman,
+		// supaya data lama yang tersimpan tidak mengaktifkannya lagi.
+		// (storageType, controlsAlpha, hitboxType, hitboxMode sengaja tidak diubah)
+		extraButtons = 0;
+		hitboxPos = false;
+		debugConsole = false;
+
 		if (!__eventAdded) {
 			Lib.application.onExit.add(function(i:Int) {
 				trace("Saving settings...");
@@ -162,6 +169,8 @@ class Options
 
 	public static function save() {
 		volume = FlxG.sound.volume;
+		// Debug console tidak pernah boleh tersimpan dalam keadaan aktif.
+		debugConsole = false;
 		__flush();
 	}
 }
