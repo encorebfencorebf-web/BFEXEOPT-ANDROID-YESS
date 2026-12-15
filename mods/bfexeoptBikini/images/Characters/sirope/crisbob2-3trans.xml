@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="crisbob2-3trans.png" width="6444" height="7097">
+  <SubTexture name="transformacion0000.png" x="1495.832092" y="2447.772439" width="260.040348" height="348.424546" frameX="-430.466791" frameY="-427.630125" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0001.png" x="742.515208" y="1501.305763" width="251.639044" height="306.021558" frameX="-438.868094" frameY="-472.433282" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0002.png" x="1759.87306" y="2447.772439" width="310.848231" height="345.22432" frameX="-417.664804" frameY="-422.029731" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0003.png" x="1909.896338" y="684.048189" width="587.691186" height="368.825983" frameX="-326.05059" frameY="-394.427786" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0004.png" x="1909.896338" y="684.048189" width="587.691186" height="368.825983" frameX="-326.05059" frameY="-394.427786" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0005.png" x="1909.896338" y="684.048189" width="587.691186" height="368.825983" frameX="-326.05059" frameY="-394.427786" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0006.png" x="2220.744569" y="1517.30689" width="332.851645" height="479.233761" rotated="true" frameX="-348.854128" frameY="-428.030154" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0007.png" x="2220.744569" y="1517.30689" width="332.851645" height="479.233761" rotated="true" frameX="-348.854128" frameY="-428.030154" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0008.png" x="1861.088765" y="1517.30689" width="355.655183" height="504.035508" rotated="true" frameX="-348.854128" frameY="-405.228547" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0009.png" x="1861.088765" y="1517.30689" width="355.655183" height="504.035508" rotated="true" frameX="-348.854128" frameY="-405.228547" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0010.png" x="1003.755742" y="2462.97351" width="488.075729" height="359.625335" frameX="-350.054314" frameY="-401.228265" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0011.png" x="1003.755742" y="2462.97351" width="488.075729" height="359.625335" frameX="-350.054314" frameY="-401.228265" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0012.png" x="505.278399" y="2464.173594" width="494.476723" height="357.625194" frameX="-343.653321" frameY="-403.228406" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0013.png" x="505.278399" y="2464.173594" width="494.476723" height="357.625194" frameX="-343.653321" frameY="-403.228406" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0014.png" x="505.278399" y="2464.173594" width="494.476723" height="357.625194" frameX="-343.653321" frameY="-403.228406" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0015.png" x="2.00031" y="2464.173594" width="499.277467" height="372.826265" frameX="-346.053693" frameY="-389.22742" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0016.png" x="2.00031" y="2464.173594" width="499.277467" height="372.826265" frameX="-346.053693" frameY="-389.22742" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0017.png" x="1961.104283" y="2025.34268" width="504.078212" height="416.029308" frameX="-383.259466" frameY="-347.624489" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0018.png" x="1961.104283" y="2025.34268" width="504.078212" height="416.029308" frameX="-383.259466" frameY="-347.624489" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0019.png" x="1961.104283" y="2025.34268" width="504.078212" height="416.029308" frameX="-383.259466" frameY="-347.624489" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0020.png" x="1433.422408" y="2025.34268" width="523.681254" height="418.429477" frameX="-362.8563" frameY="-349.224602" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0021.png" x="1433.422408" y="2025.34268" width="523.681254" height="418.429477" frameX="-362.8563" frameY="-349.224602" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0022.png" x="1433.422408" y="2025.34268" width="523.681254" height="418.429477" frameX="-362.8563" frameY="-349.224602" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0023.png" x="1433.422408" y="1486.50472" width="423.665736" height="534.837678" rotated="true" frameX="-356.455307" frameY="-349.224602" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0024.png" x="1433.422408" y="1486.50472" width="423.665736" height="534.837678" rotated="true" frameX="-356.455307" frameY="-349.224602" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0025.png" x="1433.422408" y="1486.50472" width="423.665736" height="534.837678" rotated="true" frameX="-356.455307" frameY="-349.224602" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0026.png" x="1874.690875" y="1056.874454" width="583.690565" height="456.432154" frameX="-289.644941" frameY="-314.022122" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0027.png" x="1874.690875" y="1056.874454" width="583.690565" height="456.432154" frameX="-289.644941" frameY="-314.022122" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0028.png" x="1874.690875" y="1056.874454" width="583.690565" height="456.432154" frameX="-289.644941" frameY="-314.022122" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0029.png" x="2.00031" y="2.000141" width="815.726567" height="712.850218" frameX="0" frameY="-113.207975" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0030.png" x="2.00031" y="2.000141" width="815.726567" height="712.850218" frameX="0" frameY="-113.207975" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0031.png" x="2.00031" y="2.000141" width="815.726567" height="712.850218" frameX="0" frameY="-113.207975" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0032.png" x="726.112663" y="1815.727913" width="703.309125" height="643.245315" frameX="-140.421788" frameY="-130.009159" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0033.png" x="726.112663" y="1815.727913" width="703.309125" height="643.245315" frameX="-140.421788" frameY="-130.009159" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0034.png" x="2.00031" y="1815.727913" width="720.111732" height="644.445399" frameX="-140.421788" frameY="-118.80837" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0035.png" x="2.00031" y="1815.727913" width="720.111732" height="644.445399" frameX="-140.421788" frameY="-118.80837" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0036.png" x="1909.896338" y="2.000141" width="666.103352" height="678.047767" frameX="-165.625698" frameY="-76.805411" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0037.png" x="1909.896338" y="2.000141" width="666.103352" height="678.047767" frameX="-165.625698" frameY="-76.805411" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0038.png" x="1909.896338" y="2.000141" width="666.103352" height="678.047767" frameX="-165.625698" frameY="-76.805411" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0039.png" x="2.00031" y="1270.089474" width="736.514277" height="541.638157" rotated="true" frameX="-300.046555" frameY="-23.201634" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0040.png" x="2.00031" y="1270.089474" width="736.514277" height="541.638157" rotated="true" frameX="-300.046555" frameY="-23.201634" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0041.png" x="1303.402235" y="766.453995" width="567.28802" height="716.050444" frameX="-304.047176" frameY="-43.603072" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0042.png" x="1303.402235" y="766.453995" width="567.28802" height="716.050444" frameX="-304.047176" frameY="-43.603072" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0043.png" x="766.518932" y="766.453995" width="532.882682" height="730.851487" frameX="-300.046555" frameY="-29.602085" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0044.png" x="766.518932" y="766.453995" width="532.882682" height="730.851487" frameX="-300.046555" frameY="-29.602085" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0045.png" x="2.00031" y="718.850641" width="760.518001" height="547.238552" rotated="true" frameX="-316.4491" frameY="0" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0046.png" x="2.00031" y="718.850641" width="760.518001" height="547.238552" rotated="true" frameX="-316.4491" frameY="0" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0047.png" x="1373.013035" y="2.000141" width="532.882682" height="730.851487" frameX="-300.046555" frameY="-29.602085" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0048.png" x="1373.013035" y="2.000141" width="532.882682" height="730.851487" frameX="-300.046555" frameY="-29.602085" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0049.png" x="821.727498" y="2.000141" width="547.284916" height="760.453572" frameX="-316.4491" frameY="0" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0050.png" x="821.727498" y="2.000141" width="547.284916" height="760.453572" frameX="-316.4491" frameY="0" frameWidth="913.741775" frameHeight="826.458222" />
+  <SubTexture name="transformacion0051.png" x="821.727498" y="2.000141" width="547.284916" height="760.453572" frameX="-316.4491" frameY="0" frameWidth="913.741775" frameHeight="826.458222" />
+</TextureAtlas>

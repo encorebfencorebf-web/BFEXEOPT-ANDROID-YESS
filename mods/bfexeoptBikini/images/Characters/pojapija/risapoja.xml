@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.5 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="risapoja.png" width="612" height="2587" spritePadding="3" borderPadding="1">
+	<SubTexture name="risa0000" x="1" y="2001" width="529" height="585" frameX="-126" frameY="-60" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0001" x="1" y="2001" width="529" height="585" frameX="-126" frameY="-60" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0002" x="1" y="1" width="610" height="506" frameX="-25" frameY="-141" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0003" x="1" y="1" width="610" height="506" frameX="-25" frameY="-141" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0004" x="1" y="1002" width="605" height="501" frameX="-63" frameY="-154" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0005" x="1" y="1002" width="605" height="501" frameX="-63" frameY="-154" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0006" x="1" y="510" width="606" height="489" frameX="-54" frameY="-165" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0007" x="1" y="510" width="606" height="489" frameX="-54" frameY="-165" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0008" x="1" y="1506" width="605" height="492" frameX="-59" frameY="-163" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0009" x="1" y="1506" width="605" height="492" frameX="-59" frameY="-163" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0010" x="1" y="1506" width="605" height="492" frameX="-59" frameY="-163" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0011" x="1" y="1506" width="605" height="492" frameX="-59" frameY="-163" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0012" x="1" y="1506" width="605" height="492" frameX="-59" frameY="-163" frameWidth="756" frameHeight="755"/>
+	<SubTexture name="risa0013" x="1" y="1506" width="605" height="492" frameX="-59" frameY="-163" frameWidth="756" frameHeight="755"/>
+</TextureAtlas>

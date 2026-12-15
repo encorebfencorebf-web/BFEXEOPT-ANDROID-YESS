@@ -1,0 +1,40 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.75">
+	<gf alpha="0" x="367" y="195"/>
+	<sprite scale="2.500522" x="-66" scrolly="0.8" sprite="stages/volcano/cielo" y="-76.5" type="none" name="cielo" scrollx="0.7"/>
+		<sprite scale="2.500522" x="-66" scrolly="0.8" sprite="stages/volcano/lava/cielo" y="-76.5" type="loop" name="cielo_lava" scrollx="0.7"/>
+	<sprite scale="2.499497" x="-157" scrolly="0.8" sprite="stages/volcano/nubes" y="-335.5" type="none" name="nubes" scrollx="0.7"/>
+	<sprite scale="2.500049" x="-136.5" scrolly="0.9" sprite="stages/volcano/volcan" y="228.5" type="none" name="volcan" scrollx="0.75"/>
+	<sprite scale="2.500156" x="-77" scrolly="0.9" sprite="stages/volcano/monte3" y="575" name="monte3" scrollx="0.85" skewy="0.85"/>
+	<sprite scale="2.499619" x="-74" scrolly="0.95" sprite="stages/volcano/monte2" y="410.5" type="none" name="monte2" scrollx="0.9"/>
+	<sprite scale="2.499914" x="-103.5" sprite="stages/volcano/monte" y="420" type="none" name="monte" scrollx="0.95"/>
+	<sprite scale="2.498614" x="-75.5" sprite="stages/volcano/suelo" y="711" type="none" name="suelo"/>
+
+
+
+	<sprite scale="6.25105" x="258.5" scrolly="0.9" sprite="stages/volcano/lava/volcan" y="425" type="loop" name="volcan_lava" scrollx="0.75"/>
+	<sprite scale="2.500156" x="-77" scrolly="0.9" sprite="stages/volcano/lava/monte3" y="575" name="monte3_lava" type="loop" scrollx="0.85" skewy="0.85"/>
+	<sprite scale="6.249643" x="320.25" scrolly="0.95" sprite="stages/volcano/lava/monte2" y="563.5" type="loop" name="monte2_lava" scrollx="0.9"/>
+	<sprite scale="2.499914" x="-103.5" sprite="stages/volcano/lava/monte" y="420" type="loop" name="monte_lava" scrollx="0.95"/>
+	<sprite scale="2.500611" x="5.77" sprite="stages/volcano/lava/suelo" y="720.85" type="loop" name="suelo_lava"/>
+
+
+	<sprite scale="2.499085" x="450.5" sprite="stages/volcano/gasta" y="443.5" type="none" name="gasta">
+		
+		
+		<anim loop="true" x="0" fps="24" y="0" anim="gasta_idle" name="gasta_idle"/>
+		
+		
+		<anim loop="true" x="0" fps="24" y="0" anim="gasta_que" name="gasta_que"/>
+		
+		
+		<anim loop="true" x="-119.97" fps="24" y="-80.08" anim="gasta_die" name="gasta_die"/>
+		
+	
+	</sprite>
+	<char x="913" camxoffset="-250" y="169" camyoffset="0" name="try"/>
+	<dad x="1202" camxoffset="-300" y="679"/>
+	<bf camxoffset="300" x="-142" y="303"/>
+	<combo/>
+	<sprite y="324" x="576" sprite="stages/volcano/try" type="none" alpha="0" scale="2" name="trything"/>
+</stage>

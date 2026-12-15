@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="149.11" x="219.85" scale="2.499726" sprite="pool_parti/plankton" camy="100" icon="icon-bfinfinete" color="#0001FB" holdTime="6.1">
+	<anim name="idle" anim="plankton_idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="plankton_up" x="37.61" y="110.79" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="plankton_left" x="538.58" y="0.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="plankton_right" x="-17.61" y="-8" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="plankton_down" x="42.01" y="-60.39" fps="24" loop="false"/>
+</character>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pilars_move.png"><SubTexture name="pilars_move0000" x="488" y="0" width="492" height="469" frameX="0" frameY="0" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0001" x="488" y="0" width="492" height="469" frameX="0" frameY="0" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0002" x="980" y="0" width="490" height="456" frameX="-1.1198" frameY="-3.6795" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0003" x="980" y="0" width="490" height="456" frameX="-1.1198" frameY="-3.6795" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0004" x="0" y="478" width="486" height="467" frameX="-2.8795" frameY="-3.0396" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0005" x="0" y="478" width="486" height="467" frameX="-2.8795" frameY="-3.0396" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0006" x="980" y="456" width="477" height="439" frameX="-7.8387" frameY="-19.8375" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0007" x="980" y="456" width="477" height="439" frameX="-7.8387" frameY="-19.8375" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0008" x="0" y="0" width="488" height="478" frameX="-2.0797" frameY="-0.16" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0009" x="0" y="0" width="488" height="478" frameX="-2.0797" frameY="-0.16" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0010" x="486" y="478" width="479" height="462" frameX="-6.5589" frameY="-6.3992" frameWidth="492.2396" frameHeight="477.8593" />
+<SubTexture name="pilars_move0011" x="486" y="478" width="479" height="462" frameX="-6.5589" frameY="-6.3992" frameWidth="492.2396" frameHeight="477.8593" />
+</TextureAtlas>

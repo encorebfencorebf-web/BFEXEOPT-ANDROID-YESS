@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="globo4.png">
+	
+	
+	<SubTexture name="globo40000" x="479" y="386" width="479" height="385" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40001" x="479" y="386" width="479" height="385" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40002" x="479" y="386" width="479" height="385" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40003" x="479" y="386" width="479" height="385" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40004" x="1" y="1" width="478" height="385" />
+	<SubTexture name="globo40005" x="1" y="1" width="478" height="385" />
+	<SubTexture name="globo40006" x="1" y="1" width="478" height="385" />
+	<SubTexture name="globo40007" x="1" y="1" width="478" height="385" />
+	<SubTexture name="globo40008" x="479" y="1" width="479" height="384" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40009" x="479" y="1" width="479" height="384" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40010" x="479" y="1" width="479" height="384" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40011" x="479" y="1" width="479" height="384" frameX="0" frameY="0" frameWidth="478.1821" frameHeight="384.8822" />
+	<SubTexture name="globo40012" x="1" y="386" width="478" height="385" />
+	<SubTexture name="globo40013" x="1" y="386" width="478" height="385" />
+	<SubTexture name="globo40014" x="1" y="386" width="478" height="385" />
+	<SubTexture name="globo40015" x="1" y="386" width="478" height="385" />
+</TextureAtlas>

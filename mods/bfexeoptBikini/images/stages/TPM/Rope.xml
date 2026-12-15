@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Rope.png">
+	<!-- Created with Adobe Animate version 24.0.10.14 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="broke0000" x="3" y="3" width="28" height="312"/>
+	<SubTexture name="normal0000" x="46" y="3" width="32" height="502"/>
+</TextureAtlas>

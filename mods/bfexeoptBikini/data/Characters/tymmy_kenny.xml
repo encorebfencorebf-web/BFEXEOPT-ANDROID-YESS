@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="-250" x="600" sprite="TPM/tymmy_kenny" camx="50" camy="170" icon="icon-tymmy" color="#F83A50" holdTime="6.1">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="149" y="92"/>
+	<anim name="singLEFT" anim="left" x="218" y="43"/>
+	<anim name="singRIGHT" anim="right" x="-17.2" y="33.8"/>
+	<anim name="singDOWN" anim="down" x="42.15" y="-114"/>
+</character>

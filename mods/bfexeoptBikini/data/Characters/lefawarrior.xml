@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="1550" y="450" sprite="lefa/lefa_warrior" flipX="true" isPlayer="true" icon="icon-lefawarrior" color="#9DE4FF" gameOverChar="spongewarrior_death" holdTime="6.1">
+	<anim name="idle" anim="idle" x="29" y="53" loop="true"/>
+	<anim name="singUP" anim="up" x="23" y="56"/>
+	<anim name="singLEFT" anim="left" x="45.33" y="23.67"/>
+	<anim name="singRIGHT" anim="right" x="-19.89" y="-1.44"/>
+	<anim name="singDOWN" anim="down" x="-7.33" y="-36.44"/>
+</character>

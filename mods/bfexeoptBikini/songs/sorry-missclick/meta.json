@@ -1,0 +1,15 @@
+{
+	"color": "#FFFFFF",
+	"shop": true,
+	"opponentModeAllowed": true,
+	"icon": "nothing",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "sorry-missclick",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 174
+}

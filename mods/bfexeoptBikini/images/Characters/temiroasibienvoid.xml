@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="temiroasibienvoid.png">
+	
+	
+	<SubTexture name="look0000" x="1.999512" y="1.999512" width="181.155762" height="281.53125" pivotX="222.7" pivotY="433.8" />
+	<SubTexture name="look0001" x="185.154785" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0002" x="368.310059" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0003" x="368.310059" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0004" x="551.465332" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0005" x="734.620605" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0006" x="917.775879" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0007" x="1100.931152" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0008" x="1284.086426" y="1.999512" width="181.155762" height="281.53125" />
+	<SubTexture name="look0009" x="1.999512" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0010" x="185.154785" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0011" x="185.154785" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0012" x="185.154785" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0013" x="368.310059" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0014" x="551.465332" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0015" x="551.465332" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0016" x="551.465332" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0017" x="551.465332" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look0018" x="551.465332" y="285.530273" width="181.155762" height="281.53125" />
+	<SubTexture name="look loop0000" x="734.620605" y="285.530273" width="168.758789" height="273.533203" pivotX="188.1" pivotY="413.15" />
+	<SubTexture name="look loop0001" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0002" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0003" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0004" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0005" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0006" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0007" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0008" x="734.620605" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0009" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0010" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0011" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0012" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0013" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0014" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0015" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0016" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0017" x="905.378906" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0018" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0019" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0020" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0021" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0022" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0023" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0024" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0025" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+	<SubTexture name="look loop0026" x="1076.137207" y="285.530273" width="168.758789" height="273.533203" />
+</TextureAtlas>

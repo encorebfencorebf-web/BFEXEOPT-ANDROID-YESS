@@ -1,0 +1,29 @@
+<!DOCTYPE codename-engine-stage>
+<stage>
+	<sprite scale="6.250888" scrolly="0" x="-97.5" y="282" sprite="stages/chromosome/cielo" zoomfactor="0" scrollx="0" name="cielo"/>
+	<sprite scale="6.255206" x="54.5" scrolly="0.3" sprite="stages/chromosome/nubes" y="-830" name="nubes" scrollx="0.3"/>
+	<sprite scale="6.246777" x="-126" scrolly="0.1" sprite="stages/chromosome/montaña" y="1282.5" name="montana" scrollx="0.1"/>
+	<sprite x="-1174" scrolly="0.5" sprite="stages/chromosome/castillo" y="-155" name="castillo" scrollx="0.5"/>
+	<sprite scale="6.248562" scrolly="0.7" x="-113" y="1438.5" sprite="stages/chromosome/colina_3" scrollx="0.7" name="colina3"/>
+	<sprite scale="6.248398" scrolly="0.9" x="892" y="1552" sprite="stages/chromosome/colina_2" scrollx="0.9" name="colina2"/>
+	<sprite scale="6.252758" x="-5" y="-547.5" sprite="stages/chromosome/loop" alpha="0" name="sky1"/>
+	<sprite scale="6.252758" x="-5" y="-547.5" sprite="stages/chromosome/loop" alpha="0" name="sky2"/>
+	<sprite scale="2.500611" x="-851.78" scrolly="1.2" sprite="stages/chromosome/dora" y="1711.16" alpha="0" type="loop" name="dora" scrollx="1.2"/>
+	<sprite scale="2.500611" x="386.82" scrolly="1.2" sprite="stages/chromosome/bluey" y="1685.05" alpha="0" type="loop" name="bluey" scrollx="1.2"/>
+	<sprite scale="2.499085" x="-298.98" scrolly="1.2" sprite="stages/chromosome/mcqueen" y="1721.15" alpha="0" type="loop" name="mcqueen" scrollx="1.2"/>
+	<sprite scale="2.500611" x="869.92" scrolly="1.2" sprite="stages/chromosome/amoroso" y="1638.76" alpha="0" type="loop" name="amoroso" scrollx="1.2"/>
+	<sprite scale="6.248664" x="152.91" scrolly="0.8" sprite="stages/chromosome/globo4" y="28.06" type="loop" alpha="0" name="globo4" scrollx="0.8"/>
+	<sprite scale="6.248664" x="326.06" scrolly="0.9" sprite="stages/chromosome/globo3" y="7.9" type="loop" alpha="0" name="globo3" scrollx="0.9"/>
+	<gf alpha="0"/>
+	<dad x="-3077" y="-1142"/>
+	<bf alpha="0"/>
+	<sprite scale="2.500678" x="-288" scrolly="0.8" sprite="stages/chromosome/final/sol" y="-481" alpha="0" name="sol" scrollx="0.8"/>
+	<sprite scale="2.500936" x="-313.5" scrolly="0.9" sprite="stages/chromosome/final/atras" y="235.5" alpha="0" name="atras" scrollx="0.9"/>
+	<sprite x="262" scrolly="0.9" sprite="stages/chromosome/final/bobosome" y="830" alpha="0" type="loop" name="bobosome" scrollx="0.9"/>
+	<sprite scale="2.498663" x="-304" scrolly="0.9" sprite="stages/chromosome/final/delante" y="421" alpha="0" name="delante" scrollx="0.9"/>
+	<sprite scale="6.248664" x="-347.4" scrolly="1.1" sprite="stages/chromosome/globo2" y="293.98" type="loop" alpha="0" name="globo2" scrollx="1.1"/>
+	<sprite scale="6.25105" x="1768" scrolly="1.2" sprite="stages/chromosome/globo1" y="1149" type="loop" alpha="0" name="globo1" scrollx="1.2"/>
+	<combo/>
+	<sprite scale="6.254282" x="-421.5" scrolly="1.1" sprite="stages/chromosome/colina_1" y="1589" name="colina1" scrollx="1.1"/>
+	<sprite y="205.5" x="1101.5" antialiasing="true" scroll="0" sprite="stages/chromosome/final/transicion" alpha="0" zoomfactor="0" scale="4.99966" name="transicion"/>
+</stage>

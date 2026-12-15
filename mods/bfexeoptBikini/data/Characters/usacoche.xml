@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.499847" x="-208.11" y="-443.42" sprite="usa/cochecito" icon="icon-usa" color="#B5F961" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="0" y="49.2" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="0" y="-0.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="0.4" y="-22.8" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="0" y="4.4" fps="24" loop="false"/>
+</character>

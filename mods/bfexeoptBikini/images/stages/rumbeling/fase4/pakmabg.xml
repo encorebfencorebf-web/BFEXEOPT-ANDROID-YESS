@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pakmabg.png" width="1633" height="3978">
+  <SubTexture name="pakma0000" x="0" y="796" width="653" height="795" frameX="0" frameY="0" frameWidth="652.2002" frameHeight="795.1001" />
+  <SubTexture name="pakma0001" x="0" y="796" width="653" height="795" frameX="0" frameY="0" frameWidth="652.2002" frameHeight="795.1001" />
+  <SubTexture name="pakma0002" x="0" y="0" width="652" height="796" frameX="0" frameY="0" frameWidth="652.2002" frameHeight="795.1001" />
+  <SubTexture name="pakma0003" x="0" y="0" width="652" height="796" frameX="0" frameY="0" frameWidth="652.2002" frameHeight="795.1001" />
+</TextureAtlas>

@@ -1,0 +1,34 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/playa" name="playa" zoom="0.68"  startCamPosX="0" startCamPosY="0">
+	<sprite antialiasing="false" x="-441" scroll="1" sprite="bgplaya" y="-799" type="none" scale="2.499989" name="bgplaya"/>
+
+	<sprite antialiasing="false" x="-943" scroll="1" sprite="cielo" y="-598.5" type="none" scale="2.499067" name="cielo" alpha="0"/>
+	<sprite antialiasing="false" x="-1165.5" scroll="1" sprite="suelo" y="77.5" type="none" scale="2.497767" name="suelo" alpha="0"/>
+
+
+	<sprite scale="6.250527" name="kahoot_bg" x="-924.75" y="-871.5" sprite="kahoot_bg" alpha="0">
+		<anim name="idle" anim="kahoot_bg idle" x="0" y="0" loop="true" fps="24"/>
+	</sprite>
+
+
+	<sprite antialiasing="false" x="-1024" scroll="1" sprite="kahoot_game" y="-476" type="none" scale="3.75" name="kahoot_game" alpha="0"/>
+
+	<sprite antialiasing="false" x="-1000" scroll="1" sprite="fondo_pov" y="-350" type="none" scale="2.375" name="pov" alpha="0"/>
+
+	<sprite antialiasing="false" x="-832" scroll="1" sprite="linux" y="-380" type="none" scale="3.75" name="linux" alpha="0"/>
+
+
+	<sprite antialiasing="false" x="-700" scroll="1" sprite="sans" y="-900" type="none" scale="1" name="sans" alpha="0"/>
+
+	<dad camxoffset="0" x="-850" camyoffset="50" y="-330"/>
+	<girlfriend x="-350" y="-400"/>
+	<boyfriend camxoffset="-220" x="-100" camyoffset="20" y="-250"/>
+
+	<sprite antialiasing="false" name="staticsprite" x="-696.5" y="-337" sprite="static" scale="13.753358" alpha="0">
+		<anim name="idle" anim="static" x="0" y="0" loop="true" fps="24"/>
+	</sprite>
+
+	<sprite antialiasing="false" x="1700" scroll="0" sprite="popup" y="1278" type="none" scale=".25" name="sanspopup" alpha="1"/>
+
+
+</stage>

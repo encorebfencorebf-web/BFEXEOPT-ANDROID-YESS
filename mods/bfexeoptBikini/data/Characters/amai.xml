@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character y="600" x="599.96" scale="2.499862" holdTime="6.1" camx="-460" icon="icon-micsponge" sprite="amai" camy="-470" color="#F78093">
+	<anim loop="true" x="192.02" fps="24" y="320" anim="amai idle" name="amai"/>
+</character>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bibbisprites.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bibbidle0000" x="0" y="0" width="356" height="328" pivotX="0" pivotY="0"/>
+	<SubTexture name="bibbidle0001" x="356" y="0" width="286" height="328" frameX="-35" frameY="0" frameWidth="356" frameHeight="328"/>
+	<SubTexture name="bibeft0000" x="642" y="0" width="356" height="346" pivotX="0" pivotY="18"/>
+	<SubTexture name="bibeft0001" x="0" y="346" width="295" height="346" frameX="-26" frameY="0" frameWidth="356" frameHeight="346"/>
+	<SubTexture name="bibextra0000" x="295" y="346" width="417" height="328" pivotX="51" pivotY="0"/>
+	<SubTexture name="bibextra0001" x="0" y="692" width="417" height="328"/>
+	<SubTexture name="bibown0000" x="417" y="692" width="356" height="328" pivotX="0" pivotY="0"/>
+	<SubTexture name="bibown0001" x="0" y="1020" width="286" height="328" frameX="-35" frameY="0" frameWidth="356" frameHeight="328"/>
+	<SubTexture name="bibright0000" x="286" y="1020" width="356" height="328" pivotX="0" pivotY="0"/>
+	<SubTexture name="bibright0001" x="642" y="1020" width="286" height="328" frameX="-35" frameY="0" frameWidth="356" frameHeight="328"/>
+	<SubTexture name="bibup0000" x="0" y="1348" width="356" height="350" pivotX="0" pivotY="22"/>
+	<SubTexture name="bibup0001" x="356" y="1348" width="286" height="350" frameX="-35" frameY="0" frameWidth="356" frameHeight="350"/>
+</TextureAtlas>

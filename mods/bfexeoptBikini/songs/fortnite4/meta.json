@@ -1,0 +1,15 @@
+{
+	"color": "#000000",
+	"customGameOver": "fortnite",
+	"opponentModeAllowed": false,
+	"icon": "nothing",
+	"difficulties": [
+		"normal"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Fortnite4",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 190
+}

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="spongelord.png">
+	
+	
+	<SubTexture name="spongelord0000" x="2" y="2" width="261" height="170" pivotX="438.4" pivotY="175.2" />
+	<SubTexture name="spongelord0001" x="2" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0002" x="265" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0003" x="265" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0004" x="528" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0005" x="528" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0006" x="528" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0007" x="791" y="2" width="262" height="170" />
+	<SubTexture name="spongelord0008" x="791" y="2" width="262" height="170" />
+	<SubTexture name="spongelord0009" x="1055" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0010" x="1055" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0011" x="1318" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0012" x="1318" y="2" width="261" height="170" />
+	<SubTexture name="spongelord0013" x="2" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0014" x="2" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0015" x="265" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0016" x="265" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0017" x="528" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0018" x="528" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0019" x="528" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0020" x="791" y="174" width="262" height="169" />
+	<SubTexture name="spongelord0021" x="791" y="174" width="262" height="169" />
+	<SubTexture name="spongelord0022" x="1055" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0023" x="1055" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0024" x="1318" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0025" x="1318" y="174" width="261" height="169" />
+	<SubTexture name="spongelord0026" x="2" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0027" x="2" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0028" x="265" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0029" x="265" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0030" x="528" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0031" x="528" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0032" x="528" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0033" x="791" y="345" width="262" height="170" />
+	<SubTexture name="spongelord0034" x="791" y="345" width="262" height="170" />
+	<SubTexture name="spongelord0035" x="791" y="345" width="262" height="170" />
+	<SubTexture name="spongelord0036" x="791" y="345" width="262" height="170" />
+	<SubTexture name="spongelord0037" x="1055" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0038" x="1055" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0039" x="1318" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0040" x="1318" y="345" width="261" height="170" />
+	<SubTexture name="spongelord0041" x="2" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0042" x="2" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0043" x="265" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0044" x="265" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0045" x="265" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0046" x="528" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0047" x="528" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0048" x="528" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0049" x="528" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0050" x="528" y="517" width="261" height="169" />
+	<SubTexture name="spongelord0051" x="791" y="517" width="262" height="169" />
+	<SubTexture name="spongelord0052" x="791" y="517" width="262" height="169" />
+</TextureAtlas>

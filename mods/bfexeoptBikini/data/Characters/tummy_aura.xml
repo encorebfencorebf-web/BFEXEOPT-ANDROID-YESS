@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="1425" y="10" sprite="TPM/tummyaura" flipX="true" camx="130" camy="20" isPlayer="true" icon="icon-tummy" color="#F99E42" holdTime="6.1">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" y="7"/>
+	<anim name="singLEFT" anim="left" x="1"/>
+	<anim name="singRIGHT" anim="right"/>
+	<anim name="singDOWN" anim="down" x="2"/>
+</character>

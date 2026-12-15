@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.4 BETA https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="hand_suegras.png" width="328" height="392" spritePadding="3" borderPadding="1">
+	<SubTexture name="hand0000" x="1" y="1" width="326" height="194" frameX="0" frameY="0" frameWidth="326" frameHeight="194"/>
+	<SubTexture name="hand0001" x="1" y="1" width="326" height="194" frameX="0" frameY="0" frameWidth="326" frameHeight="194"/>
+	<SubTexture name="hand0002" x="1" y="1" width="326" height="194" frameX="0" frameY="0" frameWidth="326" frameHeight="194"/>
+	<SubTexture name="hand0003" x="1" y="1" width="326" height="194" frameX="0" frameY="0" frameWidth="326" frameHeight="194"/>
+	<SubTexture name="hand0004" x="1" y="198" width="326" height="193" frameX="0" frameY="-1" frameWidth="326" frameHeight="194"/>
+	<SubTexture name="hand0005" x="1" y="198" width="326" height="193" frameX="0" frameY="-1" frameWidth="326" frameHeight="194"/>
+	<SubTexture name="hand0006" x="1" y="198" width="326" height="193" frameX="0" frameY="-1" frameWidth="326" frameHeight="194"/>
+	<SubTexture name="hand0007" x="1" y="198" width="326" height="193" frameX="0" frameY="-1" frameWidth="326" frameHeight="194"/>
+</TextureAtlas>

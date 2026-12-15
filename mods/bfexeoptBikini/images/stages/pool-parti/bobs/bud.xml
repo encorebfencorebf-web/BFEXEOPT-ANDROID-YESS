@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bud.png">
+	
+	
+	<SubTexture name="bud0000" x="2" y="2" width="150" height="151" pivotX="171" pivotY="274" />
+	<SubTexture name="bud0001" x="2" y="2" width="150" height="151" />
+	<SubTexture name="bud0002" x="2" y="2" width="150" height="151" />
+	<SubTexture name="bud0003" x="154" y="2" width="149" height="151" />
+	<SubTexture name="bud0004" x="154" y="2" width="149" height="151" />
+	<SubTexture name="bud0005" x="154" y="2" width="149" height="151" />
+	<SubTexture name="bud0006" x="305" y="2" width="150" height="151" />
+	<SubTexture name="bud0007" x="305" y="2" width="150" height="151" />
+	<SubTexture name="bud0008" x="305" y="2" width="150" height="151" />
+	<SubTexture name="bud0009" x="457" y="2" width="149" height="151" />
+	<SubTexture name="bud0010" x="457" y="2" width="149" height="151" />
+	<SubTexture name="bud0011" x="457" y="2" width="149" height="151" />
+	<SubTexture name="bud0012" x="608" y="2" width="150" height="151" />
+	<SubTexture name="bud0013" x="608" y="2" width="150" height="151" />
+	<SubTexture name="bud0014" x="608" y="2" width="150" height="151" />
+	<SubTexture name="bud0015" x="2" y="155" width="150" height="151" />
+	<SubTexture name="bud0016" x="2" y="155" width="150" height="151" />
+	<SubTexture name="bud0017" x="2" y="155" width="150" height="151" />
+	<SubTexture name="bud0018" x="154" y="155" width="149" height="151" />
+	<SubTexture name="bud0019" x="154" y="155" width="149" height="151" />
+	<SubTexture name="bud0020" x="154" y="155" width="149" height="151" />
+	<SubTexture name="bud0021" x="457" y="2" width="149" height="151" />
+	<SubTexture name="bud0022" x="457" y="2" width="149" height="151" />
+	<SubTexture name="bud0023" x="457" y="2" width="149" height="151" />
+	<SubTexture name="bud0024" x="305" y="155" width="150" height="151" />
+	<SubTexture name="bud0025" x="305" y="155" width="150" height="151" />
+	<SubTexture name="bud0026" x="457" y="155" width="149" height="151" />
+	<SubTexture name="bud0027" x="457" y="155" width="149" height="151" />
+	<SubTexture name="bud0028" x="608" y="155" width="150" height="151" />
+	<SubTexture name="bud0029" x="608" y="155" width="150" height="151" />
+	<SubTexture name="bud0030" x="2" y="308" width="150" height="151" />
+	<SubTexture name="bud0031" x="2" y="308" width="150" height="151" />
+	<SubTexture name="bud0032" x="154" y="308" width="149" height="151" />
+	<SubTexture name="bud0033" x="154" y="308" width="149" height="151" />
+	<SubTexture name="bud0034" x="154" y="308" width="149" height="151" />
+	<SubTexture name="bud0035" x="305" y="308" width="150" height="151" />
+	<SubTexture name="bud0036" x="305" y="308" width="150" height="151" />
+	<SubTexture name="bud0037" x="305" y="308" width="150" height="151" />
+	<SubTexture name="bud0038" x="457" y="308" width="149" height="151" />
+	<SubTexture name="bud0039" x="457" y="308" width="149" height="151" />
+	<SubTexture name="bud0040" x="457" y="308" width="149" height="151" />
+	<SubTexture name="bud0041" x="608" y="308" width="150" height="151" />
+	<SubTexture name="bud0042" x="608" y="308" width="150" height="151" />
+	<SubTexture name="bud0043" x="608" y="308" width="150" height="151" />
+	<SubTexture name="bud0044" x="2" y="461" width="150" height="152" />
+	<SubTexture name="bud0045" x="2" y="461" width="150" height="152" />
+	<SubTexture name="bud0046" x="2" y="461" width="150" height="152" />
+	<SubTexture name="bud0047" x="154" y="461" width="149" height="152" />
+	<SubTexture name="bud0048" x="154" y="461" width="149" height="152" />
+	<SubTexture name="bud0049" x="154" y="461" width="149" height="152" />
+	<SubTexture name="bud0050" x="305" y="461" width="150" height="152" />
+	<SubTexture name="bud0051" x="305" y="461" width="150" height="152" />
+	<SubTexture name="bud0052" x="305" y="461" width="150" height="152" />
+	<SubTexture name="bud0053" x="608" y="308" width="150" height="151" />
+	<SubTexture name="bud0054" x="608" y="308" width="150" height="151" />
+	<SubTexture name="bud0055" x="608" y="308" width="150" height="151" />
+	<SubTexture name="bud0056" x="457" y="461" width="149" height="152" />
+	<SubTexture name="bud0057" x="457" y="461" width="149" height="152" />
+	<SubTexture name="bud0058" x="608" y="461" width="150" height="152" />
+	<SubTexture name="bud0059" x="608" y="461" width="150" height="152" />
+	<SubTexture name="bud0060" x="2" y="615" width="150" height="151" />
+	<SubTexture name="bud0061" x="2" y="615" width="150" height="151" />
+	<SubTexture name="bud0062" x="154" y="615" width="149" height="151" />
+	<SubTexture name="bud0063" x="154" y="615" width="149" height="151" />
+</TextureAtlas>

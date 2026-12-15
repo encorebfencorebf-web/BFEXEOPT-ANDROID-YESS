@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" x="44.32" camx="-230" icon="icon-squid2" y="45.43" camy="230" isPlayer="true" flipX="true" color="#A8D8CD" gameOverChar="squidwirdy_dead" holdTime="6.1" sprite="newsquidwirdy">
+	<anim x="0" loop="true" anim="idle" y="-8" fps="24" name="idle"/>
+
+
+	<anim x="-10.4" loop="false" anim="up" y="-2.4" fps="24" name="singUP"/>
+
+
+	<anim x="29.19" loop="false" anim="left" y="-25.99" fps="24" name="singLEFT"/>
+
+
+	<anim x="16.4" loop="false" anim="right" y="-23.19" fps="24" name="singRIGHT"/>
+
+
+	<anim x="-8" loop="false" anim="down" y="-54.79" fps="24" name="singDOWN"/>
+
+
+</character>

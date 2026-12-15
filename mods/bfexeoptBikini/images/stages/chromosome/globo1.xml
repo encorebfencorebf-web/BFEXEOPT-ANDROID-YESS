@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="globo1.png">
+	
+	
+	<SubTexture name="globo10000" x="16" y="16" width="145" height="354" />
+	<SubTexture name="globo10001" x="16" y="16" width="145" height="354" />
+	<SubTexture name="globo10002" x="16" y="16" width="145" height="354" />
+	<SubTexture name="globo10003" x="16" y="16" width="145" height="354" />
+	<SubTexture name="globo10004" x="177" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10005" x="177" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10006" x="177" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10007" x="177" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10008" x="338" y="16" width="144" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10009" x="338" y="16" width="144" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10010" x="338" y="16" width="144" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10011" x="338" y="16" width="144" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10012" x="498" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10013" x="498" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10014" x="498" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+	<SubTexture name="globo10015" x="498" y="16" width="145" height="353" frameX="0" frameY="0" frameWidth="144.8309" frameHeight="354.0454" />
+</TextureAtlas>

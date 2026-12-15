@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bigbob.png">
+	
+	
+	<SubTexture name="idle0000" x="2" y="2" width="1462" height="801" pivotX="1828.65" pivotY="1996.85" />
+	<SubTexture name="idle0001" x="2" y="2" width="1462" height="801" />
+	<SubTexture name="idle0002" x="2" y="2" width="1462" height="801" />
+	<SubTexture name="idle0003" x="2" y="2" width="1462" height="801" />
+	<SubTexture name="idle0004" x="2" y="2" width="1462" height="801" />
+	<SubTexture name="idle0005" x="2" y="805" width="1462" height="800" />
+	<SubTexture name="idle0006" x="2" y="805" width="1462" height="800" />
+	<SubTexture name="idle0007" x="2" y="805" width="1462" height="800" />
+	<SubTexture name="idle0008" x="2" y="805" width="1462" height="800" />
+	<SubTexture name="idle0009" x="2" y="805" width="1462" height="800" />
+</TextureAtlas>

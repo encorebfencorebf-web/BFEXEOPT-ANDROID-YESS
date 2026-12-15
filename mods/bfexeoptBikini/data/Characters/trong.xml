@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.499936" x="-77.42" y="-376.69" sprite="trytrong/trong" icon="icon-brothers" color="#CC0033" holdTime="6.1" camx="-100" camy="50">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="34.4" y="225.59" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="60.41" y="-57.6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-20.48" y="-18.08" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="28.06" y="10" fps="24" loop="false"/>
+	<anim name="que" anim="que" x="22" y="-64" fps="24" loop="true"/>
+	<anim name="golpe" anim="golpe" x="159.62" y="312.78" fps="24" loop="false"/>
+</character>

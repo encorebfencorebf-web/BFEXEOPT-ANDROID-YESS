@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="juan_jose.png"><SubTexture name="idle0000" x="1443" y="1021" width="713" height="832" frameX="-828" frameY="-237" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="up0000" x="0" y="0" width="585" height="1021" frameX="-942" frameY="-48" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="down0000" x="585" y="0" width="616" height="898" frameX="-924" frameY="-171" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="pensative0000" x="1201" y="0" width="531" height="876" frameX="-939" frameY="-193" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="magic0000" x="1732" y="0" width="626" height="859" frameX="-868" frameY="-210" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="epa0000" x="682" y="1021" width="761" height="849" frameX="-850" frameY="-220" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="right0000" x="0" y="1021" width="682" height="852" frameX="-904" frameY="-217" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

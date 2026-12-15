@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character y="117.92" x="207.33" sprite="babidi" scale="3.000733" antialiasing="false" camx="-160" camy="250" icon="icon-bobdoll" color="#FFD420" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="-25.99" y="101.18" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="129.97" y="-57.99" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-55.99" y="-37.99" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-2" y="-147.96" fps="24" loop="false"/>
+	<anim name="notlooking" anim="notlooking" x="-4.4" y="-17.2" fps="24" loop="true"/>
+	<anim name="void" anim="looking" x="50.39" y="-9.2" fps="15" loop="false"/>
+</character>

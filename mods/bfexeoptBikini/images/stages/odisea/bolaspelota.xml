@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bolaspelota.png" width="4464" height="1247" spritePadding="3" borderPadding="1">
+	<SubTexture name="caer0000" x="1152" y="437" width="38" height="46" rotated="true" frameX="-188.0421" frameY="-308.5237" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0001" x="1114" y="437" width="37" height="53" frameX="-254.8571" frameY="-371.749" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0002" x="1217" y="437" width="24" height="27" rotated="true" frameX="-292.4655" frameY="-431.7731" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0003" x="1217" y="465" width="25" height="27" rotated="true" frameX="-300.8674" frameY="-417.3673" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0004" x="1224" y="179" width="25" height="27" rotated="true" frameX="-316.4709" frameY="-396.5589" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0005" x="1224" y="207" width="25" height="27" rotated="true" frameX="-330.474" frameY="-389.3561" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0006" x="1243" y="437" width="24" height="27" rotated="true" frameX="-339.276" frameY="-388.1556" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0007" x="1243" y="437" width="24" height="27" rotated="true" frameX="-339.276" frameY="-388.1556" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0008" x="1243" y="465" width="24" height="27" rotated="true" frameX="-348.8781" frameY="-389.7562" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0009" x="1268" y="412" width="25" height="27" rotated="true" frameX="-372.8835" frameY="-406.1628" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0010" x="1250" y="179" width="24" height="27" rotated="true" frameX="-386.8866" frameY="-428.5718" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0011" x="1191" y="437" width="25" height="28" rotated="true" frameX="-395.2885" frameY="-416.567" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0012" x="1191" y="437" width="25" height="28" rotated="true" frameX="-395.2885" frameY="-416.567" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0013" x="1250" y="207" width="24" height="27" rotated="true" frameX="-398.8893" frameY="-415.7666" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0014" x="1275" y="179" width="25" height="27" rotated="true" frameX="-402.0901" frameY="-416.1668" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0015" x="1275" y="207" width="25" height="27" rotated="true" frameX="-408.8916" frameY="-420.1684" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0016" x="1301" y="179" width="24" height="27" rotated="true" frameX="-415.293" frameY="-429.3721" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0017" x="1301" y="179" width="24" height="27" rotated="true" frameX="-415.293" frameY="-429.3721" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0018" x="1301" y="207" width="24" height="27" rotated="true" frameX="-428.496" frameY="-424.9703" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0019" x="1301" y="207" width="24" height="27" rotated="true" frameX="-428.496" frameY="-424.9703" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0020" x="1327" y="179" width="24" height="27" rotated="true" frameX="-438.0981" frameY="-428.9719" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0021" x="1327" y="179" width="24" height="27" rotated="true" frameX="-438.0981" frameY="-428.9719" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0022" x="1191" y="466" width="25" height="27" rotated="true" frameX="-448.1004" frameY="-428.5718" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0023" x="1191" y="466" width="25" height="27" rotated="true" frameX="-448.1004" frameY="-428.5718" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0024" x="1229" y="412" width="26" height="24" frameX="-452.1013" frameY="-428.9719" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0025" x="1229" y="412" width="26" height="24" frameX="-452.1013" frameY="-428.9719" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0026" x="544" y="0" width="147" height="279" rotated="true" frameX="-199.2446" frameY="-314.1259" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0027" x="0" y="349" width="282" height="147" frameX="-199.2446" frameY="-314.1259" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0028" x="0" y="349" width="282" height="147" frameX="-199.2446" frameY="-314.1259" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0029" x="894" y="0" width="123" height="261" rotated="true" frameX="-220.0493" frameY="-340.5365" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0030" x="770" y="0" width="123" height="263" rotated="true" frameX="-220.0493" frameY="-340.5365" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0031" x="770" y="0" width="123" height="263" rotated="true" frameX="-220.0493" frameY="-340.5365" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0032" x="967" y="262" width="146" height="222" rotated="true" frameX="-260.4583" frameY="-317.3272" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0033" x="967" y="262" width="146" height="222" rotated="true" frameX="-260.4583" frameY="-317.3272" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0034" x="967" y="262" width="146" height="222" rotated="true" frameX="-260.4583" frameY="-317.3272" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0035" x="967" y="262" width="146" height="222" rotated="true" frameX="-260.4583" frameY="-317.3272" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0036" x="543" y="294" width="148" height="205" rotated="true" frameX="-277.2621" frameY="-315.3264" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0037" x="543" y="294" width="148" height="205" rotated="true" frameX="-277.2621" frameY="-315.3264" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0038" x="543" y="294" width="148" height="205" rotated="true" frameX="-277.2621" frameY="-315.3264" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0039" x="1358" y="177" width="119" height="174" rotated="true" frameX="-307.6689" frameY="-337.7354" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0040" x="1358" y="177" width="119" height="174" rotated="true" frameX="-307.6689" frameY="-337.7354" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0041" x="1358" y="177" width="119" height="174" rotated="true" frameX="-307.6689" frameY="-337.7354" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0042" x="1358" y="177" width="119" height="174" rotated="true" frameX="-307.6689" frameY="-337.7354" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0043" x="1358" y="177" width="119" height="174" rotated="true" frameX="-307.6689" frameY="-337.7354" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0044" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0045" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0046" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0047" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0048" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0049" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0050" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0051" x="1224" y="0" width="127" height="178" rotated="true" frameX="-304.4682" frameY="-333.3336" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0052" x="1352" y="0" width="125" height="176" rotated="true" frameX="-306.8687" frameY="-334.9342" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0053" x="1352" y="0" width="125" height="176" rotated="true" frameX="-306.8687" frameY="-334.9342" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0054" x="1352" y="0" width="125" height="176" rotated="true" frameX="-306.8687" frameY="-334.9342" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0055" x="1352" y="0" width="125" height="176" rotated="true" frameX="-306.8687" frameY="-334.9342" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0056" x="1229" y="235" width="128" height="176" rotated="true" frameX="-306.4686" frameY="-332.1331" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0057" x="1229" y="235" width="128" height="176" rotated="true" frameX="-306.4686" frameY="-332.1331" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0058" x="1229" y="235" width="128" height="176" rotated="true" frameX="-306.4686" frameY="-332.1331" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0059" x="1229" y="235" width="128" height="176" rotated="true" frameX="-306.4686" frameY="-332.1331" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0060" x="1229" y="235" width="128" height="176" rotated="true" frameX="-306.4686" frameY="-332.1331" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0061" x="1478" y="177" width="130" height="172" rotated="true" frameX="-308.8692" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0062" x="1478" y="177" width="130" height="172" rotated="true" frameX="-308.8692" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0063" x="1478" y="177" width="130" height="172" rotated="true" frameX="-308.8692" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0064" x="1478" y="177" width="130" height="172" rotated="true" frameX="-308.8692" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0065" x="1478" y="177" width="130" height="172" rotated="true" frameX="-308.8692" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0066" x="1478" y="177" width="130" height="172" rotated="true" frameX="-308.8692" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0067" x="1478" y="177" width="130" height="172" rotated="true" frameX="-308.8692" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0068" x="1478" y="0" width="130" height="164" rotated="true" frameX="-309.2693" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0069" x="1478" y="0" width="130" height="164" rotated="true" frameX="-309.2693" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0070" x="1478" y="0" width="130" height="164" rotated="true" frameX="-309.2693" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0071" x="1478" y="0" width="130" height="164" rotated="true" frameX="-309.2693" frameY="-330.5325" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0072" x="283" y="327" width="121" height="164" rotated="true" frameX="-305.6685" frameY="-342.9374" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0073" x="283" y="327" width="121" height="164" rotated="true" frameX="-305.6685" frameY="-342.9374" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0074" x="283" y="327" width="121" height="164" rotated="true" frameX="-305.6685" frameY="-342.9374" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0075" x="1497" y="350" width="141" height="147" rotated="true" frameX="-309.2693" frameY="-322.1291" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0076" x="1639" y="0" width="147" height="140" frameX="-309.6694" frameY="-322.5293" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0077" x="1497" y="350" width="141" height="147" rotated="true" frameX="-309.2693" frameY="-322.1291" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0078" x="1639" y="0" width="147" height="140" frameX="-309.6694" frameY="-322.5293" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0079" x="1497" y="350" width="141" height="147" rotated="true" frameX="-309.2693" frameY="-322.1291" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0080" x="1639" y="0" width="147" height="140" frameX="-309.6694" frameY="-322.5293" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0081" x="1497" y="350" width="141" height="147" rotated="true" frameX="-309.2693" frameY="-322.1291" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0082" x="1639" y="0" width="147" height="140" frameX="-309.6694" frameY="-322.5293" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0083" x="1497" y="350" width="141" height="147" rotated="true" frameX="-309.2693" frameY="-322.1291" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0084" x="1639" y="0" width="147" height="140" frameX="-309.6694" frameY="-322.5293" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0085" x="1358" y="353" width="138" height="144" frameX="-310.0694" frameY="-313.7257" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0086" x="1358" y="353" width="138" height="144" frameX="-310.0694" frameY="-313.7257" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0087" x="1639" y="380" width="130" height="107" frameX="-319.2715" frameY="-342.1371" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0088" x="1639" y="380" width="130" height="107" frameX="-319.2715" frameY="-342.1371" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0089" x="1639" y="252" width="132" height="127" rotated="true" frameX="-308.4691" frameY="-319.7281" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0090" x="1639" y="252" width="132" height="127" rotated="true" frameX="-308.4691" frameY="-319.7281" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0091" x="1639" y="252" width="132" height="127" rotated="true" frameX="-308.4691" frameY="-319.7281" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0092" x="1639" y="142" width="141" height="109" frameX="-292.0654" frameY="-340.5365" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0093" x="1639" y="142" width="141" height="109" frameX="-292.0654" frameY="-340.5365" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0094" x="1114" y="254" width="113" height="182" rotated="true" frameX="-232.8522" frameY="-362.5453" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0095" x="1114" y="254" width="113" height="182" rotated="true" frameX="-232.8522" frameY="-362.5453" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0096" x="405" y="305" width="137" height="182" rotated="true" frameX="-232.8522" frameY="-338.5357" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0097" x="405" y="305" width="137" height="182" rotated="true" frameX="-232.8522" frameY="-338.5357" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0098" x="692" y="281" width="139" height="195" rotated="true" frameX="-230.0515" frameY="-338.1355" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0099" x="692" y="281" width="139" height="195" rotated="true" frameX="-230.0515" frameY="-338.1355" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0100" x="692" y="281" width="139" height="195" rotated="true" frameX="-230.0515" frameY="-338.1355" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0101" x="832" y="264" width="133" height="224" rotated="true" frameX="-220.8495" frameY="-346.5389" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0102" x="832" y="264" width="133" height="224" rotated="true" frameX="-220.8495" frameY="-346.5389" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0103" x="1018" y="0" width="103" height="253" rotated="true" frameX="-220.8495" frameY="-377.3512" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0104" x="1122" y="0" width="101" height="249" rotated="true" frameX="-224.8504" frameY="-377.3512" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0105" x="692" y="0" width="77" height="279" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0106" x="692" y="0" width="77" height="279" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0107" x="466" y="0" width="77" height="293" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0108" x="466" y="0" width="77" height="293" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0109" x="388" y="0" width="77" height="303" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0110" x="388" y="0" width="77" height="303" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0111" x="311" y="0" width="76" height="311" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0112" x="311" y="0" width="76" height="311" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0113" x="233" y="0" width="77" height="326" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0114" x="233" y="0" width="77" height="326" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0115" x="156" y="0" width="76" height="340" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0116" x="156" y="0" width="76" height="340" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0117" x="78" y="0" width="76" height="345" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0118" x="78" y="0" width="76" height="345" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0119" x="78" y="0" width="76" height="345" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+	<SubTexture name="caer0120" x="0" y="0" width="77" height="347" rotated="true" frameX="-224.8504" frameY="-402.1612" frameWidth="1008.2258" frameHeight="592.2374" />
+</TextureAtlas>

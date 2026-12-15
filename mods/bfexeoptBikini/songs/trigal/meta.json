@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "nothing",
+	"difficulties": [
+		"hard"
+	],
+	"color": "#FFFFFF",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "El trigal",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 100
+}

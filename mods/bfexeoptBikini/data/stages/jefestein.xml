@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/jefestein/" zoom="0.5" name="jeff_bg">
+	<girlfriend camxoffset="0" x="-1113" camyoffset="0" y="-443"/>
+	<combo/>
+	<sprite scale="2.499853" x="-840" scrolly="0.9" sprite="forest" y="-605.5" name="forest" scrollx="0.9"/>
+	<sprite scale="6.259194" x="-353.5" name="ground" sprite="ground" y="350"/>
+	<dad scale="0.8" x="-792" y="-144"/>
+	<boyfriend scale="0.8" x="198" y="-242"/>
+	<sprite scale="2.5" scrolly="1.1" x="-920.5" sprite="foreground1" y="564" scrollx="1.1" name="foreground1"/>
+	<sprite scale="6.249322" scrolly="1.15" x="-735.5" sprite="foreground2" y="-287.5" scrollx="1.15" name="foreground2"/>
+	<sprite scrolly="0" x="0" sprite="blackcover" y="0" scrollx="0" scale="500" name="blackOverlay"/>
+	<sprite scrolly="0" x="82" y="94" sprite="EBdRdF" alpha="0" zoomfactor="0" scrollx="0" name="epicas"/>
+</stage>

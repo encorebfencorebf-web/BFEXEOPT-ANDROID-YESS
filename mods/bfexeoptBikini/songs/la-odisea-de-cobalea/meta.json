@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "nothing",
+	"difficulties": [
+		"hard"
+	],
+	"color": "#FFFFFF",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "la-odisea-de-cobalea",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 134
+}

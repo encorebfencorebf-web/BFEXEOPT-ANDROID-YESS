@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="goomba.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="goomba0000" x="4" y="4" width="481" height="262"/>
+	<SubTexture name="goomba0001" x="4" y="4" width="481" height="262"/>
+	<SubTexture name="goomba0002" x="4" y="4" width="481" height="262"/>
+	<SubTexture name="goomba0003" x="525" y="4" width="466" height="261" frameX="-9" frameY="-1" frameWidth="481" frameHeight="262"/>
+	<SubTexture name="goomba0004" x="525" y="4" width="466" height="261" frameX="-9" frameY="-1" frameWidth="481" frameHeight="262"/>
+	<SubTexture name="goomba0005" x="525" y="4" width="466" height="261" frameX="-9" frameY="-1" frameWidth="481" frameHeight="262"/>
+	<SubTexture name="goomba0006" x="4" y="306" width="449" height="224" frameX="-17" frameY="-32" frameWidth="481" frameHeight="262"/>
+	<SubTexture name="goomba0007" x="493" y="306" width="468" height="216" frameX="-7" frameY="-38" frameWidth="481" frameHeight="262"/>
+	<SubTexture name="goomba0008" x="493" y="306" width="468" height="216" frameX="-7" frameY="-38" frameWidth="481" frameHeight="262"/>
+</TextureAtlas>

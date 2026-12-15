@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-stage>
+<stage>
+	<sprite scale="6.248664" x="251.93" scrolly="0.5" sprite="stages/poja/fondo" y="-34.41" zoomfactor="1.05" type="loop" name="fondo" scrollx="0.5"/>
+	<sprite scale="6.248712" x="616" scrolly="0.5" sprite="stages/poja/fondaco" y="378.76" type="loop" name="fondaco" scrollx="0.5"/>
+	<sprite scrolly="0.8" x="-182" y="66" sprite="stages/poja/background" scale="2.57607" scrollx="0.8" name="bg"/>
+	<sprite scale="2.499707" x="-123.5" y="384" sprite="stages/poja/suelo" name="suelo"/>
+	<sprite x="1832" y="1006" sprite="stages/poja/plataforma_shitno" scale="7.5" name="plataforma_shitno"/>
+	<sprite antialiasing="true" x="-804" sprite="stages/poja/rock" y="13" scale="3.125" type="loop" name="rock"/>
+	<dad x="510" y="385"/>
+	<sprite scale="6.252357" scrolly="1.3" x="395.5" y="218" sprite="stages/poja/foreground" zoomfactor="0.9" scrollx="1.3" name="foreground"/>
+	<bf x="1166" y="-454"/>
+	<gf x="820" y="250" zoomfactor="0" scrolly="0" scrollx="0"/>
+	<combo x="32" y="1069"/>
+	<sprite x="217.41" y="74.26" type="loop" zoomfactor="0" scale="1.675409" scrollx="0" name="mintos" scrolly="0" sprite="stages/poja/mintos" alpha="0"/>
+	<sprite x="-130" updateHitbox="true" y="-70" zoomfactor="0" scale="2" scrollx="0" name="black" scrolly="0" sprite="stages/rent_due/words/black"/>
+	<sprite x="-124" y="307" type="loop" zoomfactor="0" scale="1.5" scrollx="0" name="gris" antialiasing="false" scrolly="0" sprite="stages/poja/gris"/>
+	<sprite x="-200" y="367" type="loop" zoomfactor="0" scale="1.5" scrollx="0" name="poja" antialiasing="false" scrolly="0" sprite="stages/poja/poja"/>
+</stage>

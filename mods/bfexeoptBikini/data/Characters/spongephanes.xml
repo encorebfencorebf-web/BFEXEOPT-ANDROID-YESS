@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character y="305.08" x="291.34" scale="2.500153" sprite="spongephanes" icon="icon-spongephanes" color="#AA2899" holdTime="6.1">
+	<anim name="idle" anim="sponge_idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="sponge_up" x="7.2" y="80.81" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="sponge_left" x="98.78" y="10.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="sponge_right" x="-47.27" y="12.32" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="sponge_down" x="36.05" y="-12.4" fps="24" loop="false"/>
+	<anim name="scary" anim="sponge_scary" x="4" y="-62" fps="24" loop="true"/>
+</character>

@@ -1,0 +1,16 @@
+{
+	"shop":true,
+	"customValues": {},
+	"color": "#FFFFFF",
+	"opponentModeAllowed": false,
+	"icon": "nothing",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "redkiller",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 140
+}

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.501124" x="-66.6" y="-240.49" sprite="playa/tmk_pov" camx="-150" icon="icon-tmk" color="#AD0D00" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="-1.2" y="54" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="0.8" y="-1.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-1.28" y="-9.68" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-1.14" y="-10.4" fps="24" loop="false"/>
+</character>

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="tommy.png">
+	
+	
+	<SubTexture name="idle0000" x="1" y="1" width="84" height="180" />
+	<SubTexture name="idle0001" x="1" y="1" width="84" height="180" />
+	<SubTexture name="idle0002" x="1" y="1" width="84" height="180" />
+	<SubTexture name="idle0003" x="1" y="1" width="84" height="180" />
+	<SubTexture name="idle0004" x="1" y="1" width="84" height="180" />
+	<SubTexture name="idle0005" x="1" y="1" width="84" height="180" />
+	<SubTexture name="idle0006" x="91" y="1" width="84" height="180" frameX="0" frameY="0" frameWidth="83.9795" frameHeight="180.1758" />
+	<SubTexture name="idle0007" x="91" y="1" width="84" height="180" frameX="0" frameY="0" frameWidth="83.9795" frameHeight="180.1758" />
+	<SubTexture name="idle0008" x="91" y="1" width="84" height="180" frameX="0" frameY="0" frameWidth="83.9795" frameHeight="180.1758" />
+	<SubTexture name="idle0009" x="91" y="1" width="84" height="180" frameX="0" frameY="0" frameWidth="83.9795" frameHeight="180.1758" />
+	<SubTexture name="idle0010" x="91" y="1" width="84" height="180" frameX="0" frameY="0" frameWidth="83.9795" frameHeight="180.1758" />
+	<SubTexture name="idle0011" x="91" y="1" width="84" height="180" frameX="0" frameY="0" frameWidth="83.9795" frameHeight="180.1758" />
+	<SubTexture name="struggle0000" x="181" y="1" width="89" height="146" frameX="0" frameY="-28.0273" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0001" x="181" y="1" width="89" height="146" frameX="0" frameY="-28.0273" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0002" x="276" y="1" width="87" height="149" frameX="-23.9941" frameY="-26.4258" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0003" x="276" y="1" width="87" height="149" frameX="-23.9941" frameY="-26.4258" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0004" x="369" y="1" width="75" height="164" frameX="-10.7974" frameY="-19.2188" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0005" x="369" y="1" width="75" height="164" frameX="-10.7974" frameY="-19.2188" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0006" x="450" y="1" width="81" height="154" frameX="-22.7944" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0007" x="450" y="1" width="81" height="154" frameX="-22.7944" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0008" x="537" y="1" width="81" height="154" frameX="-11.5972" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0009" x="537" y="1" width="81" height="154" frameX="-11.5972" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0010" x="624" y="1" width="81" height="154" frameX="-19.1953" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0011" x="624" y="1" width="81" height="154" frameX="-19.1953" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0012" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0013" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0014" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0015" x="181" y="1" width="89" height="146" frameX="0" frameY="-28.0273" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0016" x="181" y="1" width="89" height="146" frameX="0" frameY="-28.0273" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0017" x="276" y="1" width="87" height="149" frameX="-23.9941" frameY="-26.4258" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0018" x="276" y="1" width="87" height="149" frameX="-23.9941" frameY="-26.4258" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0019" x="369" y="1" width="75" height="164" frameX="-10.7974" frameY="-19.2188" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0020" x="369" y="1" width="75" height="164" frameX="-10.7974" frameY="-19.2188" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0021" x="450" y="1" width="81" height="154" frameX="-22.7944" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0022" x="450" y="1" width="81" height="154" frameX="-22.7944" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0023" x="537" y="1" width="81" height="154" frameX="-11.5972" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0024" x="537" y="1" width="81" height="154" frameX="-11.5972" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0025" x="624" y="1" width="81" height="154" frameX="-19.1953" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0026" x="624" y="1" width="81" height="154" frameX="-19.1953" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0027" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0028" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0029" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0030" x="181" y="1" width="89" height="146" frameX="0" frameY="-28.0273" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0031" x="181" y="1" width="89" height="146" frameX="0" frameY="-28.0273" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0032" x="276" y="1" width="87" height="149" frameX="-23.9941" frameY="-26.4258" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0033" x="276" y="1" width="87" height="149" frameX="-23.9941" frameY="-26.4258" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0034" x="369" y="1" width="75" height="164" frameX="-10.7974" frameY="-19.2188" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0035" x="369" y="1" width="75" height="164" frameX="-10.7974" frameY="-19.2188" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0036" x="450" y="1" width="81" height="154" frameX="-22.7944" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0037" x="450" y="1" width="81" height="154" frameX="-22.7944" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0038" x="537" y="1" width="81" height="154" frameX="-11.5972" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0039" x="537" y="1" width="81" height="154" frameX="-11.5972" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0040" x="624" y="1" width="81" height="154" frameX="-19.1953" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0041" x="624" y="1" width="81" height="154" frameX="-19.1953" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0042" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0043" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0044" x="711" y="1" width="82" height="154" frameX="-15.1963" frameY="-24.0234" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0045" x="1" y="187" width="77" height="193" frameX="-18.3955" frameY="0" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0046" x="1" y="187" width="77" height="193" frameX="-18.3955" frameY="0" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0047" x="1" y="187" width="77" height="193" frameX="-18.3955" frameY="0" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0048" x="84" y="187" width="83" height="181" frameX="-14.7964" frameY="-6.0059" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0049" x="84" y="187" width="83" height="181" frameX="-14.7964" frameY="-6.0059" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0050" x="84" y="187" width="83" height="181" frameX="-14.7964" frameY="-6.0059" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0051" x="84" y="187" width="83" height="181" frameX="-14.7964" frameY="-6.0059" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0052" x="84" y="187" width="83" height="181" frameX="-14.7964" frameY="-6.0059" frameWidth="110.7729" frameHeight="192.5879" />
+	<SubTexture name="struggle0053" x="84" y="187" width="83" height="181" frameX="-14.7964" frameY="-6.0059" frameWidth="110.7729" frameHeight="192.5879" />
+</TextureAtlas>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="210.63" x="212.43" scale="2.500611" sprite="sirope/castleknight" camx="-647" camy="-171" icon="isaacicon1" color="#41A0FF" holdTime="6.1">
+	<anim name="idle" anim="knightidle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="knightup" x="-0.4" y="1.2" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="knightright" x="-2.4" y="1.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="knightleft" x="-2.4" y="0.8" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="knightdown" x="-2.4" y="0.4" fps="24" loop="false"/>
+</character>

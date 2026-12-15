@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="suelo.png">
+	
+	
+	<SubTexture name="suelo0000" x="2" y="2" width="1410" height="426" frameX="0" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0001" x="2" y="2" width="1410" height="426" frameX="0" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0002" x="2" y="2" width="1410" height="426" frameX="0" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0003" x="2" y="2" width="1410" height="426" frameX="0" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0004" x="2" y="430" width="1391" height="430" frameX="-26.7935" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0005" x="2" y="430" width="1391" height="430" frameX="-26.7935" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0006" x="2" y="430" width="1391" height="430" frameX="-26.7935" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0007" x="2" y="430" width="1391" height="430" frameX="-26.7935" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0008" x="2" y="862" width="1396" height="428" frameX="-27.9932" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0009" x="2" y="862" width="1396" height="428" frameX="-27.9932" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0010" x="2" y="862" width="1396" height="428" frameX="-27.9932" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+	<SubTexture name="suelo0011" x="2" y="862" width="1396" height="428" frameX="-27.9932" frameY="0" frameWidth="1424.4521" frameHeight="430.2949" />
+</TextureAtlas>

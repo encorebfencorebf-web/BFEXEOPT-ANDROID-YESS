@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="mcqueen.png">
+	
+	
+	<SubTexture name="mcqueen0000" x="2" y="2" width="160" height="301" frameX="0" frameY="0" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0001" x="2" y="2" width="160" height="301" frameX="0" frameY="0" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0002" x="2" y="2" width="160" height="301" frameX="0" frameY="0" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0003" x="2" y="2" width="160" height="301" frameX="0" frameY="0" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0004" x="163" y="2" width="160" height="304" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0005" x="163" y="2" width="160" height="304" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0006" x="163" y="2" width="160" height="304" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0007" x="163" y="2" width="160" height="304" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0008" x="324" y="2" width="159" height="299" frameX="-0.7998" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0009" x="324" y="2" width="159" height="299" frameX="-0.7998" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0010" x="324" y="2" width="159" height="299" frameX="-0.7998" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0011" x="324" y="2" width="159" height="299" frameX="-0.7998" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0012" x="485" y="2" width="160" height="299" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0013" x="485" y="2" width="160" height="299" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0014" x="485" y="2" width="160" height="299" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+	<SubTexture name="mcqueen0015" x="485" y="2" width="160" height="299" frameX="-0.3999" frameY="-0.4004" frameWidth="159.9609" frameHeight="304.6973" />
+</TextureAtlas>

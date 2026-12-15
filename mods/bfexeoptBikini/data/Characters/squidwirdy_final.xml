@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character scale="5.001221" x="232.32" y="136.63" sprite="squidwirdyfinal" flipX="true" camx="600" camy="-35" isPlayer="true" icon="icon-squid3" color="#00CC66" gameOverChar="squidwirdy_dead" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="-63.58" y="35.59" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="1.2" y="-7.6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-24.39" y="-22.39" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-10.8" y="-46.79" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="umiss" x="4.8" y="-4.4" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="fiff_bf lmiss" x="1.2" y="-1.6" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="fiff_bf rmiss" x="0" y="0.4" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="fiff_bf dmiss" x="-5.6" y="-5.2" fps="24" loop="false"/>
+</character>

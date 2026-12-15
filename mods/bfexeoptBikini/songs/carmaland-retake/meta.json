@@ -1,0 +1,15 @@
+{
+	"color": "#FFFFFF",
+	"customGameOver": "credits",
+	"opponentModeAllowed": false,
+	"icon": "Nothing",
+	"difficulties": [
+		"hard"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Carmaland",
+	"beatsPerMeasure": 4,
+	"needsVoices": false,
+	"bpm": 117
+}

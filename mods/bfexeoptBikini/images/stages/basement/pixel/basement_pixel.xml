@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="basement_pixel.png">
+<SubTexture name="basement_pixel basement0000" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0001" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0002" x="490" y="0" width="489" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0003" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0004" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0005" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0006" x="0" y="275" width="490" height="276" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0007" x="490" y="275" width="489" height="276" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0008" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0009" x="0" y="551" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0010" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0011" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0012" x="490" y="0" width="489" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0013" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0014" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0015" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0016" x="490" y="551" width="489" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0017" x="979" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0018" x="979" y="275" width="490" height="276" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0019" x="979" y="551" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0020" x="0" y="0" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+<SubTexture name="basement_pixel basement0021" x="0" y="826" width="490" height="275" frameX="0" frameY="0" frameWidth="489.6667" frameHeight="275.25" />
+</TextureAtlas>

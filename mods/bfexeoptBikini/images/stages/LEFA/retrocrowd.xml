@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="retrocrowd.png"><SubTexture name="retrocrowd idle0000" x="0" y="377" width="1346" height="375" frameX="-153" frameY="-2398" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0001" x="0" y="377" width="1346" height="375" frameX="-153" frameY="-2398" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0002" x="0" y="377" width="1346" height="375" frameX="-153" frameY="-2398" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0003" x="0" y="377" width="1346" height="375" frameX="-153" frameY="-2398" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0004" x="0" y="377" width="1346" height="375" frameX="-153" frameY="-2398" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0005" x="0" y="0" width="1347" height="377" frameX="-153" frameY="-2396" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0006" x="0" y="0" width="1347" height="377" frameX="-153" frameY="-2396" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0007" x="0" y="0" width="1347" height="377" frameX="-153" frameY="-2396" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0008" x="0" y="0" width="1347" height="377" frameX="-153" frameY="-2396" frameWidth="1704" frameHeight="3006" />
+<SubTexture name="retrocrowd idle0009" x="0" y="0" width="1347" height="377" frameX="-153" frameY="-2396" frameWidth="1704" frameHeight="3006" />
+</TextureAtlas>

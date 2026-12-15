@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="animao.png">
+	
+	
+	<SubTexture name="animaoo0000" x="1" y="1" width="627" height="349" frameX="-10.8823" frameY="-5.4412" frameWidth="651.1791" frameHeight="361.0371" />
+	<SubTexture name="animaoo0001" x="1" y="1" width="627" height="349" frameX="-10.8823" frameY="-5.4412" frameWidth="651.1791" frameHeight="361.0371" />
+	<SubTexture name="animaoo0002" x="629" y="1" width="640" height="359" frameX="-10.8823" frameY="-1.7604" frameWidth="651.1791" frameHeight="361.0371" />
+	<SubTexture name="animaoo0003" x="629" y="1" width="640" height="359" frameX="-10.8823" frameY="-1.7604" frameWidth="651.1791" frameHeight="361.0371" />
+	<SubTexture name="animaoo0004" x="1" y="360" width="649" height="361" frameX="0" frameY="0" frameWidth="651.1791" frameHeight="361.0371" />
+	<SubTexture name="animaoo0005" x="1" y="360" width="649" height="361" frameX="0" frameY="0" frameWidth="651.1791" frameHeight="361.0371" />
+</TextureAtlas>

@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="122.72" y="-160.67" sprite="bubblemangrandoote" scale="2.250549" flipX="true" isPlayer="true" icon="icon-bubbleman" color="#2B6FE0" gameOverChar="bf_fleetway_game_over" holdTime="6.1" camx = "-200" camy = "25">
+	<anim name="idle" anim="idle" x="0" y="-0.8" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="14" y="-4.4" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="116.77" y="-108.37" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-69.58" y="-31.99" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-28.39" y="-79.98" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="miss up" x="-34.79" y="17.6" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="miss left" x="241.14" y="-243.54" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="miss right" x="-81.98" y="-57.59" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="miss down" x="39.59" y="-267.13" fps="24" loop="false"/>
+</character>

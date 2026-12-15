@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="perlitadisfraz.png">
+	
+	
+	<SubTexture name="Perlita_idle10000" x="2.000122" y="2.000122" width="266.816284" height="305.618652" pivotX="172.8" pivotY="131.55" />
+	<SubTexture name="Perlita_idle10001" x="270.816528" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10002" x="270.816528" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10003" x="270.816528" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10004" x="539.632935" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10005" x="539.632935" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10006" x="539.632935" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10007" x="808.449341" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10008" x="808.449341" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10009" x="1077.265747" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10010" x="1077.265747" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10011" x="1077.265747" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10012" x="1346.082153" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10013" x="1346.082153" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10014" x="1346.082153" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10015" x="1346.082153" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10016" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10017" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10018" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10019" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10020" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10021" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10022" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10023" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_idle10024" x="1614.89856" y="2.000122" width="266.816284" height="305.618652" />
+	<SubTexture name="Perlita_phrase10000" x="1883.714966" y="2.000122" width="584.835693" height="344.020996" pivotX="691.75" pivotY="183.9" />
+	<SubTexture name="Perlita_phrase10001" x="1883.714966" y="2.000122" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10002" x="2470.550781" y="2.000122" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10003" x="2470.550781" y="2.000122" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10004" x="2.000122" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10005" x="2.000122" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10006" x="588.835938" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10007" x="588.835938" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10008" x="1175.671753" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10009" x="1175.671753" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10010" x="1762.507568" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10011" x="1762.507568" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10012" x="2349.343384" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10013" x="2349.343384" y="348.02124" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10014" x="2.000122" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10015" x="2.000122" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10016" x="588.835938" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10017" x="588.835938" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10018" x="1175.671753" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10019" x="1175.671753" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10020" x="1762.507568" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10021" x="1762.507568" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10022" x="2349.343384" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10023" x="2349.343384" y="694.042358" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10024" x="2.000122" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10025" x="2.000122" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10026" x="588.835938" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10027" x="588.835938" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10028" x="1175.671753" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10029" x="1175.671753" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10030" x="1762.507568" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10031" x="1762.507568" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10032" x="2349.343384" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10033" x="2349.343384" y="1040.063477" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10034" x="2.000122" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10035" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10036" x="2.000122" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10037" x="2.000122" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10038" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10039" x="2.000122" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10040" x="2.000122" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10041" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10042" x="2.000122" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10043" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10044" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10045" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10046" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10047" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+	<SubTexture name="Perlita_phrase10048" x="588.835938" y="1386.084595" width="584.835693" height="344.020996" />
+</TextureAtlas>

@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character y="153.03" x="155.99" scale="2.50024" sprite="pool_parti/josejuanpoolparti" camx="100" camy="100" icon="icon-pp-jj" color="#FA1E4D" holdTime="6.1" holdNoteAnim="true">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singUP" anim="up" x="59.2" y="57.18" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="74.81" y="2.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="22" y="18" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="16" y="-87.18" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="ALTup" x="45.6" y="101.57" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="ALTdown" x="16" y="-80.38" fps="24" loop="false"/>
+	<anim name="singLEFT-alt" anim="ALTleft" x="50" y="2" fps="24" loop="false"/>
+	<anim name="erupto" anim="erupto" x="48.4" y="32.39" fps="24" loop="false"/>
+	<anim name="uy" anim="uy" x="0" y="-6" fps="24" loop="false"/>
+	<anim name="grrr" anim="grrr" x="4.4" y="43.99" fps="24" loop="false"/>
+</character>

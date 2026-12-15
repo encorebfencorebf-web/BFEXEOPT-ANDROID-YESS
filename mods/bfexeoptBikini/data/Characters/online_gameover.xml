@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character y="379.56" x="329.09" scale="2.500229" sprite="funny/gameover" flipX="true" camx="-20" camy="-150" isPlayer="true" icon="icon-funny" color="#E43F83">
+	<anim name="firstDeath" anim="death" x="81.6" y="272.73" indices="0..25"/>
+	<anim name="deathLoop" anim="death" x="81.6" y="272.73" loop="true" indices="25"/>
+	<anim name="deathConfirm" anim="deathaccept" x="50" y="101.58"/>
+</character>

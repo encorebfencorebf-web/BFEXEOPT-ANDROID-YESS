@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="souls.png">
+	
+	
+	<SubTexture name="ghostapparition0000" x="2" y="2" width="435" height="155" pivotX="532.35" pivotY="382.25" />
+	<SubTexture name="ghostapparition0001" x="2" y="2" width="435" height="155" />
+	<SubTexture name="ghostapparition0002" x="439" y="2" width="434" height="155" />
+	<SubTexture name="ghostapparition0003" x="439" y="2" width="434" height="155" />
+	<SubTexture name="ghostapparition0004" x="439" y="2" width="434" height="155" />
+	<SubTexture name="ghostapparition0005" x="875" y="2" width="435" height="155" />
+	<SubTexture name="ghostapparition0006" x="875" y="2" width="435" height="155" />
+	<SubTexture name="ghostapparition0007" x="875" y="2" width="435" height="155" />
+	<SubTexture name="ghostapparition0008" x="2" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0009" x="2" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0010" x="2" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0011" x="439" y="159" width="434" height="155" />
+	<SubTexture name="ghostapparition0012" x="439" y="159" width="434" height="155" />
+	<SubTexture name="ghostapparition0013" x="439" y="159" width="434" height="155" />
+	<SubTexture name="ghostapparition0014" x="439" y="159" width="434" height="155" />
+	<SubTexture name="ghostapparition0015" x="439" y="159" width="434" height="155" />
+	<SubTexture name="ghostapparition0016" x="439" y="159" width="434" height="155" />
+	<SubTexture name="ghostapparition0017" x="875" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0018" x="875" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0019" x="875" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0020" x="875" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0021" x="875" y="159" width="435" height="155" />
+	<SubTexture name="ghostapparition0022" x="875" y="159" width="435" height="155" />
+	<SubTexture name="ghostsidle0000" x="2" y="316" width="448" height="149" pivotX="140.05" pivotY="375.9" />
+	<SubTexture name="ghostsidle0001" x="2" y="316" width="448" height="149" />
+	<SubTexture name="ghostsidle0002" x="2" y="316" width="448" height="149" />
+	<SubTexture name="ghostsidle0003" x="2" y="316" width="448" height="149" />
+	<SubTexture name="ghostsidle0004" x="452" y="316" width="449" height="149" />
+	<SubTexture name="ghostsidle0005" x="452" y="316" width="449" height="149" />
+	<SubTexture name="ghostsidle0006" x="452" y="316" width="449" height="149" />
+	<SubTexture name="ghostsidle0007" x="452" y="316" width="449" height="149" />
+	<SubTexture name="ghostsidle0008" x="903" y="316" width="448" height="149" />
+	<SubTexture name="ghostsidle0009" x="903" y="316" width="448" height="149" />
+	<SubTexture name="ghostsidle0010" x="903" y="316" width="448" height="149" />
+	<SubTexture name="ghostsidle0011" x="903" y="316" width="448" height="149" />
+	<SubTexture name="ghostsidle0012" x="2" y="467" width="448" height="149" />
+	<SubTexture name="ghostsidle0013" x="2" y="467" width="448" height="149" />
+	<SubTexture name="ghostsidle0014" x="2" y="467" width="448" height="149" />
+	<SubTexture name="ghostsidle0015" x="2" y="467" width="448" height="149" />
+</TextureAtlas>

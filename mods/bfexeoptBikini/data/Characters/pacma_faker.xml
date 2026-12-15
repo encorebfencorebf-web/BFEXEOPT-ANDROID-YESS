@@ -1,0 +1,24 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" holdTime="6.1" x="142.41" sprite="usa/pacma" icon="icon-pacmafaker" y="441.52" camx="0" camy="-240" color="#7C6069">
+	<anim x="0" loop="true" anim="idle" y="0" fps="24" name="idle"/>
+
+	<anim x="-6" loop="false" anim="up" y="9.2" fps="24" name="singUP"/>
+
+	<anim x="-15.6" loop="false" anim="left" y="7.2" fps="24" name="singLEFT"/>
+
+	<anim x="-21.27" loop="false" anim="right" y="3.12" fps="24" name="singRIGHT"/>
+
+	<anim x="-0.74" loop="false" anim="down" y="-6" fps="24" name="singDOWN"/>
+
+	<anim x="-0.4" loop="false" anim="transform" y="221.15" fps="24" name="transform"/>
+
+	<anim x="12" loop="false" anim="ualt" y="223.95" fps="24" name="singUP-alt"/>
+
+	<anim x="-16.4" loop="false" anim="ialt" y="223.15" fps="24" name="idle-alt"/>
+
+	<anim x="0" loop="false" anim="dalt" y="105.97" fps="24" name="singDOWN-alt"/>
+
+	<anim x="-31.99" loop="false" anim="ralt" y="211.95" fps="24" name="singRIGHT-alt"/>
+
+	<anim x="190.35" loop="false" anim="lalt" y="136.37" fps="24" name="singLEFT-alt"/>
+</character>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" x="712.63" y="103.53" sprite="rempalago/shaggynightmare" camy="100" icon="icon-shaggynight" color="#BEE12E" holdTime="6.1">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="19.2" y="34.79"/>
+	<anim name="singLEFT" anim="left" x="143.56" y="-29.19"/>
+	<anim name="singRIGHT" anim="right" x="-8" y="-4.88"/>
+	<anim name="singDOWN" anim="down" x="55.25" y="-71.18"/>
+</character>

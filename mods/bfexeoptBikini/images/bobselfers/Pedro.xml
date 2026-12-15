@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Pedro.png" width="4419" height="2380" spritePadding="3" borderPadding="1">
+	<SubTexture name="dead0000" x="1502.339896" y="0.4" width="263.659652" height="331.6" frameX="-92.42091" frameY="-44.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0001" x="1502.339896" y="333.2" width="263.659652" height="331.6" frameX="-92.42091" frameY="-44.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0002" x="744.568454" y="0.4" width="377.685449" height="333.2" frameX="-7.201629" frameY="-54.8" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0003" x="1123.454175" y="0.4" width="377.685449" height="333.2" frameX="-7.201629" frameY="-54.8" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0004" x="0.400091" y="0.4" width="382.486535" height="372.4" frameX="0" frameY="0" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0005" x="0.400091" y="374" width="382.486535" height="372.4" frameX="0" frameY="0" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0006" x="384.086897" y="0.4" width="359.281285" height="354.8" frameX="-10.402353" frameY="-25.6" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0007" x="384.086897" y="356.4" width="359.281285" height="354.8" frameX="-10.402353" frameY="-25.6" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0008" x="0.400091" y="747.6" width="201.245531" height="204" frameX="-104.423625" frameY="-108.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0009" x="202.845893" y="747.6" width="201.245531" height="204" frameX="-104.423625" frameY="-108.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0010" x="744.568454" y="541.2" width="180.440824" height="101.6" frameX="-111.225164" frameY="-151.2" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0011" x="800.581127" y="841.6" width="180.440824" height="102" frameX="-110.825074" frameY="-148.8" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0012" x="982.222222" y="841.6" width="180.440824" height="102" frameX="-110.825074" frameY="-146.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0013" x="1289.49174" y="334.8" width="180.040733" height="101.6" frameX="-110.825074" frameY="-144.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0014" x="925.809459" y="334.8" width="180.440824" height="101.6" frameX="-110.424983" frameY="-142" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0015" x="998.225843" y="666" width="180.440824" height="102" frameX="-110.424983" frameY="-139.6" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0016" x="744.568454" y="334.8" width="180.040733" height="102" frameX="-110.424983" frameY="-137.2" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0017" x="1163.863317" y="769.2" width="180.440824" height="102" frameX="-110.024893" frameY="-134.8" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0018" x="925.809459" y="437.6" width="180.440824" height="101.6" frameX="-110.024893" frameY="-132.8" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0019" x="1289.09165" y="437.6" width="180.040733" height="101.6" frameX="-110.024893" frameY="-130.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0020" x="1179.866938" y="666" width="180.440824" height="102" frameX="-109.624802" frameY="-128" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0021" x="1345.504413" y="769.2" width="180.440824" height="102" frameX="-109.624802" frameY="-125.6" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0022" x="926.20955" y="540.4" width="180.440824" height="101.6" frameX="-109.224711" frameY="-123.6" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0023" x="1107.450554" y="334.8" width="180.440824" height="101.6" frameX="-109.224711" frameY="-121.2" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0024" x="744.568454" y="438" width="180.040733" height="102" frameX="-109.224711" frameY="-118.8" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0025" x="1361.508033" y="666" width="180.440824" height="102" frameX="-108.824621" frameY="-116.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0026" x="1107.450554" y="437.6" width="180.440824" height="101.6" frameX="-108.824621" frameY="-114.4" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0027" x="1289.49174" y="540.4" width="180.040733" height="101.6" frameX="-108.824621" frameY="-112" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0028" x="1107.850645" y="540.4" width="180.440824" height="101.6" frameX="-108.42453" frameY="-109.6" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0029" x="1543.149129" y="666" width="180.440824" height="102" frameX="-108.42453" frameY="-107.2" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0030" x="1527.145508" y="769.2" width="180.440824" height="102" frameX="-108.02444" frameY="-104.8" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="dead0031" x="1767.199819" y="0.4" width="0.400091" height="0.4" frameX="0" frameY="0" frameWidth="385.287169" frameHeight="388" />
+	<SubTexture name="run0000" x="405.291695" y="712.4" width="196.444444" height="200.8" frameX="-12.402806" frameY="-10" frameWidth="221.250057" frameHeight="221.2" />
+	<SubTexture name="run0001" x="405.291695" y="712.4" width="196.444444" height="200.8" frameX="-12.402806" frameY="-10" frameWidth="221.250057" frameHeight="221.2" />
+	<SubTexture name="run0002" x="602.936411" y="712.4" width="196.444444" height="200.8" frameX="-12.402806" frameY="-10" frameWidth="221.250057" frameHeight="221.2" />
+	<SubTexture name="run0003" x="800.581127" y="666" width="196.444444" height="174.4" frameX="-12.402806" frameY="-35.2" frameWidth="221.250057" frameHeight="221.2" />
+	<SubTexture name="run0004" x="800.581127" y="666" width="196.444444" height="174.4" frameX="-12.402806" frameY="-35.2" frameWidth="221.250057" frameHeight="221.2" />
+	<SubTexture name="run0005" x="800.581127" y="666" width="196.444444" height="174.4" frameX="-12.402806" frameY="-35.2" frameWidth="221.250057" frameHeight="221.2" />
+</TextureAtlas>

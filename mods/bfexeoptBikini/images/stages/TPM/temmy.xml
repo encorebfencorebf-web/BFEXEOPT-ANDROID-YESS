@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="temmy.png">
+	<!-- Created with Adobe Animate version 24.0.10.14 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="3" y="3" width="217" height="454" frameX="0" frameY="-1" frameWidth="217" frameHeight="455"/>
+	<SubTexture name="idle0001" x="3" y="3" width="217" height="454" frameX="0" frameY="-1" frameWidth="217" frameHeight="455"/>
+	<SubTexture name="idle0002" x="3" y="3" width="217" height="454" frameX="0" frameY="-1" frameWidth="217" frameHeight="455"/>
+	<SubTexture name="idle0003" x="3" y="3" width="217" height="454" frameX="0" frameY="-1" frameWidth="217" frameHeight="455"/>
+	<SubTexture name="idle0004" x="3" y="3" width="217" height="454" frameX="0" frameY="-1" frameWidth="217" frameHeight="455"/>
+	<SubTexture name="idle0005" x="3" y="3" width="217" height="454" frameX="0" frameY="-1" frameWidth="217" frameHeight="455"/>
+	<SubTexture name="idle0006" x="235" y="3" width="217" height="455"/>
+	<SubTexture name="idle0007" x="235" y="3" width="217" height="455"/>
+	<SubTexture name="idle0008" x="235" y="3" width="217" height="455"/>
+	<SubTexture name="idle0009" x="235" y="3" width="217" height="455"/>
+	<SubTexture name="idle0010" x="235" y="3" width="217" height="455"/>
+	<SubTexture name="idle0011" x="235" y="3" width="217" height="455"/>
+	<SubTexture name="look0000" x="467" y="3" width="200" height="420" frameX="-8" frameY="-39" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0001" x="467" y="3" width="200" height="420" frameX="-8" frameY="-39" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0002" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0003" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0004" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0005" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0006" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0007" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0008" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0009" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0010" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0011" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0012" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0013" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0014" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0015" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0016" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0017" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0018" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0019" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0020" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0021" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0022" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0023" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0024" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0025" x="3" y="473" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0026" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0027" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0028" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0029" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0030" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0031" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0032" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0033" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0034" x="682" y="3" width="193" height="427" frameX="-12" frameY="-28" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0035" x="211" y="473" width="217" height="454" frameX="0" frameY="0" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0036" x="211" y="473" width="217" height="454" frameX="0" frameY="0" frameWidth="217" frameHeight="459"/>
+	<SubTexture name="look0037" x="211" y="473" width="217" height="454" frameX="0" frameY="0" frameWidth="217" frameHeight="459"/>
+</TextureAtlas>

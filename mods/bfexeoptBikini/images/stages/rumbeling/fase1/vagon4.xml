@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.1 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="vagon4.png" width="187" height="537">
+  <SubTexture name="vagon4_finak instancia 10000" x="1" y="1"  width="185" height="179" frameX="-0" frameY="-0" frameWidth="189" frameHeight="183"/>
+  <SubTexture name="vagon4_finak instancia 10001" x="1" y="182"  width="185" height="177" frameX="-0" frameY="-0" frameWidth="189" frameHeight="183"/>
+  <SubTexture name="vagon4_finak instancia 10002" x="1" y="361"  width="185" height="175" frameX="-0" frameY="-0" frameWidth="189" frameHeight="183"/>
+</TextureAtlas>

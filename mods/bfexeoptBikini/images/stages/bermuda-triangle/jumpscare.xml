@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="jumpscare.png">
+	
+	
+	<SubTexture name="spongeSPOOK0000" x="0" y="0" width="147" height="192" frameX="-18.0839" frameY="-65.0842" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0001" x="147" y="0" width="147" height="201" frameX="-18.0839" frameY="-62.5256" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0002" x="294" y="0" width="147" height="167" frameX="-18.0839" frameY="-62.6855" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0003" x="441" y="0" width="156" height="163" frameX="-16.9636" frameY="0" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0004" x="597" y="0" width="185" height="136" frameX="0" frameY="-24.4666" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0005" x="782" y="0" width="174" height="128" frameX="-6.4014" frameY="-23.5071" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0006" x="956" y="0" width="176" height="144" frameX="-5.1211" frameY="-6.3965" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0007" x="1132" y="0" width="175" height="142" frameX="-4.481" frameY="-8.7952" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0008" x="0" y="201" width="178" height="135" frameX="-3.6808" frameY="-14.8718" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0009" x="178" y="201" width="176" height="140" frameX="-4.481" frameY="-10.874" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0010" x="354" y="201" width="176" height="141" frameX="-4.801" frameY="-9.5947" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0011" x="530" y="201" width="175" height="140" frameX="-5.4412" frameY="-10.0744" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0012" x="705" y="201" width="176" height="138" frameX="-4.641" frameY="-12.3132" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0013" x="881" y="201" width="177" height="142" frameX="-3.0407" frameY="-11.034" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0014" x="1058" y="201" width="178" height="135" frameX="-3.6808" frameY="-14.8718" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0015" x="0" y="343" width="176" height="139" frameX="-4.481" frameY="-10.874" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0016" x="176" y="343" width="175" height="140" frameX="-4.801" frameY="-9.5947" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0017" x="530" y="201" width="175" height="140" frameX="-5.4412" frameY="-10.0744" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0018" x="705" y="201" width="176" height="138" frameX="-4.641" frameY="-12.3132" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0019" x="881" y="201" width="177" height="142" frameX="-3.0407" frameY="-11.034" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0020" x="351" y="343" width="180" height="142" frameX="-2.8806" frameY="-8.3154" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0021" x="531" y="343" width="176" height="126" frameX="-5.7612" frameY="-24.4666" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0022" x="707" y="343" width="156" height="166" frameX="-16.9636" frameY="-7.0361" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0023" x="863" y="343" width="147" height="183" frameX="-18.0839" frameY="-63.645" frameWidth="184.8395" frameHeight="263.5352" />
+	<SubTexture name="spongeSPOOK0024" x="1010" y="343" width="1" height="1" frameX="0" frameY="-12.9529" frameWidth="184.8395" frameHeight="263.5352" />
+</TextureAtlas>

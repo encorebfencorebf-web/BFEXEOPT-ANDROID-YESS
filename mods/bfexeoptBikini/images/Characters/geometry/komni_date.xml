@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="komni_date.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="158" y="0" width="79" height="89" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="up_pose0000" x="237" y="0" width="79" height="89" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="up_pose0001" x="0" y="183" width="79" height="89" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="right_pose0000" x="237" y="89" width="79" height="89" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="right_pose0001" x="158" y="94" width="79" height="89" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="down_pose0000" x="0" y="0" width="79" height="94" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="down_pose0001" x="79" y="0" width="79" height="93" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="left_pose0000" x="0" y="94" width="79" height="89" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+	<SubTexture name="left_pose0001" x="79" y="94" width="79" height="89" frameX="-27" frameY="-21" frameWidth="128" frameHeight="128"/>
+</TextureAtlas>

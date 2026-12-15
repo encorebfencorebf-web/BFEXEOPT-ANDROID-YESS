@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.5 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="sternon_pov.png" width="3207" height="1315" spritePadding="3" borderPadding="1">
+	<SubTexture name="idle0000" x="2051" y="1" width="383" height="612" frameX="-832" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="idle0001" x="2051" y="1" width="383" height="612" frameX="-832" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="idle0002" x="2051" y="1" width="383" height="612" frameX="-832" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="idle0003" x="2051" y="1" width="383" height="612" frameX="-832" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="idle0004" x="2406" y="616" width="383" height="612" frameX="-832" frameY="-149" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="idle0005" x="2406" y="616" width="383" height="612" frameX="-832" frameY="-149" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="idle0006" x="2406" y="616" width="383" height="612" frameX="-832" frameY="-149" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="idle0007" x="2406" y="616" width="383" height="612" frameX="-832" frameY="-149" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="right0000" x="793" y="699" width="383" height="613" frameX="-850" frameY="-148" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="right0001" x="793" y="699" width="383" height="613" frameX="-850" frameY="-148" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="right0002" x="2437" y="1" width="383" height="612" frameX="-844" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="right0003" x="2437" y="1" width="383" height="612" frameX="-844" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="right0004" x="2437" y="1" width="383" height="612" frameX="-844" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="right0005" x="2437" y="1" width="383" height="612" frameX="-844" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="left0000" x="1" y="700" width="403" height="614" frameX="-767" frameY="-147" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="left0001" x="1" y="700" width="403" height="614" frameX="-767" frameY="-147" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="left0002" x="407" y="700" width="383" height="614" frameX="-798" frameY="-147" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="left0003" x="407" y="700" width="383" height="614" frameX="-798" frameY="-147" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="left0004" x="407" y="700" width="383" height="614" frameX="-798" frameY="-147" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="left0005" x="407" y="700" width="383" height="614" frameX="-798" frameY="-147" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="down0000" x="2823" y="606" width="383" height="601" frameX="-833" frameY="-160" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="down0001" x="2823" y="606" width="383" height="601" frameX="-833" frameY="-160" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="down0002" x="2823" y="1" width="383" height="602" frameX="-832" frameY="-160" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="down0003" x="2823" y="1" width="383" height="602" frameX="-832" frameY="-160" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="down0004" x="2823" y="1" width="383" height="602" frameX="-832" frameY="-160" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="down0005" x="2823" y="1" width="383" height="602" frameX="-832" frameY="-160" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="up0000" x="1634" y="661" width="383" height="638" frameX="-833" frameY="-123" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="up0001" x="1634" y="661" width="383" height="638" frameX="-833" frameY="-123" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="up0002" x="2020" y="661" width="383" height="631" frameX="-832" frameY="-131" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="up0003" x="2020" y="661" width="383" height="631" frameX="-832" frameY="-131" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="up0004" x="2020" y="661" width="383" height="631" frameX="-832" frameY="-131" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="up0005" x="2020" y="661" width="383" height="631" frameX="-832" frameY="-131" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0000" x="1179" y="694" width="383" height="612" frameX="-832" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0001" x="1179" y="694" width="383" height="612" frameX="-832" frameY="-150" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0002" x="1634" y="1" width="414" height="657" frameX="-817" frameY="-104" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0003" x="1634" y="1" width="414" height="657" frameX="-817" frameY="-104" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0004" x="1105" y="1" width="526" height="690" frameX="-761" frameY="-71" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0005" x="1105" y="1" width="526" height="690" frameX="-761" frameY="-71" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0006" x="1105" y="1" width="526" height="690" frameX="-761" frameY="-71" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0007" x="560" y="1" width="542" height="695" frameX="-753" frameY="-66" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0008" x="560" y="1" width="542" height="695" frameX="-753" frameY="-66" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0009" x="560" y="1" width="542" height="695" frameX="-753" frameY="-66" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0010" x="560" y="1" width="542" height="695" frameX="-753" frameY="-66" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0011" x="560" y="1" width="542" height="695" frameX="-753" frameY="-66" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0012" x="560" y="1" width="542" height="695" frameX="-753" frameY="-66" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0013" x="1" y="1" width="556" height="696" frameX="-746" frameY="-65" frameWidth="1920" frameHeight="1080"/>
+	<SubTexture name="explode0014" x="1" y="1" width="556" height="696" frameX="-746" frameY="-65" frameWidth="1920" frameHeight="1080"/>
+</TextureAtlas>

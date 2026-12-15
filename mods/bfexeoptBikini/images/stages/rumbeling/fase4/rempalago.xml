@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="rempalago.png"><SubTexture name="idle0000" x="0" y="0" width="613" height="343" frameX="-1.7595" frameY="-4.6378" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0001" x="0" y="0" width="613" height="343" frameX="-1.7595" frameY="-4.6378" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0002" x="613" y="0" width="606" height="340" frameX="-5.9183" frameY="-3.5183" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0003" x="613" y="0" width="606" height="340" frameX="-5.9183" frameY="-3.5183" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0004" x="0" y="343" width="568" height="334" frameX="-8.9574" frameY="-1.1195" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0005" x="0" y="343" width="568" height="334" frameX="-8.9574" frameY="-1.1195" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0006" x="568" y="343" width="568" height="329" frameX="-4.7986" frameY="-4.7977" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0007" x="568" y="343" width="568" height="329" frameX="-4.7986" frameY="-4.7977" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0008" x="0" y="677" width="558" height="327" frameX="-4.4787" frameY="-4.3179" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0009" x="0" y="677" width="558" height="327" frameX="-4.4787" frameY="-4.3179" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0010" x="558" y="677" width="541" height="323" frameX="-11.5166" frameY="-3.8382" frameWidth="616.9378" frameHeight="348.7932" />
+<SubTexture name="idle0011" x="558" y="677" width="541" height="323" frameX="-11.5166" frameY="-3.8382" frameWidth="616.9378" frameHeight="348.7932" />
+</TextureAtlas>

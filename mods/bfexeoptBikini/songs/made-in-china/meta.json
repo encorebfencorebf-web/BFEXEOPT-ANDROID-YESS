@@ -1,0 +1,15 @@
+{
+	"color": "#FFFFFF",
+	"customGameOver": "credits",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"hard"
+	],
+	"icon": "nothing",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "made in china",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 106
+}

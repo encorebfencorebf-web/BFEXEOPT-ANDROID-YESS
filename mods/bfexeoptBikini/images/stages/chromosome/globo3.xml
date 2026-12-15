@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="globo3.png">
+	
+	
+	<SubTexture name="globo30000" x="676" y="1" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30001" x="676" y="1" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30002" x="676" y="1" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30003" x="676" y="1" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30004" x="1" y="394" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30005" x="1" y="394" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30006" x="1" y="394" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30007" x="1" y="394" width="337" height="393" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30008" x="1" y="1" width="337" height="393" />
+	<SubTexture name="globo30009" x="1" y="1" width="337" height="393" />
+	<SubTexture name="globo30010" x="1" y="1" width="337" height="393" />
+	<SubTexture name="globo30011" x="1" y="1" width="337" height="393" />
+	<SubTexture name="globo30012" x="338" y="1" width="337" height="392" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30013" x="338" y="1" width="337" height="392" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30014" x="338" y="1" width="337" height="392" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+	<SubTexture name="globo30015" x="338" y="1" width="337" height="392" frameX="0" frameY="0" frameWidth="336.872" frameHeight="393.204" />
+</TextureAtlas>

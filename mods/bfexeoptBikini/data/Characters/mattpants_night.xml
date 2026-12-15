@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" x="1058.42" y="187.02" sprite="rempalago/nightmatt" camx="30" camy="-30" icon="icon-mattnight" color="#9900ff" holdTime="6.1">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="20.4" y="60.79"/>
+	<anim name="singLEFT" anim="left" x="119.57" y="-4.4"/>
+	<anim name="singRIGHT" anim="right" x="-26.79" y="-11.28"/>
+	<anim name="singDOWN" anim="down" x="22.45" y="-26.39"/>
+</character>

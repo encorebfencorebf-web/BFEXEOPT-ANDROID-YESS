@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="poop_warrior.png">
+	
+	
+	<SubTexture name="poop_left0000" x="1.599609" y="1.599609" width="245.540039" height="223.54541" frameX="0" frameY="-1.599609" frameWidth="245.540039" frameHeight="225.14502" />
+	<SubTexture name="poop_left0001" x="1.599609" y="1.599609" width="245.540039" height="223.54541" frameX="0" frameY="-1.599609" frameWidth="245.540039" frameHeight="225.14502" />
+	<SubTexture name="poop_left0002" x="248.739258" y="1.599609" width="245.540039" height="224.745117" frameX="0" frameY="-0.399902" frameWidth="245.540039" frameHeight="225.14502" />
+	<SubTexture name="poop_left0003" x="495.878906" y="1.599609" width="245.540039" height="224.745117" frameX="0" frameY="-0.399902" frameWidth="245.540039" frameHeight="225.14502" />
+	<SubTexture name="poop_left0004" x="743.018555" y="1.599609" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_left0005" x="743.018555" y="1.599609" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_left0006" x="990.158203" y="1.599609" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_left0007" x="990.158203" y="1.599609" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_left0008" x="990.158203" y="1.599609" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_left0009" x="1237.297852" y="1.599609" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_left0010" x="1.599609" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_left0011" x="1.599609" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0000" x="248.739258" y="228.344238" width="245.540039" height="224.345215" frameX="0" frameY="-0.799805" frameWidth="245.540039" frameHeight="225.14502" />
+	<SubTexture name="poop_right0001" x="248.739258" y="228.344238" width="245.540039" height="224.345215" frameX="0" frameY="-0.799805" frameWidth="245.540039" frameHeight="225.14502" />
+	<SubTexture name="poop_right0002" x="495.878906" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0003" x="743.018555" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0004" x="990.158203" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0005" x="990.158203" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0006" x="1237.297852" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0007" x="1237.297852" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0008" x="1237.297852" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0009" x="1.599609" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0010" x="1.599609" y="228.344238" width="245.540039" height="225.14502" />
+	<SubTexture name="poop_right0011" x="1.599609" y="228.344238" width="245.540039" height="225.14502" />
+</TextureAtlas>

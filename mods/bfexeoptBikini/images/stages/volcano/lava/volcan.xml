@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="volcan.png">
+	
+	
+	<SubTexture name="volcan0000" x="1" y="1" width="526" height="241" />
+	<SubTexture name="volcan0001" x="1" y="1" width="526" height="241" />
+	<SubTexture name="volcan0002" x="1" y="1" width="526" height="241" />
+	<SubTexture name="volcan0003" x="1" y="1" width="526" height="241" />
+	<SubTexture name="volcan0004" x="528" y="1" width="526" height="241" />
+	<SubTexture name="volcan0005" x="528" y="1" width="526" height="241" />
+	<SubTexture name="volcan0006" x="528" y="1" width="526" height="241" />
+	<SubTexture name="volcan0007" x="528" y="1" width="526" height="241" />
+	<SubTexture name="volcan0008" x="1" y="243" width="526" height="241" />
+	<SubTexture name="volcan0009" x="1" y="243" width="526" height="241" />
+	<SubTexture name="volcan0010" x="1" y="243" width="526" height="241" />
+	<SubTexture name="volcan0011" x="1" y="243" width="526" height="241" />
+</TextureAtlas>

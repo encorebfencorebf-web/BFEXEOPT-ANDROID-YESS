@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character scale="2.500611" x="713.72" y="178.81" sprite="rempalago/shaggybob" camy="100" icon="icon-shaggybob" color="#BEE12E" holdTime="6.1">
+	<anim name="idle" anim="idle"/>
+	<anim name="singUP" anim="up" x="47.59" y="22.79"/>
+	<anim name="singLEFT" anim="left" x="102.77" y="-10"/>
+	<anim name="singRIGHT" anim="right" x="-9.6" y="-13.28"/>
+	<anim name="singDOWN" anim="down" x="10.46" y="-61.98"/>
+	<anim name="transform" anim="transform" x="21.59" y="22.39"/>
+	<anim name="idle-alt" anim="ALTidle" x="16.8" y="22.39" fps="22" loop="true"/>
+	<anim name="singUP-alt" anim="ALTup" x="28.79" y="77.18"/>
+	<anim name="singDOWN-alt" anim="ALTdown" x="9.2" y="-4"/>
+	<anim name="singLEFT-alt" anim="ALTleft" x="140.77" y="-11.2"/>
+	<anim name="singRIGHT-alt" anim="ALTright" x="17.6" y="-10.8"/>
+</character>
